@@ -7,7 +7,6 @@
   <title>NeuroLearningLab | Observatorio de evidencia</title>
   <style>
     :root {
-      color-scheme: light;
       --ink: #17283b;
       --muted: #526476;
       --blue: #175a9e;
@@ -21,13 +20,22 @@
       background: #f8fbfd;
       font: 16px/1.65 system-ui, sans-serif;
     }
+    a { color: var(--blue); }
     header {
-      padding: 1rem max(1.5rem, calc((100% - 1050px)/2));
-      background: #fff;
+      padding: 1rem max(1.5rem, calc((100% - 1050px) / 2));
+      background: white;
       border-bottom: 1px solid var(--line);
     }
-    .brand { font-weight: 800; color: var(--blue); text-decoration: none; }
-    main { max-width: 1050px; margin: auto; padding: 2rem 1.5rem 5rem; }
+    .brand {
+      color: var(--blue);
+      font-weight: 800;
+      text-decoration: none;
+    }
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 2rem 1.5rem 5rem;
+    }
     .hero {
       padding: clamp(2rem, 6vw, 5rem);
       border-radius: 20px;
@@ -35,9 +43,18 @@
       background: linear-gradient(135deg, #103452, #176c91);
     }
     .hero p { max-width: 700px; }
-    h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; }
+    .hero a { color: white; }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.15;
+    }
     h2 { margin-top: 0; }
-    .tag { font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+    .tag {
+      font-size: .85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -51,29 +68,49 @@
       border-radius: 14px;
     }
     section { margin-top: 3rem; }
-    a { color: var(--blue); }
     .muted { color: var(--muted); }
     .notice {
       padding: 1.2rem 1.5rem;
       border-left: 4px solid var(--blue);
       background: var(--pale);
     }
-    footer { border-top: 1px solid var(--line); padding-top: 1.5rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 1.5rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
-  <header><a class="brand" href="./">NeuroLearningLab</a></header>
+  <header>
+    <a class="brand" href="./">NeuroLearningLab</a>
+  </header>
 
   <main>
     <div class="hero">
       <div class="tag">Observatorio abierto · En construcción</div>
       <h1>Evidencia para comprender y apoyar el neurodesarrollo y el aprendizaje</h1>
-      <p>Un proyecto para reunir, comparar y explicar investigaciones de distintas disciplinas, con fuentes verificables y un registro público de lo que sabemos, lo que discutimos y lo que aún no sabemos.</p>
+      <p>
+        Un proyecto para reunir, comparar y explicar investigaciones de distintas
+        disciplinas, con fuentes verificables y un registro público de lo que
+        sabemos, lo que discutimos y lo que aún no sabemos.
+      </p>
+      <p>
+        <a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">
+          Leer el protocolo inicial
+        </a>
+      </p>
     </div>
 
     <section aria-labelledby="proposito">
       <h2 id="proposito">Nuestro propósito</h2>
-      <p>Conectar evidencia clínica, psicológica, educativa, tecnológica y experiencias de las personas para formular mejores preguntas y evaluar apoyos e intervenciones. Cada conclusión deberá indicar sus fuentes, alcance, fecha y nivel de verificación.</p>
+      <p>
+        Conectar evidencia clínica, psicológica, educativa, tecnológica y
+        experiencias de las personas para formular mejores preguntas y evaluar
+        apoyos e intervenciones. Cada conclusión deberá indicar sus fuentes,
+        alcance, fecha y nivel de verificación.
+      </p>
+
       <div class="grid">
         <div class="card">
           <h3>Encontrar</h3>
@@ -94,26 +131,46 @@
       <h2 id="modulos">Módulos de evidencia</h2>
       <div class="card">
         <h3>Primer módulo propuesto: TDAH a lo largo de la vida</h3>
-        <p>El protocolo abordará definición y evaluación clínica, condiciones concurrentes, intervenciones médicas, psicológicas, educativas y tecnológicas, sus combinaciones y resultados.</p>
-        <p class="muted"><strong>Estado:</strong> diseño del protocolo. Todavía no se ha ejecutado una revisión sistemática ni se publican conclusiones sobre eficacia.</p>
+        <p>
+          El protocolo abordará definición y evaluación clínica, condiciones
+          concurrentes, intervenciones médicas, psicológicas, educativas y
+          tecnológicas, sus combinaciones y resultados.
+        </p>
+        <p class="muted">
+          <strong>Estado:</strong> diseño del protocolo. Todavía no se ha
+          ejecutado una revisión sistemática ni se publican conclusiones sobre eficacia.
+        </p>
       </div>
     </section>
 
     <section aria-labelledby="control">
       <h2 id="control">Cómo controlaremos el contenido</h2>
-      <p>Cada registro pasará por estados visibles: <strong>encontrado → extraído → verificado → sintetizado</strong>. La IA podrá apoyar la búsqueda y extracción; las afirmaciones publicadas como conclusiones requerirán comprobación frente a sus fuentes y revisión editorial. Documentaremos correcciones y cambios de versión.</p>
+      <p>
+        Cada registro pasará por estados visibles:
+        <strong>encontrado → extraído → verificado → sintetizado</strong>.
+        La IA podrá apoyar la búsqueda y extracción; las afirmaciones publicadas
+        como conclusiones requerirán comprobación frente a sus fuentes y revisión
+        editorial. Documentaremos correcciones y cambios de versión.
+      </p>
       <div class="notice">
-        <strong>Alcance:</strong> este sitio divulga y organiza investigación. No ofrece diagnósticos ni recomendaciones individuales de tratamiento.
+        <strong>Alcance:</strong> este sitio divulga y organiza investigación.
+        No ofrece diagnósticos ni recomendaciones individuales de tratamiento.
       </div>
     </section>
 
     <section aria-labelledby="transparencia">
       <h2 id="transparencia">Transparencia</h2>
-      <p>El desarrollo y las futuras actualizaciones se pueden consultar en el
+      <p>
+        El desarrollo y las futuras actualizaciones se pueden consultar en el
         <a href="https://github.com/NeuroLearningLab/observatorio">repositorio público del proyecto</a>.
-        Los protocolos, fuentes y resultados se incorporarán conforme sean elaborados y verificados.
+        Los protocolos, fuentes y resultados se incorporarán conforme sean
+        elaborados y verificados.
       </p>
-      <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">Leer el protocolo inicial del observatorio</a></p>
+      <p>
+        <a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">
+          Leer el protocolo inicial del observatorio
+        </a>
+      </p>
     </section>
 
     <footer>
