@@ -11,6 +11,7 @@ import os
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
@@ -28,9 +29,34 @@ USER_AGENT = "NeuroLearningLab-evidence-pilot/0.1 (https://github.com/NeuroLearn
 
 def get_json(base: str, params: dict[str, object]) -> dict:
     url = base + "?" + urlencode(params)
-    request = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"})
-    with urlopen(request, timeout=45) as response:
-        return json.load(response)
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    if base.startswith("https://api.openalex.org/"):
+        key = os.environ.get("OPENALEX_API_KEY")
+        if not key:
+            raise RuntimeError("Falta OPENALEX_API_KEY: guarda la clave gratuita como secreto de GitHub Actions.")
+        headers["Authorization"] = "Bearer " + key
+    request = Request(url, headers=headers)
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=45) as response:
+                return json.load(response)
+        except HTTPError as error:
+            if error.code != 429:
+                raise
+            try:
+                reason = json.load(error).get("reason", "unspecified")
+            except (ValueError, OSError):
+                reason = "unspecified"
+            if reason in {"daily_budget", "not_enough_credits"}:
+                raise RuntimeError(f"OpenAlex limitó la cuota diaria ({reason}); vuelve a ejecutar tras su reinicio.") from error
+            if attempt == 3:
+                raise RuntimeError(f"OpenAlex devolvió 429 tras cuatro intentos ({reason}).") from error
+            try:
+                delay = float(error.headers.get("Retry-After", 2 ** attempt))
+            except ValueError:
+                delay = 2 ** attempt
+            time.sleep(max(1, min(delay, 310)))
+    raise AssertionError("Unreachable: bounded retry loop ended unexpectedly")
 
 
 def normalize_doi(value: str | None) -> str | None:
@@ -82,9 +108,6 @@ def collect_openalex(start: str) -> tuple[list[dict], dict]:
         "search": OPENALEX_QUERY, "filter": f"from_publication_date:{start}",
         "sort": "publication_date:desc", "per_page": LIMIT,
     }
-    key = os.environ.get("OPENALEX_API_KEY")
-    if key:
-        params["api_key"] = key
     found = get_json("https://api.openalex.org/works", params)
     records = []
     for item in found["results"]:
