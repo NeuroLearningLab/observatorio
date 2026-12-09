@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '17 12 * * 3' # Miércoles, 07:17 en Bogotá
+    - cron: '17 12 * * 3' # Miércoles, 12:17 UTC / 07:17 Bogotá
 
 permissions:
   contents: write
@@ -29,8 +29,10 @@ jobs:
           python-version: '3.12'
       - name: Consultar PubMed y OpenAlex (solo metadatos)
         if: github.event_name != 'push'
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/collect_candidates.py
-      - name: Guardar referencias encontradas
+      - name: Publicar referencias sin revisión, con consultas y límites visibles
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
