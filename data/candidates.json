@@ -1,13 +1,13 @@
 {
   "notice": "Piloto limitado de referencias; no es una revisión exhaustiva ni una evaluación clínica.",
-  "generated_at_utc": "2026-12-09T14:03:02+00:00",
+  "generated_at_utc": "2026-12-16T13:17:16+00:00",
   "module": "TDAH: muestra reciente de registros bibliográficos",
   "queries": [
     {
       "source": "PubMed",
       "query": "\"Attention Deficit Disorder with Hyperactivity\"[MeSH Terms] OR ADHD[Title/Abstract] OR \"attention deficit hyperactivity disorder\"[Title/Abstract]",
       "date_rule": "indexed in PubMed during the previous 30 days (edat)",
-      "reported_matches": 366,
+      "reported_matches": 380,
       "retrieved": 50,
       "limit": 50,
       "truncated": true
@@ -15,14 +15,14 @@
     {
       "source": "OpenAlex",
       "query": "attention deficit hyperactivity disorder",
-      "date_rule": "publication date on or after 2026-11-09",
-      "reported_matches": 2485,
+      "date_rule": "publication date on or after 2026-11-16",
+      "reported_matches": 2727,
       "retrieved": 50,
       "limit": 50,
       "truncated": true
     }
   ],
-  "record_count": 116,
+  "record_count": 173,
   "records": [
     {
       "id": "doi:10.1001/jama.2026.21381",
@@ -73,6 +73,38 @@
       ]
     },
     {
+      "id": "doi:10.1002/jcv2.70191",
+      "doi": "10.1002/jcv2.70191",
+      "title": "Cognitive disengagement syndrome: Psychiatric comorbidity in the northern Finland birth cohort 1986.",
+      "publication_date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169722/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43169722"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1002/jcv2.70193",
+      "doi": "10.1002/jcv2.70193",
+      "title": "When performance becomes vulnerable: Momentary preparatory instability is associated with same-trial failure in children with and without ADHD.",
+      "publication_date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177910/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43177910"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1002/pmh.70119",
       "doi": "10.1002/pmh.70119",
       "title": "Exploring Clinician Gender Bias in the Diagnosis of Attention-Deficit/Hyperactivity Disorder and Borderline Personality Disorder in Adolescents.",
@@ -80,7 +112,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43114760/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -96,11 +128,27 @@
       "url": "https://doi.org/10.1007/978-3-032-43784-6_15",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7239430392"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1007/s00406-026-02458-w",
+      "doi": "10.1007/s00406-026-02458-w",
+      "title": "Factor structure and clinical correlates of ADHD-like symptoms in adults with mood disorders.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190787/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43190787"
         }
       ]
     },
@@ -137,6 +185,22 @@
         {
           "source": "PubMed",
           "source_id": "43145238"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1007/s10591-026-09813-y",
+      "doi": "10.1007/s10591-026-09813-y",
+      "title": "Parallel Pressures: A Dyadic Examination of Parenting Stress and Relationship Quality in Neurodiverse Family Systems",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1007/s10591-026-09813-y",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7203831470"
         }
       ]
     },
@@ -200,7 +264,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106925/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -216,7 +280,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43150981/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -237,6 +301,22 @@
         {
           "source": "PubMed",
           "source_id": "43143294"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.bbi.2026.107328",
+      "doi": "10.1016/j.bbi.2026.107328",
+      "title": "BL1711, a combination of Bifidobacterium bifidum PB17 and Limosilactobacillus reuteri PL11, attenuates ADHD-related behavioral phenotypes in male spontaneously hypertensive rats in association with the modulation of catecholaminergic and inflammatory markers.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192613/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192613"
         }
       ]
     },
@@ -273,6 +353,38 @@
       ]
     },
     {
+      "id": "doi:10.1016/j.braindev.2026.104629",
+      "doi": "10.1016/j.braindev.2026.104629",
+      "title": "Applicability of a brief 10-min actigraph recording for assessing and characterizing hyperactivity in children with ADHD.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192150/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192150"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.brainresbull.2026.112270",
+      "doi": "10.1016/j.brainresbull.2026.112270",
+      "title": "Mechanism and Research Status of fNIRS Neurofeedback from the Perspective of Neuroplasticity.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192670/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192670"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1016/j.chc.2026.08.001",
       "doi": "10.1016/j.chc.2026.08.001",
       "title": "Attention Deficit Hyperactivity Disorder and Disruptive Behavior Disorders.",
@@ -280,7 +392,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051728/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -296,11 +408,27 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43051731/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43051731"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.ecoenv.2026.121154",
+      "doi": "10.1016/j.ecoenv.2026.121154",
+      "title": "Early-life ambient air pollution and ADHD and autism: A systematic review of developmental exposure-timing patterns.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192281/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192281"
         }
       ]
     },
@@ -317,6 +445,38 @@
         {
           "source": "PubMed",
           "source_id": "43008424"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.jaac.2026.12.003",
+      "doi": "10.1016/j.jaac.2026.12.003",
+      "title": "Age-Based and Person-Centered Stratification of Risk for Suicide in Child Psychiatric Outpatients.",
+      "publication_date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172397/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43172397"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.jaac.2026.12.008",
+      "doi": "10.1016/j.jaac.2026.12.008",
+      "title": "The Cumulative Cost of Institutional Care: Implications for Psychopathology and Global Child Protection Policy.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186917/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43186917"
         }
       ]
     },
@@ -360,7 +520,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110068/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -376,7 +536,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103176/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -424,11 +584,27 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43141307/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43141307"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.neubiorev.2026.107135",
+      "doi": "10.1016/j.neubiorev.2026.107135",
+      "title": "From bibliometric growth to translational integration: A systematic-bibliometric review of delay discounting neuroscience across humans and non-human animals.",
+      "publication_date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172493/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43172493"
         }
       ]
     },
@@ -472,11 +648,59 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43139213/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43139213"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.neuroimage.2026.122402",
+      "doi": "10.1016/j.neuroimage.2026.122402",
+      "title": "Task-modulated connectivity of inhibitory-control circuits in children with ADHD.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192619/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192619"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.pnpbp.2026.112016",
+      "doi": "10.1016/j.pnpbp.2026.112016",
+      "title": "Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD.",
+      "publication_date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103686/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43103686"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.pnpbp.2026.112027",
+      "doi": "10.1016/j.pnpbp.2026.112027",
+      "title": "Circadian phenotypes across mental disorders: molecular mechanisms, biological timing, and opportunities for precision psychiatry.",
+      "publication_date": "2026 Dec 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110099/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43110099"
         }
       ]
     },
@@ -504,7 +728,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044379/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -552,7 +776,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43072172/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -613,6 +837,38 @@
       ]
     },
     {
+      "id": "doi:10.1016/j.ridd.2026.105454",
+      "doi": "10.1016/j.ridd.2026.105454",
+      "title": "Sleep onset delay moderates the association between Tic severity and cognitive control in youth with Tic disorders: Effects beyond ADHD symptoms.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186470/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43186470"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1016/j.ridd.2026.105466",
+      "doi": "10.1016/j.ridd.2026.105466",
+      "title": "Dose-response patterns of exercise for improving executive function in children and adolescents with autism spectrum disorder or attention-deficit/hyperactivity disorder: A systematic review and dose-response meta-analysis.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186471/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43186471"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1016/j.sjpmh.2026.10.005",
       "doi": "10.1016/j.sjpmh.2026.10.005",
       "title": "Regional variation in ADHD-related adolescent psychiatric hospitalisations in Spain: Evidence from a nationwide time-trend analysis (1997-2024).",
@@ -636,7 +892,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43056907/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -652,11 +908,27 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044333/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43044333"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1017/s1355617726102513",
+      "doi": "10.1017/s1355617726102513",
+      "title": "Neuropsychological profiles of intellectually gifted children with ADHD: A systematic review.",
+      "publication_date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168507/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43168507"
         }
       ]
     },
@@ -693,6 +965,38 @@
       ]
     },
     {
+      "id": "doi:10.1038/s41443-026-01397-3",
+      "doi": "10.1038/s41443-026-01397-3",
+      "title": "Sexual function and sexual behaviour during therapeutic ADHD pharmacotherapy.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193600/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43193600"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1038/s41588-026-02881-8",
+      "doi": "10.1038/s41588-026-02881-8",
+      "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+      "publication_date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167359/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43167359"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1038/s41598-026-75951-w",
       "doi": "10.1038/s41598-026-75951-w",
       "title": "Distinct eating disorder symptom profiles among transgender, gender diverse and cisgender people are associated with neurodivergent traits and gender dysphoria",
@@ -725,6 +1029,22 @@
       ]
     },
     {
+      "id": "doi:10.1044/2026_ajslp-26-00201",
+      "doi": "10.1044/2026_ajslp-26-00201",
+      "title": "The Impact of Developmental Language Disorder (DLD) on the Progression of Children's Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) and the Emergence of ADHD + DLD Comorbidity.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186686/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43186686"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1055/a-3003-4580",
       "doi": "10.1055/a-3003-4580",
       "title": "Mental Health and Behavioral Difficulties in Children with Rare Neonatal Gastrointestinal Surgical Conditions: A Systematic Literature Review and Meta-Analysis.",
@@ -737,6 +1057,38 @@
         {
           "source": "PubMed",
           "source_id": "43044678"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1080/09297049.2026.2771270",
+      "doi": "10.1080/09297049.2026.2771270",
+      "title": "Comparative efficacy of methylphenidate versus atomoxetine in the treatment of children and adolescents with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.",
+      "publication_date": "2026 Dec 13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182093/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43182093"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1080/09297049.2026.2775942",
+      "doi": "10.1080/09297049.2026.2775942",
+      "title": "Exploring executive function heterogeneity: how comorbid depressive symptoms relate to specific neurocognitive profiles in adolescents with ADHD.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188689/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43188689"
         }
       ]
     },
@@ -773,6 +1125,22 @@
       ]
     },
     {
+      "id": "doi:10.1080/15402002.2026.2774110",
+      "doi": "10.1080/15402002.2026.2774110",
+      "title": "The Impact of Caring for a Child With Confirmed or Suspected Attention- Deficit/Hyperactivity Disorder (ADHD) and Chronic Insomnia Symptoms.",
+      "publication_date": "2026 Dec 13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181056/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43181056"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1080/15563650.2026.2762171",
       "doi": "10.1080/15563650.2026.2762171",
       "title": "Poisoning exposures in primary/elementary aged school children reported to a regional toxicology service.",
@@ -789,6 +1157,22 @@
       ]
     },
     {
+      "id": "doi:10.1080/17483107.2026.2776783",
+      "doi": "10.1080/17483107.2026.2776783",
+      "title": "Design of brain-computer interface systems for attention rehabilitation: a systematic review and preliminary model.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186084/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43186084"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1080/19490976.2026.2755648",
       "doi": "10.1080/19490976.2026.2755648",
       "title": "Modulation of neuroimmunity by early-life microbiota colonization.",
@@ -796,11 +1180,91 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43055285/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43055285"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1080/21622965.2026.2774875",
+      "doi": "10.1080/21622965.2026.2774875",
+      "title": "Comparative effects of single-bout exercise type and dose on executive function in ADHD: a systematic review and bayesian dose-response network meta-analysis.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43190409/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43190409"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1080/87565641.2026.2775554",
+      "doi": "10.1080/87565641.2026.2775554",
+      "title": "Behavioral Symptoms and Sensory Processing Associated with School Functioning in Children with ADHD.",
+      "publication_date": "2026 Dec 12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179156/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43179156"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1093/brain/awag358",
+      "doi": "10.1093/brain/awag358",
+      "title": "Nicotinamide rescues lipid and glycosylation defects in DHDDS -related myoclonus epilepsy and ataxia",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1093/brain/awag358",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7163661091"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1093/ijnp/pyag053",
+      "doi": "10.1093/ijnp/pyag053",
+      "title": "Exploratory immunometabolic biotypes in adolescents with ADHD: links to clinical symptoms and impulse control function.",
+      "publication_date": "2026 Dec 15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192976/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43192976"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1097/jac.0000000000000582",
+      "doi": "10.1097/jac.0000000000000582",
+      "title": "Addressing Pediatric Behavioral and Mental Health Concerns by Integrating Community Health Workers in a Primary Care Clinic: An Analysis of Goals and Progression toward Completion.",
+      "publication_date": "2027 Jan-Mar 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43074147/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43074147"
         }
       ]
     },
@@ -833,6 +1297,22 @@
         {
           "source": "PubMed",
           "source_id": "43131247"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1111/1460-6984.70374",
+      "doi": "10.1111/1460-6984.70374",
+      "title": "'I Can't Afford to Break Down': An Interpretative Phenomenological Analysis of Parents' Emotional Experiences During the Diagnostic Process of Their Children With Language and Learning Disorders.",
+      "publication_date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162189/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43162189"
         }
       ]
     },
@@ -873,6 +1353,22 @@
       ]
     },
     {
+      "id": "doi:10.1111/bph.70766",
+      "doi": "10.1111/bph.70766",
+      "title": "Dizocilpine‐derived K2060 exhibits enhanced blockage at NMDA receptors with impaired Mg 2+ block and provides strong protection against audiogenic seizures",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1111/bph.70766",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7221716729"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1111/cch.70390",
       "doi": "10.1111/cch.70390",
       "title": "Experiences, Responses, and Perceived Needs in Siblings of Children With Developmental Disorders.",
@@ -880,7 +1376,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43113035/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
@@ -937,6 +1433,86 @@
       ]
     },
     {
+      "id": "doi:10.1145/3848126",
+      "doi": "10.1145/3848126",
+      "title": "Immersive Technology through the Lens of Neurodivergence: A Qualitative Exploration of How People with ADHD and Autistic People Experience Virtual Reality",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1145/3848126",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7213515194"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1152/jn.90032.2026",
+      "doi": "10.1152/jn.90032.2026",
+      "title": "Control of MovementBehavioral Relevance Coding in Human Area 46 Precedes Selective Motor Activation to Action Targets",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1152/jn.90032.2026",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7161640895"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1176/appi.prcp.3276670",
+      "doi": "10.1176/appi.prcp.3276670",
+      "title": "Comparison of Behavioral Health Diagnoses in a Violent Death Reporting System With Medicaid Claims Data Among Youth Suicide Decedents.",
+      "publication_date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169466/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43169466"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1177/00048674261502249",
+      "doi": "10.1177/00048674261502249",
+      "title": "Recognising the Attention Economy as a Commercial Determinant of Health.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184177/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43184177"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1177/01461672261508538",
+      "doi": "10.1177/01461672261508538",
+      "title": "De-Gendering in Impressions of Autistic Men and Women: Implications for Mechanistic Dehumanization and Infantilization.",
+      "publication_date": "2026 Dec 14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183082/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43183082"
+        }
+      ]
+    },
+    {
       "id": "doi:10.1186/s11689-026-09746-5",
       "doi": "10.1186/s11689-026-09746-5",
       "title": "Assessing parent-cocreated daily health outcomes associated with sensory reactivity in children with neurodevelopmental disorders undergoing bumetanide treatment: a multiple-baseline single-case experimental design",
@@ -981,6 +1557,22 @@
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7162451364"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1186/s12940-026-01365-w",
+      "doi": "10.1186/s12940-026-01365-w",
+      "title": "Multi-generational exposure to glyphosate and glyphosate-based herbicides induces neurobehavioral alterations in Sprague-Dawley rats",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.1186/s12940-026-01365-w",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7168236026"
         }
       ]
     },
@@ -1040,11 +1632,27 @@
       "url": "https://doi.org/10.12784/nzcomjnl.266202",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7222140103"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0362772",
+      "doi": "10.1371/journal.pone.0362772",
+      "title": "What makes change stick? Determinants of behavior change maintenance in adults with ADHD and ADHD-like symptoms: A qualitative study.",
+      "publication_date": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171381/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43171381"
         }
       ]
     },
@@ -1097,6 +1705,38 @@
       ]
     },
     {
+      "id": "doi:10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "doi": "10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "title": "Avaliação Funcional e Análise Funcional Experimental Para Intervenção do Transtorno do Déficit de Atenção de Hiperatividade",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250345950"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "doi": "10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "title": "Avaliação Funcional e Análise Funcional Experimental Para Intervenção do Transtorno do Déficit de Atenção de Hiperatividade",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250355487"
+        }
+      ]
+    },
+    {
       "id": "doi:10.21608/rsch.2027.496489",
       "doi": "10.21608/rsch.2027.496489",
       "title": "الخصائص السيكومتريه لمقياس اضطراب الإنتباه المصحوب بالنشاط الزائد لدى الأطفال ذوي الإعاقة العقلية البسيطه Psychometric Properties of the Attention Deficit improve attention-Hyperactivity disorder in Children with mild mental disability",
@@ -1104,7 +1744,7 @@
       "url": "https://doi.org/10.21608/rsch.2027.496489",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1133,6 +1773,54 @@
       ]
     },
     {
+      "id": "doi:10.22034/ijhep.15.1.2",
+      "doi": "10.22034/ijhep.15.1.2",
+      "title": "The Effectiveness of Play Therapy with a Philiatherapy Approach on Grief Symptoms and Feelings of Loneliness in 7-11 Year Old Children with Grief Experience in Isfahan City",
+      "publication_date": "2027-01-01",
+      "url": "https://doi.org/10.22034/ijhep.15.1.2",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249854761"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.22034/rj.2027.4237.1",
+      "doi": "10.22034/rj.2027.4237.1",
+      "title": "Deciphering Persian Rehabilitation Research Indexed in the ISC Database",
+      "publication_date": "2027-01-01",
+      "url": "https://doi.org/10.22034/rj.2027.4237.1",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250202910"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.22051/jwfs.2026.52561.3285",
+      "doi": "10.22051/jwfs.2026.52561.3285",
+      "title": "نقش میانی سرگردانی ذهنی در رابطه بین حمایت اتماعی و تاب‌آوری با افکار خودکشی در زنان قربانی سوءرفتار همسر",
+      "publication_date": "2027-02-01",
+      "url": "https://doi.org/10.22051/jwfs.2026.52561.3285",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249529324"
+        }
+      ]
+    },
+    {
       "id": "doi:10.22201/fm.31224903e.2027.1.61",
       "doi": "10.22201/fm.31224903e.2027.1.61",
       "title": "Transcranial Direct Current Stimulation and Cognitive Dysfunction in Major Depression: Mechanisms and Evidence",
@@ -1140,7 +1828,7 @@
       "url": "https://doi.org/10.22201/fm.31224903e.2027.1.61",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1161,6 +1849,22 @@
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7246297679"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.24875/j.gamo.m26000287",
+      "doi": "10.24875/j.gamo.m26000287",
+      "title": "Mexican consensus on breast cancer 2025: multidisciplinary care for breast cancer",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.24875/j.gamo.m26000287",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7128734563"
         }
       ]
     },
@@ -1188,7 +1892,7 @@
       "url": "https://doi.org/10.25259/jksus_1336_2025",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1261,6 +1965,22 @@
       ]
     },
     {
+      "id": "doi:10.3238/arztebl.m2026.0198",
+      "doi": "10.3238/arztebl.m2026.0198",
+      "title": "Aggressive Behavior and Impulse Control Disorder in Childhood and Adolescence: Evaluation, Differentiation, and Treatment Options.",
+      "publication_date": "2027 Jan 20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165454/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43165454"
+        }
+      ]
+    },
+    {
       "id": "doi:10.3346/jkms.2027.42.e65",
       "doi": "10.3346/jkms.2027.42.e65",
       "title": "Long-term Safety of Attention-Deficit/Hyperactivity Disorder Medications in Real-World Settings: A Systematic Review of Observational Studies",
@@ -1268,11 +1988,27 @@
       "url": "https://doi.org/10.3346/jkms.2027.42.e65",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7225088224"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.3389/fpsyt.2026.2013159",
+      "doi": "10.3389/fpsyt.2026.2013159",
+      "title": "Women’s experiences of accessing care for early phase psychosis: a qualitative analysis",
+      "publication_date": "2026-12-15",
+      "url": "https://doi.org/10.3389/fpsyt.2026.2013159",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4416129988"
         }
       ]
     },
@@ -1316,7 +2052,7 @@
       "url": "https://doi.org/10.35429/ejs.2026.13.23.3.1.10",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1332,11 +2068,27 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43095748/",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "PubMed",
           "source_id": "43095748"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.36828/newvistas.453",
+      "doi": "10.36828/newvistas.453",
+      "title": "Poster: Evaluating and Creating an Online Learning Platform for Students With ADHD and ASD",
+      "publication_date": "2026-12-18",
+      "url": "https://doi.org/10.36828/newvistas.453",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250234192"
         }
       ]
     },
@@ -1384,7 +2136,7 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt01.035",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1400,7 +2152,7 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt10.045",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1416,7 +2168,7 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt10.047",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1432,7 +2184,7 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt10.049",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1448,7 +2200,7 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt10.064",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1464,11 +2216,27 @@
       "url": "https://doi.org/10.46943/xii.conedu.2026.gt11.016",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7240095072"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.51582/interconf.2026.321",
+      "doi": "10.51582/interconf.2026.321",
+      "title": "Proceedings of the 8th International Scientific and Practical Conference «Science and Education in Progress»: December 16-18, 2026; Dublin, Ireland",
+      "publication_date": "2026-12-16",
+      "url": "https://doi.org/10.51582/interconf.2026.321",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251041762"
         }
       ]
     },
@@ -1480,7 +2248,7 @@
       "url": "https://doi.org/10.52403/gijhsr.20260303",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1496,7 +2264,7 @@
       "url": "https://doi.org/10.5281/zenodo.18397931",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1512,7 +2280,7 @@
       "url": "https://doi.org/10.5281/zenodo.24705223",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1640,7 +2408,7 @@
       "url": "https://doi.org/10.5498/wjp.125686",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1656,7 +2424,7 @@
       "url": "https://doi.org/10.5705/ss.202023.0131",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1672,7 +2440,7 @@
       "url": "https://doi.org/10.5705/ss.202024.0002",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1688,7 +2456,7 @@
       "url": "https://doi.org/10.5705/ss.202024.0211",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1704,7 +2472,7 @@
       "url": "https://doi.org/10.5705/ss.202024.0342",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1720,11 +2488,27 @@
       "url": "https://doi.org/10.58346/jowua.2026.i4.074",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7248840171"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.233",
+      "doi": "10.58346/jowua.2026.i4.233",
+      "title": "Transfer Learning Aided LeNet With CEEMDAN Decomposed EEG Signal for Reliable ADHD Classification",
+      "publication_date": "2026-12-30",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.233",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249482657"
         }
       ]
     },
@@ -1756,7 +2540,7 @@
       "url": "https://doi.org/10.59519/8201",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1772,11 +2556,43 @@
       "url": "https://doi.org/10.59531/ots.2027.5.1.43-65",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7225434126"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.60149/mlow5400",
+      "doi": "10.60149/mlow5400",
+      "title": "From Fairy Tales to Algorithms: AI-Enhanced Bibliotherapy for Mental Health",
+      "publication_date": "2026-12-31",
+      "url": "https://doi.org/10.60149/mlow5400",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7252247437"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.61440/jghsm.2026.v2.66",
+      "doi": "10.61440/jghsm.2026.v2.66",
+      "title": "Cerebral Palsy: Etiology and Recovery",
+      "publication_date": "2026-12-31",
+      "url": "https://doi.org/10.61440/jghsm.2026.v2.66",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250384889"
         }
       ]
     },
@@ -1788,7 +2604,7 @@
       "url": "https://doi.org/10.61440/jicem.2026.v2.23",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1804,7 +2620,7 @@
       "url": "https://doi.org/10.61440/joor.2026.v2.21",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
@@ -1877,6 +2693,86 @@
       ]
     },
     {
+      "id": "doi:10.66224/jsportbiomech.12.4.710",
+      "doi": "10.66224/jsportbiomech.12.4.710",
+      "title": "High-Intensity Interval Training on an Aquatic Treadmill in Professional Futsal Players: Effect on Postural Control and Jump-Landing Biomechanics",
+      "publication_date": "2027-02-01",
+      "url": "https://doi.org/10.66224/jsportbiomech.12.4.710",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248776734"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.66224/jsportbiomech.12.4.986",
+      "doi": "10.66224/jsportbiomech.12.4.986",
+      "title": "Effects of Neuromuscular Electrical Stimulation Combined with Resistance Training on Muscle Strength and Body Composition in Strength Athletes",
+      "publication_date": "2027-02-01",
+      "url": "https://doi.org/10.66224/jsportbiomech.12.4.986",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248864316"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53108",
+      "doi": "10.69018/jiaap.2027.53108",
+      "title": "Suicidality, Depression and Functional Impairment in Children with ADHD: Mediating Role of Peer Victimization",
+      "publication_date": "2027-01-01",
+      "url": "https://doi.org/10.69018/jiaap.2027.53108",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7252040802"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53129",
+      "doi": "10.69018/jiaap.2027.53129",
+      "title": "Understanding Maternal Adjustment in Raising Neurodivergent Children",
+      "publication_date": "2027-01-01",
+      "url": "https://doi.org/10.69018/jiaap.2027.53129",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251973497"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53141",
+      "doi": "10.69018/jiaap.2027.53141",
+      "title": "ADHD Burnout in the Age of Social Media and Productivity Culture- A Narrative Review",
+      "publication_date": "2027-01-01",
+      "url": "https://doi.org/10.69018/jiaap.2027.53141",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251817860"
+        }
+      ]
+    },
+    {
       "id": "doi:10.69900/ag.v7i1.776",
       "doi": "10.69900/ag.v7i1.776",
       "title": "Efforts to Instill the Values of Maqashid Sharia through Islamic Education to Develop Students’ Excellent Character at MTs Nurul Islam, Slatri Village",
@@ -1884,11 +2780,27 @@
       "url": "https://doi.org/10.69900/ag.v7i1.776",
       "status": "encontrado",
       "first_seen_utc": "2026-12-09",
-      "last_seen_utc": "2026-12-09",
+      "last_seen_utc": "2026-12-16",
       "sources": [
         {
           "source": "OpenAlex",
           "source_id": "https://openalex.org/W7241983998"
+        }
+      ]
+    },
+    {
+      "id": "doi:10.7189/jogh.16.04385",
+      "doi": "10.7189/jogh.16.04385",
+      "title": "Public acceptance and determinants of digital health in healthcare in China: a national cross-sectional survey.",
+      "publication_date": "2026 Dec 11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170731/",
+      "status": "encontrado",
+      "first_seen_utc": "2026-12-16",
+      "last_seen_utc": "2026-12-16",
+      "sources": [
+        {
+          "source": "PubMed",
+          "source_id": "43170731"
         }
       ]
     },
