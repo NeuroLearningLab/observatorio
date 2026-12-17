@@ -26,10 +26,12 @@ Guardar: referencia y enlace; fecha de consulta; población; contexto; diseño; 
 
 ## Estados de revisión
 
-**Encontrado → extraído → verificado → sintetizado.**
+**Detectado → pendiente de cribado o ficha de resumen → texto completo verificado → síntesis comparativa.**
+
+El catálogo público distingue hoy las dos primeras etapas. Los registros sin ficha no se consideran excluidos. Las fichas actuales se basan en resúmenes; ninguna equivale a verificación del texto completo.
 
 Una extracción propuesta por IA no constituye una conclusión. Las síntesis deberán poder rastrearse hasta los estudios originales e indicar discrepancias y límites.
 
-## Pendiente antes de ejecutar la búsqueda
+## Pendiente antes de una revisión sistemática
 
-Definir bases de datos, términos de búsqueda, idiomas, fechas, criterios de inclusión y exclusión, manejo de duplicados y procedimiento de revisión humana.
+El piloto ya consulta PubMed y OpenAlex con límites explícitos. Para una revisión sistemática aún hay que ampliar y registrar las estrategias de búsqueda, definir idiomas, fechas y criterios de elegibilidad, verificar duplicados, cribar cada registro, dejar razones de exclusión y acordar la revisión humana. El piloto no declara cumplimiento de PRISMA.

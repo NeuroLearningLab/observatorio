@@ -1,12 +1,27 @@
 # Matriz inicial de publicaciones relacionadas con TDAH
 
-**Edición:** 17 de diciembre de 2026. **Estado:** lectura descriptiva de resúmenes, no revisión sistemática.
+**Edición inicial:** 17 de diciembre de 2026. **Estado:** lectura descriptiva de resúmenes, no revisión sistemática.
+
+## Recorrido entre páginas y datos
+
+1. La búsqueda automática agrega registros a `data/candidates.json`. La página de inicio explica el flujo y sus límites.
+2. `scripts/build_selection_ledger.py` une ese catálogo con las fichas por DOI y publica `data/selection_ledger.json`. La página `estudios.html` muestra **todos** los registros acumulados y el estado de cada uno.
+3. `data/matrix_summaries.psv` contiene notas editoriales en español basadas en resúmenes. `scripts/build_study_matrix.py` agrega metadatos, fuente del resumen y señal de acceso a `data/study_matrix.json` y `.csv`. `matriz.html` presenta cada ficha en campos legibles y enlaza de vuelta a su registro.
+4. La lectura del texto completo, la evaluación de calidad, la comparación entre estudios y las nuevas propuestas de conocimiento son tareas posteriores; no se infieren automáticamente de las fichas actuales.
 
 ## Corpus y selección
 
-La fuente es `data/candidates.json`, generado por las búsquedas piloto de PubMed y OpenAlex. Contenía 173 registros cuando se preparó esta matriz. La selección editorial inicial contiene 50 publicaciones: 43 mencionan TDAH en el título y siete tratan el tema dentro de su resumen en un contexto relacionado. Se priorizó que hubiera un resumen sustantivo disponible. Se evitaron correcciones, fichas sin información para las columnas y registros fechados después del día de edición. El acceso abierto **no** fue requisito de selección.
+La fuente es `data/candidates.json`, generado por las búsquedas piloto de PubMed y OpenAlex. Contenía 173 registros **acumulados a través de ejecuciones** cuando se preparó esta edición. Cada consulta reciente trae como máximo 50 resultados por fuente y se declara cuando el total informado por la fuente supera ese límite; por ello pueden faltar trabajos pertinentes. Los registros se fusionan por DOI o identificador de fuente.
 
-Los 123 registros restantes no recibieron una evaluación individual de elegibilidad ni una razón de exclusión. Esta muestra inicial no es exhaustiva, representativa ni una evaluación comparativa de la calidad de los estudios. La lista exacta de 50 DOI y los textos de las fichas se encuentran en `data/matrix_summaries.psv`; las consultas y límites originales permanecen en `data/candidates.json`.
+La selección editorial inicial contiene 50 publicaciones: 43 mencionan TDAH en el título y siete tratan el tema dentro de su resumen en un contexto relacionado. Se priorizó que hubiera un resumen sustantivo disponible para completar las columnas; se evitaron correcciones, fichas breves y fechas de publicación posteriores a la edición. El acceso abierto **no** fue requisito. El registro de selección marca en cada una de las 50 fichas si el título explicita TDAH o si el resumen trata el tema dentro de un contexto conexo. Esto describe el proceso de esta primera muestra; no constituye una estrategia de inclusión exhaustiva ni un juicio de calidad.
+
+Los 123 registros restantes **no fueron excluidos**: siguen pendientes de cribado individual y no tienen una razón de exclusión. Entre ellos puede haber publicaciones relevantes que merezcan una ficha futura. Esta muestra inicial no es exhaustiva, representativa ni una evaluación comparativa de calidad. La lista exacta de DOI y los textos de las fichas se encuentran en `data/matrix_summaries.psv`; las consultas y límites originales permanecen en `data/candidates.json`. Cuando se establezca un criterio formal, cada decisión de exclusión deberá quedar vinculada al registro y a una razón comprobable.
+
+## Orden y estados
+
+El catálogo `estudios.html` se ordena alfabéticamente por título, con el identificador como desempate. `matriz.html` ordena inicialmente por fecha de publicación descendente, con el título como desempate; también ofrece orden alfabético. Ninguno de estos órdenes es un ranking científico.
+
+**Detectado** significa que hay metadatos en una consulta. **Pendiente de cribado** significa que aún no se ha evaluado ese registro individualmente. **Ficha de resumen** significa que se consultó un resumen bibliográfico y se redactó una paráfrasis. **Lectura de texto completo y verificación** exigirán acceso legítimo, revisión de métodos/resultados y registro de posibles discrepancias. Actualmente hay cero exclusiones documentadas y ninguna ficha se declara verificada a texto completo.
 
 ## Lectura y trazabilidad
 
@@ -20,6 +35,6 @@ La matriz conserva el idioma identificado por OpenAlex. El indicador de acceso a
 
 ## Actualización
 
-`python scripts/build_study_matrix.py` refresca metadatos bibliográficos e indicadores de acceso de las 50 fichas, sin almacenar ni publicar los resúmenes originales. Los textos en español se mantienen en `data/matrix_summaries.psv`. Nuevos artículos necesitan lectura y una nueva ficha antes de incorporarse. La siguiente fase es recuperar textos completos autorizados, registrar resultados y referencias internas con pasajes verificables, y entonces comparar hallazgos entre trabajos.
+`python scripts/build_study_matrix.py` refresca metadatos bibliográficos e indicadores de acceso de las fichas, sin almacenar ni publicar los resúmenes originales. Después, `python scripts/build_selection_ledger.py` vincula la matriz con todo el catálogo. Los textos en español se mantienen en `data/matrix_summaries.psv`. Nuevos artículos necesitan lectura y una nueva ficha antes de incorporarse. La siguiente fase es recuperar textos completos autorizados, registrar resultados y referencias internas con pasajes verificables, valorar calidad, documentar exclusiones y entonces comparar hallazgos entre trabajos.
 
 Fuentes metodológicas: [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) y [Cochrane, búsqueda y selección de estudios](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04). Estas guías orientan mejoras futuras; esta matriz **no declara cumplimiento** de sus requisitos para revisión sistemática.

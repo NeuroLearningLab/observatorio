@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo completo de registros del piloto TDAH y estado documentado de cada ficha.">
+  <title>Registros y selección | NeuroLearningLab</title>
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+  <header class="site-header"><div class="shell">
+    <a class="brand" href="./">NeuroLearningLab</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="./">Inicio</a><a href="./estudios.html" aria-current="page">Registros</a>
+      <a href="./matriz.html">Fichas y matriz</a><a href="./#metodo">Método</a>
+    </nav>
+  </div></header>
+  <main class="shell">
+    <span class="eyebrow">Paso 1 y 2 · Búsqueda y selección</span>
+    <h1>Todos los registros encontrados</h1>
+    <p class="lede">Este catálogo conecta la búsqueda automática con las fichas. Cada registro indica si tiene una lectura del resumen o si continúa pendiente de cribado. Abre la ficha para ver su metodología, resultados y conclusiones.</p>
+    <div class="actions"><a class="action-link secondary" href="./">Ver el proceso completo</a><a class="action-link" href="./matriz.html">Ir a las fichas</a></div>
+    <div class="metrics" aria-label="Estado de selección">
+      <div class="metric"><strong id="total">—</strong><span>registros acumulados</span></div>
+      <div class="metric"><strong id="fichas">—</strong><span>fichas tras leer resumen</span></div>
+      <div class="metric"><strong id="pendientes">—</strong><span>pendientes de cribado</span></div>
+      <div class="metric"><strong id="excluidos">—</strong><span>exclusiones documentadas</span></div>
+    </div>
+    <div class="notice"><strong>¿Por qué no tiene ficha un registro?</strong> La primera edición eligió 50 resúmenes sustantivos relacionados con TDAH. Los otros registros aún no recibieron una evaluación individual; <strong>no son estudios excluidos</strong>. La búsqueda por fuente tuvo un límite de 50 registros por ejecución, así que el corpus también puede omitir publicaciones pertinentes.</div>
+    <p>El orden inicial es <strong>alfabético por título</strong> (desempate por identificador). Este orden permite localizar registros; no representa relevancia, calidad ni fuerza de evidencia. <a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/criterio-matriz-v1.md">Leer criterios y límites</a>.</p>
+    <div class="toolbar">
+      <label>Buscar título, tema o DOI<input id="busqueda" type="search" placeholder="Ej. TDAH, escuela, 10.1001…" autocomplete="off"></label>
+      <label>Estado<select id="estado"><option value="todos">Todos los registros</option><option value="ficha">Con ficha de resumen</option><option value="pendiente">Pendiente de cribado</option></select></label>
+    </div>
+    <p id="resultado" role="status">Cargando registros…</p>
+    <div id="registros" class="item-list" aria-label="Registros bibliográficos"></div>
+    <p><a href="./data/selection_ledger.json">Descargar estados y motivos (JSON)</a> · <a href="./data/candidates.json">Consultar registros y búsquedas originales (JSON)</a></p>
+    <footer class="footnote">NeuroLearningLab · Identificar un registro no demuestra la validez ni la eficacia de sus hallazgos.</footer>
+  </main>
+  <script>
+    const search = document.getElementById('busqueda');
+    const filter = document.getElementById('estado');
+    const list = document.getElementById('registros');
+    const output = document.getElementById('resultado');
+    const params = new URLSearchParams(location.search);
+    let records = [];
+    const normalized = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
+    function addText(parent, tag, value, className) {
+      const element = document.createElement(tag);
+      element.textContent = value;
+      if (className) element.className = className;
+      parent.append(element);
+      return element;
+    }
+    function render() {
+      const term = normalized(search.value.trim());
+      const visible = records.filter(row => {
+        if (filter.value === 'ficha' && row.etapa !== 'ficha_de_resumen') return false;
+        if (filter.value === 'pendiente' && row.etapa !== 'pendiente_de_cribado') return false;
+        return !term || normalized([row.titulo,row.doi,row.enfoque,row.alcance].join(' ')).includes(term);
+      });
+      list.replaceChildren();
+      for (const row of visible) {
+        const article = document.createElement('article'); article.className = 'study';
+        const top = document.createElement('div'); top.className = 'study-topline';
+        addText(top,'span',row.etapa === 'ficha_de_resumen' ? 'Ficha de resumen' : 'Pendiente de cribado',`badge ${row.etapa === 'ficha_de_resumen' ? '' : 'pending'}`);
+        addText(top,'span',row.fecha_publicacion_registro,'metadata'); article.append(top);
+        const title = document.createElement('h3'); title.dir = 'auto';
+        const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = row.titulo;
+        title.append(original); article.append(title);
+        addText(article,'p',`DOI: ${row.doi || 'no registrado'} · Fuente: ${row.fuentes_registro.map(x => x.source).join(', ') || 'no informada'}`,'metadata');
+        addText(article,'p',row.motivo_estado);
+        addText(article,'p',`Lectura: ${row.nivel_lectura}.`,'metadata');
+        if (row.etapa === 'ficha_de_resumen') {
+          const link = document.createElement('a'); link.href = `./matriz.html?doi=${encodeURIComponent(row.doi)}`; link.textContent = 'Abrir ficha y comprobar la fuente'; article.append(link);
+        }
+        list.append(article);
+      }
+      output.textContent = `${visible.length} de ${records.length} registros visibles.`;
+    }
+    (async () => {
+      try {
+        const response = await fetch('./data/selection_ledger.json', {cache:'no-store'});
+        if (!response.ok) throw new Error('Archivo no disponible');
+        const data = await response.json();
+        records = data.registros;
+        document.getElementById('total').textContent = data.total_registros;
+        document.getElementById('fichas').textContent = data.con_ficha_de_resumen;
+        document.getElementById('pendientes').textContent = data.pendientes_de_cribado;
+        document.getElementById('excluidos').textContent = data.exclusiones_documentadas;
+        if (params.get('estado') === 'pendiente') filter.value = 'pendiente';
+        if (params.get('estado') === 'ficha') filter.value = 'ficha';
+        if (params.get('doi')) search.value = params.get('doi');
+        search.addEventListener('input', render); filter.addEventListener('change', render);
+        render();
+      } catch (error) {
+        output.textContent = 'No se pudo cargar el catálogo. Puedes consultar el archivo JSON enlazado abajo.';
+      }
+    })();
+  </script>
+</body>
+</html>
