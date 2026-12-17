@@ -1,6 +1,10 @@
 # observatorio
 Observatorio abierto de evidencia sobre neurodesarrollo, aprendizaje e intervenciones clínicas, educativas y tecnológicas.
 
+Sitio público: https://neurolearninglab.online/
+
+Publicación de NeuroLearningLab: [Lidera el cambio educativo con IA](https://neurolearninglab.online/libro.html), una guía visual de Fabio Antonio González Mendieta para diseñar proyectos educativos medibles.
+
 ## Del registro a la ficha
 
 `index.html` explica el proceso. `estudios.html` muestra el catálogo acumulado y
