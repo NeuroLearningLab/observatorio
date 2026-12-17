@@ -1,0 +1,1516 @@
+{
+  "titulo": "Matriz inicial de 50 publicaciones relacionadas con TDAH",
+  "generado_utc": "2026-12-17T21:26:37+00:00",
+  "corpus_origen_utc": "2026-12-16T13:17:16+00:00",
+  "total": 50,
+  "nota": "Síntesis descriptivas elaboradas a partir de resúmenes bibliográficos. No son evaluaciones de calidad ni una revisión sistemática. Las preguntas orientadoras se formularon a partir de los objetivos publicados; no son citas textuales de los artículos. La bibliografía registra el artículo analizado, no su lista interna de referencias.",
+  "criterio": "Primera muestra editorial de 50 de 173 registros: 43 títulos mencionan TDAH y siete trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas de publicación futuras. No se cribaron formalmente los otros 123 registros; esta muestra no es representativa. El acceso abierto no determinó la selección.",
+  "registros": [
+    {
+      "doi": "10.1001/jama.2026.21381",
+      "titulo": "Attention-Deficit/Hyperactivity Disorder: A Review.",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Panorama de diagnóstico y tratamiento del TDAH",
+      "alcance": "Niñez, adolescencia y adultez; atención clínica",
+      "pregunta_orientadora": "¿Qué se conoce sobre diagnóstico, prevalencia y opciones terapéuticas del TDAH?",
+      "objetivos": "Reunir evidencia y recomendaciones clínicas recientes",
+      "metodologia": "Revisión narrativa que comunica hallazgos de revisiones y estudios poblacionales; el resumen no describe una búsqueda reproducible propia",
+      "resultados": "Presenta prevalencias por edad y estimaciones de eficacia de tratamientos farmacológicos y terapia cognitivo-conductual",
+      "conclusiones": "Las opciones deben ajustarse a la edad y circunstancias; esta revisión no demuestra por sí sola la eficacia de cada intervención",
+      "bibliografia_relevante": "Faraone SV et al. (2026). Attention-Deficit/Hyperactivity Disorder: A Review. JAMA. https://doi.org/10.1001/jama.2026.21381",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147548/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147548"
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/jcv2.70191",
+      "titulo": "Cognitive disengagement syndrome: Psychiatric comorbidity in the northern Finland birth cohort 1986.",
+      "fecha_publicacion": "2026-12-10",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "research-article",
+        "Journal Article"
+      ],
+      "enfoque": "Síndrome de desconexión cognitiva y comorbilidad",
+      "alcance": "Cohorte finlandesa seguida de la adolescencia a los 34 años",
+      "pregunta_orientadora": "¿Se asocian los síntomas de desconexión cognitiva con trastornos psiquiátricos posteriores?",
+      "objetivos": "Examinar asociaciones longitudinales y en la adultez",
+      "metodologia": "Cohorte poblacional con escalas a los 16 y 34 años y diagnósticos de un registro sanitario",
+      "resultados": "Síntomas elevados a los 16 años se asociaron con mayor riesgo de diagnóstico posterior; HR ajustada 2,25 en hombres y 1,89 en mujeres",
+      "conclusiones": "La desconexión cognitiva podría reflejar vulnerabilidad transdiagnóstica; la asociación no establece mecanismo causal",
+      "bibliografia_relevante": "Kaukonen I et al. (2026). Cognitive disengagement syndrome: Psychiatric comorbidity in the northern Finland birth cohort 1986. JCPP advances. https://doi.org/10.1002/jcv2.70191",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcv2.70191",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43169722/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43169722"
+        }
+      ]
+    },
+    {
+      "doi": "10.1002/jcv2.70193",
+      "titulo": "When performance becomes vulnerable: Momentary preparatory instability is associated with same-trial failure in children with and without ADHD.",
+      "fecha_publicacion": "2026-12-10",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Variabilidad preparatoria y errores en tareas",
+      "alcance": "188 niños de 6 a 13 años; 96 con TDAH y 92 comparadores",
+      "pregunta_orientadora": "¿El estado ocular previo a cada ensayo anticipa fallos y difiere según diagnóstico?",
+      "objetivos": "Relacionar inestabilidad previa a la tarea con desempeño inmediato",
+      "metodologia": "Registro ocular a 250 Hz en varias tareas; índice previo de dos segundos y modelos mixtos sobre ensayos analizables",
+      "resultados": "Una desviación estándar mayor de inestabilidad intraindividual se asoció con más fallos; OR 1,42; la diferencia entre grupos fue modesta y poco robusta",
+      "conclusiones": "La señal podría indicar momentos de vulnerabilidad del desempeño, no servir como clasificador diagnóstico",
+      "bibliografia_relevante": "Luo J et al. (2026). When performance becomes vulnerable: Momentary preparatory instability is associated with same-trial failure in children with and without ADHD. JCPP advances. https://doi.org/10.1002/jcv2.70193",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://doi.org/10.1002/jcv2.70193",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43177910/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43177910"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00406-026-02458-w",
+      "titulo": "Factor structure and clinical correlates of ADHD-like symptoms in adults with mood disorders.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Estructura de síntomas semejantes al TDAH en trastornos del ánimo",
+      "alcance": "820 adultos con depresión mayor o trastorno bipolar en Corea",
+      "pregunta_orientadora": "¿Qué dimensiones aparecen en una escala de TDAH y con qué rasgos clínicos se relacionan?",
+      "objetivos": "Evaluar estructura factorial y correlatos clínicos de K-ASRS",
+      "metodologia": "Análisis factorial exploratorio y confirmatorio en submuestras; correlaciones parciales ajustadas",
+      "resultados": "Un modelo de cuatro factores mostró buen ajuste; los perfiles se relacionaron de forma diferente con inestabilidad afectiva y otras variables",
+      "conclusiones": "El puntaje total puede complementarse con dimensiones, pero no está demostrado que mejoren decisiones diagnósticas",
+      "bibliografia_relevante": "Lee J et al. (2026). Factor structure and clinical correlates of ADHD-like symptoms in adults with mood disorders. European archives of psychiatry and clinical neuroscience. https://doi.org/10.1007/s00406-026-02458-w",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43190787/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43190787"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s00787-026-03272-4",
+      "titulo": "Associations between ADHD symptoms and daily life executive functioning: the mediating role of sleep problems in school-aged children with ADHD.",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Sueño, inatención y función ejecutiva cotidiana",
+      "alcance": "189 niños de 6 a 12 años con diagnóstico de TDAH",
+      "pregunta_orientadora": "¿Los problemas de sueño median la relación entre síntomas y dificultades ejecutivas?",
+      "objetivos": "Evaluar asociaciones indirectas de sueño subjetivo y objetivo",
+      "metodologia": "Estudio transversal con informes de cuidadores, actigrafía durante siete días y modelos de mediación",
+      "resultados": "La inatención se relacionó indirectamente con dificultades ejecutivas mediante sueño reportado; la actigrafía no mostró esa asociación",
+      "conclusiones": "Los datos apoyan una relación entre medidas subjetivas, pero no aclaran dirección temporal ni causalidad",
+      "bibliografia_relevante": "Liu N et al. (2026). Associations between ADHD symptoms and daily life executive functioning: the mediating role of sleep problems in school-aged children with ADHD. European child & adolescent psychiatry. https://doi.org/10.1007/s00787-026-03272-4",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147256/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147256"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247585324"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s10578-026-02149-6",
+      "titulo": "Daily Dynamics of Child Emotional Outbursts and Maternal Mood, Self-Efficacy, and Executive Functioning.",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Estallidos emocionales infantiles y bienestar materno",
+      "alcance": "37 madres de niños de 6 a 8 años con TDAH y estallidos emocionales",
+      "pregunta_orientadora": "¿Cómo cambian el ánimo y la autoeficacia materna en días con estallidos?",
+      "objetivos": "Describir asociaciones diarias con ánimo, autoeficacia y función ejecutiva",
+      "metodologia": "Entrevista inicial y diarios al final del día durante dos semanas",
+      "resultados": "En días con estallidos, las madres informaron más ánimo depresivo y menor autoeficacia; la función ejecutiva diaria se relacionó con varias respuestas",
+      "conclusiones": "Sugiere estudiar apoyos dirigidos a madres y rutinas familiares; muestra pequeña y observacional",
+      "bibliografia_relevante": "Rueppel M et al. (2026). Daily Dynamics of Child Emotional Outbursts and Maternal Mood, Self-Efficacy, and Executive Functioning. Child psychiatry and human development. https://doi.org/10.1007/s10578-026-02149-6",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43145238/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43145238"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s10591-026-09813-y",
+      "titulo": "Parallel Pressures: A Dyadic Examination of Parenting Stress and Relationship Quality in Neurodiverse Family Systems",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Estrés parental y relación de pareja",
+      "alcance": "48 parejas convivientes con un hijo con autismo o TDAH",
+      "pregunta_orientadora": "¿El estrés parental propio o de la pareja se vincula con la calidad de la relación?",
+      "objetivos": "Examinar efectos individuales y entre miembros de la pareja",
+      "metodologia": "Análisis diádico mediante modelo actor-pareja y ecuaciones estructurales",
+      "resultados": "Mayor estrés de los padres varones se asoció con menor calidad de pareja; no aparecieron efectos significativos de la pareja",
+      "conclusiones": "El tamaño reducido limita la precisión; conviene examinar experiencias de cuidado diferenciadas",
+      "bibliografia_relevante": "Chrystal N. McDowell et al. (2026). Parallel Pressures: A Dyadic Examination of Parenting Stress and Relationship Quality in Neurodiverse Family Systems Contemporary Family Therapy. https://doi.org/10.1007/s10591-026-09813-y",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://link.springer.com/content/pdf/10.1007/s10591-026-09813-y.pdf",
+      "licencia_reportada": "cc-by-nc-nd",
+      "enlace_original": "https://doi.org/10.1007/s10591-026-09813-y",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7203831470"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s10802-026-01521-3",
+      "titulo": "Screen Use and Academic Problems in Early Adolescence: Moderating Roles of ADHD and Sex.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Pantallas y dificultades académicas",
+      "alcance": "256 adolescentes de 10 a 12 años; comparación por TDAH y sexo",
+      "pregunta_orientadora": "¿Varía la relación entre uso de pantallas y problemas escolares según TDAH y sexo?",
+      "objetivos": "Analizar interacciones por dispositivo, diagnóstico y sexo",
+      "metodologia": "Informes de cuidadores, valoración docente del aprendizaje y modelos de regresión",
+      "resultados": "En varones con TDAH, mayor uso de varias pantallas se asoció con más problemas; en mujeres con TDAH hubo una asociación inversa para computador",
+      "conclusiones": "Las asociaciones varían por grupo y dispositivo; no permiten atribuir efectos causales a las pantallas",
+      "bibliografia_relevante": "Tucker AJ et al. (2026). Screen Use and Academic Problems in Early Adolescence: Moderating Roles of ADHD and Sex. Research on child and adolescent psychopathology. https://doi.org/10.1007/s10802-026-01521-3",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43133056/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43133056"
+        }
+      ]
+    },
+    {
+      "doi": "10.1007/s10803-026-07637-1",
+      "titulo": "Information Quality of French-Language TikTok Videos on Autism, ADHD, and Dyslexia: an Evaluation by Specialized Clinicians.",
+      "fecha_publicacion": "2026-12-04",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Calidad de información sobre neurodesarrollo en TikTok",
+      "alcance": "109 videos en francés sobre autismo, TDAH o dislexia",
+      "pregunta_orientadora": "¿Qué calidad tienen los videos y se relaciona con su popularidad?",
+      "objetivos": "Valorar precisión informativa y métricas de interacción",
+      "metodologia": "Búsqueda de videos populares; dos clínicos por tema, tercer evaluador ante discrepancias; pruebas comparativas",
+      "resultados": "El 56 % de videos sobre TDAH obtuvo calificación de baja calidad; la calidad no se asoció con mayor interacción",
+      "conclusiones": "La popularidad no garantiza exactitud; la muestra depende de búsquedas y del momento de captura",
+      "bibliografia_relevante": "Guégan E et al. (2026). Information Quality of French-Language TikTok Videos on Autism, ADHD, and Dyslexia: an Evaluation by Specialized Clinicians. Journal of autism and developmental disorders. https://doi.org/10.1007/s10803-026-07637-1",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43137671/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43137671"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.amjmed.2026.11.048",
+      "titulo": "Stimulant Therapy is Associated with Improved Diabetic Outcomes in Adults with ADHD: A Retrospective Cohort Study.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Tratamiento estimulante y diabetes tipo 1",
+      "alcance": "Adultos con TDAH y diabetes tipo 1 en una red de historias clínicas",
+      "pregunta_orientadora": "¿Se asocia el uso de estimulantes con mejor control glucémico y menos complicaciones?",
+      "objetivos": "Comparar grupos tratados con estimulantes, no estimulantes y sin tratamiento",
+      "metodologia": "Cohorte retrospectiva TriNetX con emparejamiento por propensión",
+      "resultados": "El tratamiento estimulante se asoció con menor riesgo de mal control glucémico; RR 0,92 según resumen",
+      "conclusiones": "Es una asociación observacional; posibles diferencias residuales entre grupos impiden atribuir beneficio causal",
+      "bibliografia_relevante": "Dempsey J et al. (2026). Stimulant Therapy is Associated with Improved Diabetic Outcomes in Adults with ADHD: A Retrospective Cohort Study. The American journal of medicine. https://doi.org/10.1016/j.amjmed.2026.11.048",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143294/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143294"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.bbi.2026.107328",
+      "titulo": "BL1711, a combination of Bifidobacterium bifidum PB17 and Limosilactobacillus reuteri PL11, attenuates ADHD-related behavioral phenotypes in male spontaneously hypertensive rats in association with the modulation of catecholaminergic and inflammatory markers.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Microbiota y fenotipos conductuales relacionados con TDAH",
+      "alcance": "Ratones, ratas macho espontáneamente hipertensas y células; no personas",
+      "pregunta_orientadora": "¿Una combinación bacteriana modifica conducta y marcadores neuroinflamatorios?",
+      "objetivos": "Evaluar efectos de BL1711 en modelos experimentales",
+      "metodologia": "Experimentos animales y celulares con pruebas conductuales, marcadores de neurotransmisión e inflamación",
+      "resultados": "La combinación se asoció con menor hiperactividad en ratas y cambios en catecolaminas, BDNF y marcadores inflamatorios",
+      "conclusiones": "Resultado preclínico: no demuestra eficacia ni seguridad de probióticos en personas con TDAH",
+      "bibliografia_relevante": "Jang HM et al. (2026). BL1711, a combination of Bifidobacterium bifidum PB17 and Limosilactobacillus reuteri PL11, attenuates ADHD-related behavioral phenotypes in male spontaneously hypertensive rats in association with the modulation of catecholaminergic and inflammatory markers. Brain, behavior, and immunity. https://doi.org/10.1016/j.bbi.2026.107328",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192613/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192613"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.biopsych.2026.11.014",
+      "titulo": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Patrones corticales compartidos entre diagnósticos",
+      "alcance": "14.704 personas entre pacientes y controles; diez condiciones, incluido TDAH",
+      "pregunta_orientadora": "¿Qué patrones de grosor cortical convergen entre trastornos psiquiátricos?",
+      "objetivos": "Comparar mapas de alteración cortical y su relación con mapas normativos",
+      "metodologia": "Mega-análisis de imágenes, mapas de tamaño de efecto y correlaciones espaciales",
+      "resultados": "La convergencia más clara apareció en cinco trastornos distintos del TDAH; éste fue incluido, pero no sobresalió en el patrón principal",
+      "conclusiones": "No conviene extrapolar el patrón compartido descrito al TDAH sin análisis específico",
+      "bibliografia_relevante": "Monnens SQ et al. (2026). Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions. Biological psychiatry. https://doi.org/10.1016/j.biopsych.2026.11.014",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.biologicalpsychiatryjournal.com/article/S0006-3223(26)01738-5/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148808/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148808"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.biopsycho.2026.109441",
+      "titulo": "Cognitive Control, Low Beta Power and Habitual Worry in Adult ADHD.",
+      "fecha_publicacion": "2026-12-06",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Control cognitivo, preocupación y actividad beta",
+      "alcance": "80 adultos seleccionados por síntomas altos o bajos de TDAH",
+      "pregunta_orientadora": "¿Se relacionan la actividad beta baja y la atención con la preocupación habitual?",
+      "objetivos": "Comparar control atencional y afecto entre grupos",
+      "metodologia": "EEG durante una tarea de atención a la respiración antes y después de preocupación inducida",
+      "resultados": "El grupo con síntomas altos mostró menor potencia beta baja, más pensamientos intrusivos y mayor preocupación",
+      "conclusiones": "Las señales se asocian con desempeño y afecto; no prueban un mecanismo neural exclusivo del TDAH",
+      "bibliografia_relevante": "Längle A et al. (2026). Cognitive Control, Low Beta Power and Habitual Worry in Adult ADHD. Biological psychology. https://doi.org/10.1016/j.biopsycho.2026.109441",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143167/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143167"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.braindev.2026.104629",
+      "titulo": "Applicability of a brief 10-min actigraph recording for assessing and characterizing hyperactivity in children with ADHD.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Actigrafía breve para evaluar hiperactividad",
+      "alcance": "252 niños de 4 a 15 años en tres grupos: TDAH, TDAH con autismo y desarrollo típico",
+      "pregunta_orientadora": "¿Sirve un registro de diez minutos para caracterizar hiperactividad en distintos grupos?",
+      "objetivos": "Comparar movimiento objetivo, edad y escalas de síntomas",
+      "metodologia": "Actigrafía durante entrevista, escala ADHD-RS y regresiones por edad y diagnóstico",
+      "resultados": "Niños con TDAH sin autismo mostraron más movimiento, sobre todo a menor edad; el grupo con autismo no mostró la misma diferencia",
+      "conclusiones": "La utilidad del registro breve depende de edad y comorbilidad; no es una prueba universal de TDAH",
+      "bibliografia_relevante": "Okumura Y et al. (2026). Applicability of a brief 10-min actigraph recording for assessing and characterizing hyperactivity in children with ADHD. Brain & development. https://doi.org/10.1016/j.braindev.2026.104629",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192150/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192150"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ecoenv.2026.121154",
+      "titulo": "Early-life ambient air pollution and ADHD and autism: A systematic review of developmental exposure-timing patterns.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Contaminación temprana y neurodesarrollo",
+      "alcance": "42 estudios observacionales de menores de 18 años; 28 sobre TDAH",
+      "pregunta_orientadora": "¿Hay ventanas de exposición a contaminación con mayor asociación con TDAH o autismo?",
+      "objetivos": "Sintetizar asociación por etapa del desarrollo",
+      "metodologia": "Revisión sistemática de cinco bases, doble evaluación, riesgo de sesgo y GRADE",
+      "resultados": "Los estudios difirieron en exposición y resultados; 114 de 122 cuerpos de evidencia fueron de certeza muy baja",
+      "conclusiones": "No se identifican ventanas de susceptibilidad firmes; heterogeneidad y confusión limitan inferencias",
+      "bibliografia_relevante": "Ferro A et al. (2026). Early-life ambient air pollution and ADHD and autism: A systematic review of developmental exposure-timing patterns. Ecotoxicology and environmental safety. https://doi.org/10.1016/j.ecoenv.2026.121154",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.sciencedirect.com/science/article/pii/S0147651326014843/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192281/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192281"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.jadohealth.2026.10.025",
+      "titulo": "Restless Minds Behind the Wheel: Motor Activity and Risky Simulated Driving in Teenagers With and Without ADHD.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Movimiento de piernas y conducción simulada",
+      "alcance": "78 adolescentes de 15 a 18 años sin experiencia de conducción; 38 con TDAH",
+      "pregunta_orientadora": "¿Se relaciona la actividad motora con indicadores de conducción riesgosa?",
+      "objetivos": "Comparar actividad y desempeño entre grupos",
+      "metodologia": "Estudio transversal con simulador y acelerómetros en ambas piernas",
+      "resultados": "El grupo con TDAH tuvo más movimiento y peor desempeño simulado; movimiento y errores se correlacionaron",
+      "conclusiones": "Posible marcador funcional en simulación; no demuestra predicción de accidentes reales",
+      "bibliografia_relevante": "Ratzon NZ et al. (2026). Restless Minds Behind the Wheel: Motor Activity and Risky Simulated Driving in Teenagers With and Without ADHD. The Journal of adolescent health : official publication of the Society for Adolescent Medicine. https://doi.org/10.1016/j.jadohealth.2026.10.025",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.jahonline.org/article/S1054-139X(26)00465-9/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43152837/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43152837"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.jaip.2026.11.026",
+      "titulo": "Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Asma infantil y síntomas de TDAH",
+      "alcance": "Cohorte de 700 niños seguidos desde el embarazo hasta los diez años",
+      "pregunta_orientadora": "¿Existe relación temporal en ambas direcciones entre asma y TDAH?",
+      "objetivos": "Examinar síntomas tempranos y resultados respiratorios y conductuales posteriores",
+      "metodologia": "Cohorte prospectiva con diarios, pruebas respiratorias y regresiones ajustadas",
+      "resultados": "La asociación entre sibilancias tempranas y rasgos posteriores de TDAH perdió significación tras ajuste; la dirección inversa no se apoyó",
+      "conclusiones": "Factores compartidos pueden explicar parte de la asociación; no se comprobó causalidad bidireccional",
+      "bibliografia_relevante": "Grube C et al. (2026). Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations. The journal of allergy and clinical immunology. In practice. https://doi.org/10.1016/j.jaip.2026.11.026",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143169/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143169"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.jpsychires.2026.12.012",
+      "titulo": "Cognitive-motivational pathways to obsessive-compulsive symptoms in adults with ADHD: A cross-sectional study.",
+      "fecha_publicacion": "2026-12-04",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Compulsividad e impulsividad en adultos con TDAH",
+      "alcance": "60 adultos con TDAH y 60 controles pareados",
+      "pregunta_orientadora": "¿Qué vías cognitivas y afectivas vinculan TDAH con síntomas obsesivo-compulsivos?",
+      "objetivos": "Contrastar relaciones entre memoria, ansiedad, motivación y síntomas obsesivos",
+      "metodologia": "Autoinformes, análisis de trayectorias multigrupo y análisis factorial",
+      "resultados": "El grupo con TDAH informó más síntomas obsesivos; impulsividad y compulsividad se correlacionaron positivamente",
+      "conclusiones": "Las rutas propuestas son exploratorias; el diseño transversal no prueba mecanismos ni eficacia terapéutica",
+      "bibliografia_relevante": "Söylemez Karakuş B et al. (2026). Cognitive-motivational pathways to obsessive-compulsive symptoms in adults with ADHD: A cross-sectional study. Journal of psychiatric research. https://doi.org/10.1016/j.jpsychires.2026.12.012",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43142777/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43142777"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuro.2026.103618",
+      "titulo": "Prenatal Exposure to Diet-Related Endocrine-Disrupting Chemicals and Childhood Neurodevelopmental Outcomes (ADHD and Autism Spectrum Disorder): A Systematic Review and Multilevel Meta-analysis of Prospective Cohorts.",
+      "fecha_publicacion": "2026-12-06",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Disruptores endocrinos prenatales y TDAH",
+      "alcance": "17 cohortes prospectivas de nacimiento; ocho en metaanálisis",
+      "pregunta_orientadora": "¿Se asocia exposición prenatal con mayor probabilidad de TDAH o autismo?",
+      "objetivos": "Integrar estudios de exposición gestacional y resultados posteriores",
+      "metodologia": "Revisión sistemática y metaanálisis multinivel con evaluación GRADE",
+      "resultados": "Para TDAH, OR agrupada 1,44 con IC 95 % 1,14–1,81; el intervalo de predicción fue amplio",
+      "conclusiones": "Hay una señal de asociación, pero el amplio intervalo entre contextos impide tratarla como efecto uniforme o causal",
+      "bibliografia_relevante": "Ghosh S et al. (2026). Prenatal Exposure to Diet-Related Endocrine-Disrupting Chemicals and Childhood Neurodevelopmental Outcomes (ADHD and Autism Spectrum Disorder): A Systematic Review and Multilevel Meta-analysis of Prospective Cohorts. Neurotoxicology. https://doi.org/10.1016/j.neuro.2026.103618",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144731/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144731"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2026.122385",
+      "titulo": "The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Inteligencia, atención y activación prefrontal",
+      "alcance": "65 niños con TDAH sin medicación, divididos por nivel de cociente intelectual",
+      "pregunta_orientadora": "¿Se relacionan rendimiento atencional y oxigenación prefrontal según nivel cognitivo?",
+      "objetivos": "Examinar diferencias en pruebas de atención y fNIRS",
+      "metodologia": "Pruebas IVA-CPT, Go/No-go, informes de cuidadores y espectroscopia de infrarrojo cercano",
+      "resultados": "El grupo de mayor capacidad tuvo mejor desempeño en varias pruebas, sin diferencias claras en síntomas reportados",
+      "conclusiones": "Las medidas de laboratorio pueden variar aun cuando las escalas cotidianas sean similares; análisis neural exploratorio",
+      "bibliografia_relevante": "Chen X et al. (2026). The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study. NeuroImage. https://doi.org/10.1016/j.neuroimage.2026.122385",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.sciencedirect.com/science/article/pii/S1053811926006993/pdf",
+      "licencia_reportada": "cc-by-nc-nd",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43139213/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43139213"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2026.122402",
+      "titulo": "Task-modulated connectivity of inhibitory-control circuits in children with ADHD.",
+      "fecha_publicacion": "2026-12-16",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Conectividad durante control inhibitorio",
+      "alcance": "91 niños: TDAH inatento, TDAH combinado y controles",
+      "pregunta_orientadora": "¿Difieren circuitos y desempeño durante una tarea de detención?",
+      "objetivos": "Comparar activación y conectividad según presentación del TDAH",
+      "metodologia": "Tarea stop-signal con neuroimagen funcional y análisis de interacción entre regiones",
+      "resultados": "Se observaron diferencias de conexiones entre área premotora y regiones visuales; asociaciones con síntomas no sobrevivieron ajustes",
+      "conclusiones": "Hallazgos de conectividad exploratorios, sin aplicación diagnóstica demostrada",
+      "bibliografia_relevante": "Liu S et al. (2026). Task-modulated connectivity of inhibitory-control circuits in children with ADHD. NeuroImage. https://doi.org/10.1016/j.neuroimage.2026.122402",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://doi.org/10.1016/j.neuroimage.2026.122402",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192619/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192619"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.pnpbp.2026.112016",
+      "titulo": "Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD.",
+      "fecha_publicacion": "2026-11-28",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Inmunidad e infecciones infantiles en TDAH persistente",
+      "alcance": "64 adultos con TDAH y 36 controles",
+      "pregunta_orientadora": "¿Se relacionan infecciones pasadas, anticuerpos y variantes inmunes con TDAH adulto?",
+      "objetivos": "Comparar antecedentes, títulos de anticuerpos y polimorfismos",
+      "metodologia": "Estudio de casos y controles con pruebas serológicas, variantes TLR y regresión ajustada",
+      "resultados": "Algunos antecedentes y anticuerpos fueron más frecuentes en TDAH; una señal genética no resistió corrección múltiple",
+      "conclusiones": "Asociaciones preliminares que requieren réplica; no establecen etiología infecciosa del TDAH",
+      "bibliografia_relevante": "di Girolamo G et al. (2026). Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD. Progress in neuro-psychopharmacology & biological psychiatry. https://doi.org/10.1016/j.pnpbp.2026.112016",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43103686/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43103686"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.psychres.2026.117675",
+      "titulo": "Atomoxetine for nonsuicidal self-injury in adolescents with full and subthreshold ADHD: a 12-week naturalistic open-label trial.",
+      "fecha_publicacion": "2026-12-04",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Atomoxetina y autolesión no suicida",
+      "alcance": "82 adolescentes iniciaron tratamiento; análisis principal de 65 que completaron 12 semanas",
+      "pregunta_orientadora": "¿Cambian los índices de autolesión durante tratamiento con atomoxetina?",
+      "objetivos": "Describir cambios de gravedad y eventos adversos",
+      "metodologia": "Ensayo naturalista de un solo grupo, abierto y sin control; comparación antes-después",
+      "resultados": "Entre quienes completaron, la gravedad media bajó de 6,7 a 4,2; se registraron eventos adversos y algunos graves",
+      "conclusiones": "No se puede atribuir la disminución al fármaco sin comparación aleatorizada y evaluación ciega",
+      "bibliografia_relevante": "Kweon K et al. (2026). Atomoxetine for nonsuicidal self-injury in adolescents with full and subthreshold ADHD: a 12-week naturalistic open-label trial. Psychiatry research. https://doi.org/10.1016/j.psychres.2026.117675",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144657/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144657"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ridd.2026.105447",
+      "titulo": "Developmental trajectories of CPT performance in children, adolescents, and young adults with and without a diagnosis ADHD.",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Trayectorias de atención sostenida",
+      "alcance": "702 participantes con TDAH, síntomas subumbrales o controles seguidos hasta 12 años",
+      "pregunta_orientadora": "¿Cómo evoluciona el rendimiento en una prueba continua según grupo?",
+      "objetivos": "Comparar trayectorias y capacidad discriminativa del CPT",
+      "metodologia": "Cohorte longitudinal con mediciones anuales y modelos mixtos",
+      "resultados": "TDAH y grupo subumbral rindieron peor que controles; la prueba discriminó solo de modo modesto a moderado",
+      "conclusiones": "La inatención se relacionó más con rendimiento que hiperactividad; CPT aislado tiene valor diagnóstico limitado",
+      "bibliografia_relevante": "Perugini A et al. (2026). Developmental trajectories of CPT performance in children, adolescents, and young adults with and without a diagnosis ADHD. Research in developmental disabilities. https://doi.org/10.1016/j.ridd.2026.105447",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.sciencedirect.com/science/article/pii/S0891422226002428/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148500/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148500"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ridd.2026.105454",
+      "titulo": "Sleep onset delay moderates the association between Tic severity and cognitive control in youth with Tic disorders: Effects beyond ADHD symptoms.",
+      "fecha_publicacion": "2026-12-14",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Sueño y control cognitivo en trastornos de tics",
+      "alcance": "101 niños y adolescentes con tics; síntomas de TDAH controlados estadísticamente",
+      "pregunta_orientadora": "¿El retraso al dormir modifica la relación entre tics y desempeño cognitivo?",
+      "objetivos": "Examinar interacción entre sueño, tics e inhibición",
+      "metodologia": "Escalas de tics y sueño, Go/No-go y análisis de moderación",
+      "resultados": "Con mayor demora para dormir, la gravedad de tics se relacionó con más errores y variabilidad de respuesta",
+      "conclusiones": "Es una asociación en trastornos de tics, no una conclusión sobre intervenciones para TDAH",
+      "bibliografia_relevante": "Li N et al. (2026). Sleep onset delay moderates the association between Tic severity and cognitive control in youth with Tic disorders: Effects beyond ADHD symptoms. Research in developmental disabilities. https://doi.org/10.1016/j.ridd.2026.105454",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.researchsquare.com/article/rs-8488651/latest.pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186470/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186470"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.ridd.2026.105466",
+      "titulo": "Dose-response patterns of exercise for improving executive function in children and adolescents with autism spectrum disorder or attention-deficit/hyperactivity disorder: A systematic review and dose-response meta-analysis.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Dosis de ejercicio y función ejecutiva",
+      "alcance": "38 ensayos con 1381 participantes de 5 a 18 años con autismo o TDAH",
+      "pregunta_orientadora": "¿Cómo varía la mejora en tres funciones ejecutivas según duración y frecuencia?",
+      "objetivos": "Estimar patrones de dosis-respuesta de ejercicio",
+      "metodologia": "Revisión de ensayos aleatorizados, metaanálisis multinivel y metarregresión; RoB 2 y GRADE",
+      "resultados": "Se informaron mejoras agrupadas en inhibición, memoria de trabajo y flexibilidad; certeza moderada solo para inhibición y baja para las otras",
+      "conclusiones": "Las estimaciones de dosis son transdiagnósticas y no prueban una pauta óptima específica para TDAH",
+      "bibliografia_relevante": "Ma R et al. (2026). Dose-response patterns of exercise for improving executive function in children and adolescents with autism spectrum disorder or attention-deficit/hyperactivity disorder: A systematic review and dose-response meta-analysis. Research in developmental disabilities. https://doi.org/10.1016/j.ridd.2026.105466",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186471/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186471"
+        }
+      ]
+    },
+    {
+      "doi": "10.1017/s1355617726102513",
+      "titulo": "Neuropsychological profiles of intellectually gifted children with ADHD: A systematic review.",
+      "fecha_publicacion": "2026-12-11",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Altas capacidades y perfil neuropsicológico del TDAH",
+      "alcance": "Siete estudios en niños y adolescentes con alta capacidad y TDAH",
+      "pregunta_orientadora": "¿La alta capacidad compensa dificultades cognitivas asociadas al TDAH?",
+      "objetivos": "Evaluar perfiles y comparaciones capaces de probar compensación",
+      "metodologia": "Revisión sistemática con criterios de alta capacidad y pruebas estandarizadas; solo tres estudios incluyeron comparadores pertinentes",
+      "resultados": "No se observó compensación en memoria de trabajo, velocidad ni función ejecutiva; atención mostró resultados inconsistentes",
+      "conclusiones": "Puntajes generales normales pueden ocultar dificultades; faltan comparaciones adecuadamente emparejadas",
+      "bibliografia_relevante": "Ben Mimoun F et al. (2026). Neuropsychological profiles of intellectually gifted children with ADHD: A systematic review. Journal of the International Neuropsychological Society : JINS. https://doi.org/10.1017/s1355617726102513",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D8BFD48BEFA9D7E7541513EF9D5C46CD/S1355617726102513a.pdf/div-class-title-neuropsychological-profiles-of-intellectually-gifted-children-with-adhd-a-systematic-review-div.pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43168507/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43168507"
+        }
+      ]
+    },
+    {
+      "doi": "10.1044/2026_ajslp-26-00201",
+      "titulo": "The Impact of Developmental Language Disorder (DLD) on the Progression of Children's Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) and the Emergence of ADHD + DLD Comorbidity.",
+      "fecha_publicacion": "2026-12-14",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Trastorno del lenguaje y trayectoria de síntomas",
+      "alcance": "90 niños seguidos aproximadamente de los 6 a los 10 años",
+      "pregunta_orientadora": "¿El trastorno del lenguaje altera la evolución de síntomas de TDAH o la comorbilidad?",
+      "objetivos": "Comparar trayectorias y diagnósticos nuevos entre grupos",
+      "metodologia": "Cohorte longitudinal con escalas parentales anuales y encuestas de diagnóstico",
+      "resultados": "Las trayectorias de síntomas no se aceleraron por trastorno del lenguaje; hubo más diagnósticos nuevos de TDAH en ese grupo",
+      "conclusiones": "La relación entre diagnósticos no se explica simplemente por el aumento de síntomas medidos",
+      "bibliografia_relevante": "Redmond SM et al. (2026). The Impact of Developmental Language Disorder (DLD) on the Progression of Children's Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) and the Emergence of ADHD + DLD Comorbidity. American journal of speech-language pathology. https://doi.org/10.1044/2026_ajslp-26-00201",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186686/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186686"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/09297049.2026.2771270",
+      "titulo": "Comparative efficacy of methylphenidate versus atomoxetine in the treatment of children and adolescents with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.",
+      "fecha_publicacion": "2026-12-13",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Metilfenidato frente a atomoxetina",
+      "alcance": "12 ensayos aleatorizados con 1771 niños y adolescentes",
+      "pregunta_orientadora": "¿Cuál tratamiento reduce más los síntomas a corto plazo?",
+      "objetivos": "Comparar eficacia y valorar certeza",
+      "metodologia": "Revisión sistemática y metaanálisis de efectos aleatorios con RoB 2",
+      "resultados": "Se estimó una pequeña ventaja del metilfenidato; diferencia estandarizada -0,18; certeza de evidencia baja",
+      "conclusiones": "El efecto es pequeño y la evidencia está limitada por diseños abiertos, medidas variables y seguimiento breve",
+      "bibliografia_relevante": "Kumar MG et al. (2026). Comparative efficacy of methylphenidate versus atomoxetine in the treatment of children and adolescents with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. Child neuropsychology : a journal on normal and abnormal development in childhood and adolescence. https://doi.org/10.1080/09297049.2026.2771270",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43182093/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43182093"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/09297049.2026.2775942",
+      "titulo": "Exploring executive function heterogeneity: how comorbid depressive symptoms relate to specific neurocognitive profiles in adolescents with ADHD.",
+      "fecha_publicacion": "2026-12-14",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Síntomas depresivos y función ejecutiva",
+      "alcance": "109 adolescentes con TDAH; 31 con síntomas depresivos clínicamente significativos",
+      "pregunta_orientadora": "¿Cómo cambia el perfil ejecutivo al coexistir síntomas depresivos?",
+      "objetivos": "Relacionar gravedad depresiva y dominios de desempeño",
+      "metodologia": "Análisis retrospectivo de pruebas de atención, Stroop e inteligencia con ajustes por edad y CI",
+      "resultados": "La gravedad depresiva se vinculó a un estilo de respuesta más cauteloso; diferencias entre grupos se atenuaron al ajustar por sexo",
+      "conclusiones": "Los síntomas depresivos pueden modificar la interpretación de pruebas ejecutivas; no implican mejor control inhibitorio",
+      "bibliografia_relevante": "Kim J et al. (2026). Exploring executive function heterogeneity: how comorbid depressive symptoms relate to specific neurocognitive profiles in adolescents with ADHD. Child neuropsychology : a journal on normal and abnormal development in childhood and adolescence. https://doi.org/10.1080/09297049.2026.2775942",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43188689/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43188689"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/13811118.2026.2768271",
+      "titulo": "Treatment Status Shapes the Psychological Profile of Non-Suicidal Self-Injury in Adolescents with ADHD.",
+      "fecha_publicacion": "2026-12-08",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Autolesión, flexibilidad y autocompasión",
+      "alcance": "Adolescentes con TDAH tratados, no tratados y controles",
+      "pregunta_orientadora": "¿Difieren motivaciones de autolesión según tratamiento y recursos psicológicos?",
+      "objetivos": "Comparar grupos y asociaciones entre variables",
+      "metodologia": "Estudio transversal con autoinformes y correlaciones en quienes reportaron autolesión",
+      "resultados": "TDAH se asoció con más autolesión; el grupo sin tratamiento refirió mayores puntajes de ciertas funciones; correlaciones variaron por grupo",
+      "conclusiones": "Los grupos son heterogéneos y el diseño no demuestra que la medicación cause diferencias",
+      "bibliografia_relevante": "Avcı A et al. (2026). Treatment Status Shapes the Psychological Profile of Non-Suicidal Self-Injury in Adolescents with ADHD. Archives of suicide research : official journal of the International Academy for Suicide Research. https://doi.org/10.1080/13811118.2026.2768271",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43153385/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43153385"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/14737175.2026.2754306",
+      "titulo": "Treatment for pediatric attention deficit hyperactivity disorder: focus on prolonged-release oral methylphenidate formulations.",
+      "fecha_publicacion": "2026-12-02",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Formulaciones de metilfenidato de liberación prolongada",
+      "alcance": "Población pediátrica; orientación para práctica europea",
+      "pregunta_orientadora": "¿Qué ventajas, límites y opciones de formulación se describen?",
+      "objetivos": "Resumir farmacocinética e individualización de tratamiento",
+      "metodologia": "Revisión narrativa de literatura localizada en PubMed hasta junio de 2025 y opinión experta",
+      "resultados": "Los autores describen cobertura durante el día y administración diaria como posibles ventajas de ciertas formulaciones",
+      "conclusiones": "Son valoraciones de revisión y opinión; el resumen no aporta una comparación cuantitativa independiente",
+      "bibliografia_relevante": "Banaschewski T et al. (2026). Treatment for pediatric attention deficit hyperactivity disorder: focus on prolonged-release oral methylphenidate formulations. Expert review of neurotherapeutics. https://doi.org/10.1080/14737175.2026.2754306",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.tandfonline.com/doi/pdf/10.1080/14737175.2026.2754306?needAccess=true",
+      "licencia_reportada": "cc-by-nc-nd",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43146942/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43146942"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/15402002.2026.2774110",
+      "titulo": "The Impact of Caring for a Child With Confirmed or Suspected Attention- Deficit/Hyperactivity Disorder (ADHD) and Chronic Insomnia Symptoms.",
+      "fecha_publicacion": "2026-12-13",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Insomnio infantil y carga de cuidado",
+      "alcance": "18 progenitores de niños de 6 a 12 años con TDAH confirmado o sospechado",
+      "pregunta_orientadora": "¿Cómo perciben las familias el impacto del insomnio crónico del niño?",
+      "objetivos": "Explorar experiencias de cuidado y necesidades de apoyo",
+      "metodologia": "Entrevistas semiestructuradas y análisis temático reflexivo",
+      "resultados": "Emergieron ocho temas, entre ellos agotamiento, culpa, conflictos nocturnos y falta percibida de apoyo",
+      "conclusiones": "Las experiencias describen necesidades familiares; no cuantifican eficacia de intervenciones",
+      "bibliografia_relevante": "Rowsell AC et al. (2026). The Impact of Caring for a Child With Confirmed or Suspected Attention- Deficit/Hyperactivity Disorder (ADHD) and Chronic Insomnia Symptoms. Behavioral sleep medicine. https://doi.org/10.1080/15402002.2026.2774110",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.tandfonline.com/doi/pdf/10.1080/15402002.2026.2774110?needAccess=true",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43181056/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43181056"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/21622965.2026.2774875",
+      "titulo": "Comparative effects of single-bout exercise type and dose on executive function in ADHD: a systematic review and bayesian dose-response network meta-analysis.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Ejercicio agudo y función ejecutiva",
+      "alcance": "23 estudios experimentales en personas con TDAH",
+      "pregunta_orientadora": "¿Qué tipos y dosis de una sesión de ejercicio se relacionan con cambios inmediatos?",
+      "objetivos": "Comparar modalidades y modelar respuesta a dosis",
+      "metodologia": "Revisión sistemática y metaanálisis de red bayesiano con indicadores MET-min",
+      "resultados": "Se observaron mejoras breves en inhibición y flexibilidad, no en memoria de trabajo; modelos sugieren picos según modalidad",
+      "conclusiones": "La certeza general fue baja o muy baja; las dosis estimadas son hipótesis para evaluar, no recetas definitivas",
+      "bibliografia_relevante": "Wang X et al. (2026). Comparative effects of single-bout exercise type and dose on executive function in ADHD: a systematic review and bayesian dose-response network meta-analysis. Applied neuropsychology. Child. https://doi.org/10.1080/21622965.2026.2774875",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43190409/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43190409"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/87565641.2026.2775554",
+      "titulo": "Behavioral Symptoms and Sensory Processing Associated with School Functioning in Children with ADHD.",
+      "fecha_publicacion": "2026-12-12",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Procesamiento sensorial y funcionamiento escolar",
+      "alcance": "64 niños con TDAH y 73 pares con desarrollo típico",
+      "pregunta_orientadora": "¿Qué factores sensoriomotores y conductuales se asocian con desempeño escolar?",
+      "objetivos": "Comparar grupos y asociaciones dentro de TDAH",
+      "metodologia": "Estudio transversal con escalas de funcionamiento escolar y variables sensoriales y conductuales",
+      "resultados": "Conducta oposicionista se relacionó con peor desempeño; mejor integración sensoriomotora con mayor participación; procesamiento sensorial no fue predictor independiente",
+      "conclusiones": "La integración sensoriomotora merece estudio; las asociaciones no establecen efectos de intervención",
+      "bibliografia_relevante": "Ceyhan I et al. (2026). Behavioral Symptoms and Sensory Processing Associated with School Functioning in Children with ADHD. Developmental neuropsychology. https://doi.org/10.1080/87565641.2026.2775554",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43179156/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43179156"
+        }
+      ]
+    },
+    {
+      "doi": "10.1093/ijnp/pyag053",
+      "titulo": "Exploratory immunometabolic biotypes in adolescents with ADHD: links to clinical symptoms and impulse control function.",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Biotipos inmunometabólicos exploratorios",
+      "alcance": "92 adolescentes con TDAH y 87 controles",
+      "pregunta_orientadora": "¿Se distinguen subgrupos biológicos con perfiles diferentes de impulsividad?",
+      "objetivos": "Explorar conglomerados de biomarcadores y síntomas",
+      "metodologia": "Agrupamiento de diez marcadores, escalas y tarea Go/No-go; ajustes estadísticos",
+      "resultados": "Aparecieron dos subgrupos; sus diferencias en impulsividad y desregulación no resistieron corrección de Bonferroni",
+      "conclusiones": "Los biotipos son exploratorios y requieren validación longitudinal independiente",
+      "bibliografia_relevante": "Lin WC et al. (2026). Exploratory immunometabolic biotypes in adolescents with ADHD: links to clinical symptoms and impulse control function. The international journal of neuropsychopharmacology. https://doi.org/10.1093/ijnp/pyag053",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://academic.oup.com/ijnp/advance-article-pdf/doi/10.1093/ijnp/pyag053/75033651/pyag053.pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192976/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192976"
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/1471-3802.70192",
+      "titulo": "From the inside out: School stressors identified by autistic and ADHD (AuDHD) students",
+      "fecha_publicacion": "2026-12-08",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Estresores escolares desde la voz de estudiantes",
+      "alcance": "31 estudiantes con autismo y TDAH simultáneos; edad media 12 años",
+      "pregunta_orientadora": "¿Qué condiciones escolares perciben como estresantes los propios estudiantes?",
+      "objetivos": "Identificar y ordenar factores de estrés escolar",
+      "metodologia": "Clasificación y jerarquización de tarjetas, con respuestas cualitativas",
+      "resultados": "Se señalaron ambientes sonoros, tareas poco interesantes, imprevisibilidad, jornada larga y prisas; hubo variabilidad individual",
+      "conclusiones": "La información de primera persona puede orientar ajustes personalizados, sin implicar que uno sirva a todos",
+      "bibliografia_relevante": "Jia Ying Sarah Lee et al. (2026). From the inside out: School stressors identified by autistic and ADHD (AuDHD) students Journal of Research in Special Educational Needs. https://doi.org/10.1111/1471-3802.70192",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1471-3802.70192",
+      "licencia_reportada": "other-oa",
+      "enlace_original": "https://doi.org/10.1111/1471-3802.70192",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7164030801"
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/apa.70826",
+      "titulo": "Problematic Smartphone and Social Media Use Associated Mental Health Outcomes in Children and Young People With ADHD or ASD: A Systematic Review, Meta-Analysis and GRADE.",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Uso problemático de móvil y salud mental",
+      "alcance": "24 estudios en población de 6 a 24 años con TDAH, autismo o síntomas",
+      "pregunta_orientadora": "¿Cuál es la prevalencia y qué asociaciones hay con salud mental y sueño?",
+      "objetivos": "Sintetizar estudios sobre móvil, redes y resultados de salud",
+      "metodologia": "Revisión sistemática y metaanálisis con evaluación GRADE; pocos estudios clínicos de TDAH",
+      "resultados": "En algunas muestras clínicas se informaron asociaciones con depresión y ansiedad; la evidencia sobre prevalencia fue escasa",
+      "conclusiones": "Predominan autoinformes y diseños con limitaciones; no se demuestra que el uso cause los problemas",
+      "bibliografia_relevante": "Carter B et al. (2026). Problematic Smartphone and Social Media Use Associated Mental Health Outcomes in Children and Young People With ADHD or ASD: A Systematic Review, Meta-Analysis and GRADE. Acta paediatrica (Oslo, Norway : 1992). https://doi.org/10.1111/apa.70826",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apa.70826",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147842/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147842"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7225603556"
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/dmcn.70628",
+      "titulo": "Daily life recordings with a multi-sensor wearable in children with attention-deficit/hyperactivity disorder.",
+      "fecha_publicacion": "2026-12-09",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Sensores portátiles y conducta motora cotidiana",
+      "alcance": "50 niños, 20 con TDAH y 30 controles; casa y escuela",
+      "pregunta_orientadora": "¿Las métricas de movimiento dependen del contexto y distinguen grupos?",
+      "objetivos": "Desarrollar y validar de forma cruzada un sistema multisensor",
+      "metodologia": "Estudio de casos y controles con 80 métricas motoras y aprendizaje automático",
+      "resultados": "Algunas métricas diferenciaron grupos más durante tiempo de pantallas en casa que en clase sentada",
+      "conclusiones": "El contexto afecta la señal; la muestra es pequeña y no valida un diagnóstico automático",
+      "bibliografia_relevante": "Salmi J et al. (2026). Daily life recordings with a multi-sensor wearable in children with attention-deficit/hyperactivity disorder. Developmental medicine and child neurology. https://doi.org/10.1111/dmcn.70628",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/dmcn.70628",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43156151/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43156151"
+        }
+      ]
+    },
+    {
+      "doi": "10.1111/sjop.70167",
+      "titulo": "The SKILLS Psychoeducational Programme for Children and Adolescents With ADHD and Their Social Network: Development, Implementation, and Feasibility Findings From Pre-Diagnostic and Digital Versions.",
+      "fecha_publicacion": "2026-12-06",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Factibilidad de un programa psicoeducativo",
+      "alcance": "Niños y adolescentes con TDAH y sus familias en Suecia",
+      "pregunta_orientadora": "¿Son aceptables y viables versiones tempranas y digitales de SKILLS?",
+      "objetivos": "Describir desarrollo, aceptación y uso de formatos",
+      "metodologia": "Cuestionarios de 314 padres, datos de visualizaciones y retención, entrevistas y comentarios",
+      "resultados": "La versión previa al diagnóstico resultó generalmente aceptable; los formatos digitales tuvieron baja retención y barreras de interacción",
+      "conclusiones": "La factibilidad y aceptación no demuestran eficacia; se requieren evaluaciones de resultados",
+      "bibliografia_relevante": "Isaksson J et al. (2026). The SKILLS Psychoeducational Programme for Children and Adolescents With ADHD and Their Social Network: Development, Implementation, and Feasibility Findings From Pre-Diagnostic and Digital Versions. Scandinavian journal of psychology. https://doi.org/10.1111/sjop.70167",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/sjop.70167",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144931/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144931"
+        }
+      ]
+    },
+    {
+      "doi": "10.1136/bmjopen-2026-120979",
+      "titulo": "Association between new cardiovascular disease diagnosis and attention-deficit/hyperactivity disorder treatment discontinuation in adults: a multinational, population-based cohort study.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Journal Article"
+      ],
+      "enfoque": "Diagnóstico cardiovascular e interrupción de medicación",
+      "alcance": "179.206 adultos en registros de siete países",
+      "pregunta_orientadora": "¿Un diagnóstico cardiovascular nuevo se asocia con suspender tratamiento para TDAH?",
+      "objetivos": "Cuantificar interrupción y diferencias por país, edad, sexo y fármaco",
+      "metodologia": "Cohorte poblacional multinacional con datos vinculados y modelo de Cox",
+      "resultados": "Tras diagnóstico cardiovascular, el riesgo de interrupción aumentó ligeramente; HR ajustada agrupada 1,09",
+      "conclusiones": "La comorbilidad demanda atención integrada; los datos observacionales no explican por sí solos las razones individuales",
+      "bibliografia_relevante": "Gillies MB et al. (2026). Association between new cardiovascular disease diagnosis and attention-deficit/hyperactivity disorder treatment discontinuation in adults: a multinational, population-based cohort study. BMJ open. https://doi.org/10.1136/bmjopen-2026-120979",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://bmjopen.bmj.com/content/bmjopen/16/12/e120979.full.pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43149316/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43149316"
+        }
+      ]
+    },
+    {
+      "doi": "10.1145/3848126",
+      "titulo": "Immersive Technology through the Lens of Neurodivergence: A Qualitative Exploration of How People with ADHD and Autistic People Experience Virtual Reality",
+      "fecha_publicacion": "2026-12-15",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Experiencias neurodivergentes con realidad virtual",
+      "alcance": "15 personas con TDAH, autismo o ambos",
+      "pregunta_orientadora": "¿Qué aspectos del diseño de realidad virtual generan barreras o preferencias?",
+      "objetivos": "Explorar experiencias y necesidades de accesibilidad",
+      "metodologia": "Entrevistas semiestructuradas y análisis temático reflexivo",
+      "resultados": "Aparecieron preocupaciones por hardware e interacción y preferencia por controlar estimulación sensorial y carga cognitiva",
+      "conclusiones": "Las recomendaciones de diseño derivan de experiencias cualitativas; no son pruebas de eficacia terapéutica",
+      "bibliografia_relevante": "Anna-Lena Meiners et al. (2026). Immersive Technology through the Lens of Neurodivergence: A Qualitative Exploration of How People with ADHD and Autistic People Experience Virtual Reality ACM Transactions on Accessible Computing. https://doi.org/10.1145/3848126",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://doi.org/10.1145/3848126",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://doi.org/10.1145/3848126",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7213515194"
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s12888-026-08883-4",
+      "titulo": "Disentangling the relationship between mind wandering and symptom dimensions in a non-clinical sample: the key link with ADHD",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Divagación mental y dimensiones de síntomas",
+      "alcance": "384 personas de una muestra no clínica",
+      "pregunta_orientadora": "¿Qué síntomas se relacionan de forma singular con divagación al ajustar otros rasgos?",
+      "objetivos": "Comparar siete dimensiones psicopatológicas",
+      "metodologia": "Modelos multivariados frecuentistas y bayesianos sobre autoinformes",
+      "resultados": "Todas las dimensiones correlacionaron de forma simple; solo síntomas de TDAH mantuvieron asociación única consistente tras ajuste",
+      "conclusiones": "La asociación dimensional no establece diagnóstico ni mecanismo causal",
+      "bibliografia_relevante": "Miha Likar et al. (2026). Disentangling the relationship between mind wandering and symptom dimensions in a non-clinical sample: the key link with ADHD BMC Psychiatry. https://doi.org/10.1186/s12888-026-08883-4",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://doi.org/10.1186/s12888-026-08883-4",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://doi.org/10.1186/s12888-026-08883-4",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7139137805"
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s13584-026-00793-w",
+      "titulo": "Pre-recruitment ADHD and service-related PTSD: evidence from a cohort study of IDF military conscripts to inform military health policy.",
+      "fecha_publicacion": "2026-12-03",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "research-article",
+        "Journal Article"
+      ],
+      "enfoque": "TDAH previo al reclutamiento y TEPT",
+      "alcance": "Cohorte retrospectiva de 1.430.118 conscriptos en Israel",
+      "pregunta_orientadora": "¿Se asocia TDAH previo con TEPT formalmente reconocido durante o después del servicio?",
+      "objetivos": "Examinar asociación ajustada y factores previos",
+      "metodologia": "Registros poblacionales y regresión logística con covariables",
+      "resultados": "TDAH no mostró asociación significativa con TEPT reconocido; OR ajustada 0,959; antecedentes psiquiátricos sí mostraron asociación modesta",
+      "conclusiones": "No respalda exclusión categórica por TDAH; el desenlace registra reconocimiento formal y puede subestimar casos",
+      "bibliografia_relevante": "Porat DB et al. (2026). Pre-recruitment ADHD and service-related PTSD: evidence from a cohort study of IDF military conscripts to inform military health policy. Israel journal of health policy research. https://doi.org/10.1186/s13584-026-00793-w",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://link.springer.com/content/pdf/10.1186/s13584-026-00793-w.pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43127655/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43127655"
+        }
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0362772",
+      "titulo": "What makes change stick? Determinants of behavior change maintenance in adults with ADHD and ADHD-like symptoms: A qualitative study.",
+      "fecha_publicacion": "2026-12-11",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "research-article",
+        "Journal Article"
+      ],
+      "enfoque": "Mantenimiento de cambios de conducta",
+      "alcance": "32 adultos con TDAH diagnosticado o síntomas semejantes",
+      "pregunta_orientadora": "¿Qué ayuda a sostener cambios conductuales en la vida cotidiana?",
+      "objetivos": "Identificar factores personales y del contexto para futuras intervenciones",
+      "metodologia": "Trece grupos focales en línea y análisis temático; mapeo posterior a marco de intervención",
+      "resultados": "Se identificaron seis temas, como estructuras externas, apoyo social, recompensas cercanas y reinicios tras interrupciones",
+      "conclusiones": "Los temas generan objetivos de diseño; no prueban eficacia de una intervención concreta",
+      "bibliografia_relevante": "Langeheine N et al. (2026). What makes change stick? Determinants of behavior change maintenance in adults with ADHD and ADHD-like symptoms: A qualitative study. PloS one. https://doi.org/10.1371/journal.pone.0362772",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0362772&type=printable",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43171381/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43171381"
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/jintelligence14120341",
+      "titulo": "Complementary Contributions of Performance-Based and Self-Reported Executive Function to Reading Comprehension in College Students With and Without ADHD",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Función ejecutiva y comprensión lectora",
+      "alcance": "140 universitarios; 70 con TDAH y 70 sin TDAH",
+      "pregunta_orientadora": "¿Aportan información diferente las tareas y los autoinformes sobre lectura?",
+      "objetivos": "Estimar contribuciones ajustadas por capacidad, vocabulario y diagnóstico",
+      "metodologia": "Pruebas de ejecución, BRIEF-A y modelos de varianza explicada",
+      "resultados": "Las tareas añadieron 16,6 % de varianza y los autoinformes 11,3 % adicional en un orden de entrada; memoria de trabajo aportó especialmente",
+      "conclusiones": "Las medidas son complementarias; asociaciones parecidas en ambos grupos no implican causalidad",
+      "bibliografia_relevante": "Vered Markovich et al. (2026). Complementary Contributions of Performance-Based and Self-Reported Executive Function to Reading Comprehension in College Students With and Without ADHD Journal of Intelligence. https://doi.org/10.3390/jintelligence14120341",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.mdpi.com/2079-3200/14/12/341/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://doi.org/10.3390/jintelligence14120341",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247571249"
+        }
+      ]
+    },
+    {
+      "doi": "10.63330/sasciencesv6n3-020",
+      "titulo": "ENTRE O \"SIM\" FORÇADO E O IMPULSO INCOMPREENDIDO: GÊNERO, CAMUFLAGEM SOCIAL E VULNERABILIDADE RELACIONAL EM ADULTOS COM TEA E TDAH",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "pt",
+      "tipo_publicacion": [],
+      "enfoque": "Género, camuflaje social y vínculos en adultos",
+      "alcance": "Literatura 2014–2026 sobre autismo, TDAH y doble condición; artículo en portugués",
+      "pregunta_orientadora": "¿Cómo se relacionan género y camuflaje con asertividad y experiencias afectivas?",
+      "objetivos": "Comparar interpretaciones de trayectorias relacionales",
+      "metodologia": "Revisión integrativa de PubMed, SciELO, PsycINFO y CAPES",
+      "resultados": "Los autores describen patrones distintos de camuflaje y dificultades relacionales según grupos",
+      "conclusiones": "La síntesis propone enfoques sensibles al género; el resumen no detalla evaluación de calidad ni tamaños de efecto",
+      "bibliografia_relevante": "Marta Batista de Souza Neta (2026). ENTRE O \"SIM\" FORÇADO E O IMPULSO INCOMPREENDIDO: GÊNERO, CAMUFLAGEM SOCIAL E VULNERABILIDADE RELACIONAL EM ADULTOS COM TEA E TDAH South American Sciences. https://doi.org/10.63330/sasciencesv6n3-020",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://southamericansciences.com.br/index.php/sas/article/download/593/715",
+      "licencia_reportada": "cc-by-nc-sa",
+      "enlace_original": "https://doi.org/10.63330/sasciencesv6n3-020",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247587712"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.brainresbull.2026.112270",
+      "titulo": "Mechanism and Research Status of fNIRS Neurofeedback from the Perspective of Neuroplasticity.",
+      "fecha_publicacion": "2026-12-01",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Neurofeedback fNIRS y plasticidad",
+      "alcance": "54 entradas de estudio en varias poblaciones, incluido TDAH",
+      "pregunta_orientadora": "¿Qué efectos y límites metodológicos muestra el neurofeedback fNIRS?",
+      "objetivos": "Revisar mecanismos, autorregulación y transferencia de desempeño",
+      "metodologia": "Revisión narrativa de PubMed, Web of Science y Scopus hasta agosto de 2026",
+      "resultados": "Se describen cambios de señal y resultados variables; aproximadamente 20–30 % de participantes no aprenden a regular la señal",
+      "conclusiones": "La evidencia clínica para TDAH es preliminar; los autores lo consideran experimental y piden ensayos controlados",
+      "bibliografia_relevante": "Wu P et al. (2026). Mechanism and Research Status of fNIRS Neurofeedback from the Perspective of Neuroplasticity. Brain research bulletin. https://doi.org/10.1016/j.brainresbull.2026.112270",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.sciencedirect.com/science/article/pii/S0361923026005575/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192670/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192670"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/17483107.2026.2776783",
+      "titulo": "Design of brain-computer interface systems for attention rehabilitation: a systematic review and preliminary model.",
+      "fecha_publicacion": "2026-12-14",
+      "idioma": "en",
+      "tipo_publicacion": [
+        "Review",
+        "Journal Article"
+      ],
+      "enfoque": "Interfaces cerebro-computador para rehabilitar atención",
+      "alcance": "26 estudios humanos en distintos diagnósticos y poblaciones",
+      "pregunta_orientadora": "¿Qué componentes de diseño se repiten y cómo se evalúan los resultados?",
+      "objetivos": "Sintetizar funciones y proponer un modelo preliminar",
+      "metodologia": "Revisión sistemática de cuatro bases, doble selección y evaluación metodológica",
+      "resultados": "Predominaron sistemas EEG con calibración y adaptación; se reportaron cambios neurales y algunas mejoras conductuales",
+      "conclusiones": "El modelo cerrado propuesto requiere validación prospectiva; no se ha demostrado eficacia específica para TDAH",
+      "bibliografia_relevante": "Nurlatifah I et al. (2026). Design of brain-computer interface systems for attention rehabilitation: a systematic review and preliminary model. Disability and rehabilitation. Assistive technology. https://doi.org/10.1080/17483107.2026.2776783",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enlace_texto_abierto": null,
+      "licencia_reportada": null,
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186084/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186084"
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/youth6040173",
+      "titulo": "Chess-Based Interventions for People with Disabilities and Special Educational Needs: A Systematic Review",
+      "fecha_publicacion": "2026-12-07",
+      "idioma": "en",
+      "tipo_publicacion": [],
+      "enfoque": "Ajedrez como intervención educativa complementaria",
+      "alcance": "Ocho estudios en personas con diversas necesidades y condiciones, entre ellas TDAH",
+      "pregunta_orientadora": "¿Qué resultados cognitivos, escolares o conductuales se han evaluado con ajedrez?",
+      "objetivos": "Reunir y valorar estudios de intervención",
+      "metodologia": "Revisión sistemática de cuatro bases y evaluación de calidad por diseño",
+      "resultados": "Algunos estudios controlados favorecieron resultados matemáticos; hallazgos cognitivos y conductuales fueron inconsistentes",
+      "conclusiones": "La evidencia actual no basta para afirmar eficacia; se necesitan comparaciones mejor diseñadas",
+      "bibliografia_relevante": "Rocío Carballo-Afonso et al. (2026). Chess-Based Interventions for People with Disabilities and Special Educational Needs: A Systematic Review Youth. https://doi.org/10.3390/youth6040173",
+      "bibliografia_citada_por_el_estudio": "No examinada en esta lectura del resumen",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enlace_texto_abierto": "https://www.mdpi.com/2673-995X/6/4/173/pdf",
+      "licencia_reportada": "cc-by",
+      "enlace_original": "https://doi.org/10.3390/youth6040173",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7203640714"
+        }
+      ]
+    }
+  ]
+}

@@ -32,12 +32,17 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: python scripts/collect_candidates.py
-      - name: Publicar referencias sin revisión, con consultas y límites visibles
+      - name: Actualizar bibliografía y estado de acceso de la matriz
+        if: github.event_name != 'push'
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/build_study_matrix.py
+      - name: Publicar referencias y matriz con límites visibles
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/candidates.json
+          git add data/candidates.json data/study_matrix.json data/study_matrix.csv
           if ! git diff --cached --quiet; then
             git commit -m "Actualizar referencias encontradas (sin revisión)"
             git push
