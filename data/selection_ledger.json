@@ -1,0 +1,3867 @@
+{
+  "modulo": "TDAH a lo largo de la vida",
+  "corpus_actualizado_utc": "2026-12-16T13:17:16+00:00",
+  "matriz_actualizada_utc": "2026-12-17T21:26:37+00:00",
+  "total_registros": 173,
+  "con_ficha_de_resumen": 50,
+  "pendientes_de_cribado": 123,
+  "exclusiones_documentadas": 0,
+  "orden_inicial": "Título en orden alfabético; desempate por identificador",
+  "nota": "La búsqueda es limitada y acumulativa. Las fichas son lecturas de resúmenes, no de textos completos. Los registros sin ficha siguen pendientes; no tienen razones de exclusión inventadas.",
+  "consultas_ultima_ejecucion": [
+    {
+      "source": "PubMed",
+      "query": "\"Attention Deficit Disorder with Hyperactivity\"[MeSH Terms] OR ADHD[Title/Abstract] OR \"attention deficit hyperactivity disorder\"[Title/Abstract]",
+      "date_rule": "indexed in PubMed during the previous 30 days (edat)",
+      "reported_matches": 380,
+      "retrieved": 50,
+      "limit": 50,
+      "truncated": true
+    },
+    {
+      "source": "OpenAlex",
+      "query": "attention deficit hyperactivity disorder",
+      "date_rule": "publication date on or after 2026-11-16",
+      "reported_matches": 2727,
+      "retrieved": 50,
+      "limit": 50,
+      "truncated": true
+    }
+  ],
+  "registros": [
+    {
+      "id": "doi:10.1111/1460-6984.70374",
+      "doi": "10.1111/1460-6984.70374",
+      "titulo": "'I Can't Afford to Break Down': An Interpretative Phenomenological Analysis of Parents' Emotional Experiences During the Diagnostic Process of Their Children With Language and Learning Disorders.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43162189/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43162189"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.3760/cma.j.cn511374-20251009-00588",
+      "doi": "10.3760/cma.j.cn511374-20251009-00588",
+      "titulo": "[Genetic and phenotypic profiling of children with Global developmental delay/Intellectual disability associated with chromosomal copy number variations].",
+      "fecha_publicacion_registro": "2026 Dec 10",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43052032/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43052032"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7236570183"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5705/ss.202024.0002",
+      "doi": "10.5705/ss.202024.0002",
+      "titulo": "A Locally Adaptive Algorithm for Multiple Testing with Network Structure",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.5705/ss.202024.0002",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4403902042"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.31234/6rgrb",
+      "doi": "10.31234/6rgrb",
+      "titulo": "A neurodevelopmental model of Avoidant/Restrictive Food Intake Disorder",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.31234/6rgrb",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248756892"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt10.064",
+      "doi": "10.46943/xii.conedu.2026.gt10.064",
+      "titulo": "A PRÁTICA PEDAGÓGICA DO ASSISTENTE EDUCACIONAL DE ALUNOS COM TRANSTORNO DE DÉFICIT DE ATENÇÃO E HIPERATIVIDADE EM CRUZEIRO DO SUL - ACRE",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt10.064",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7240252341"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1523/jneurosci.0698-26.2026",
+      "doi": "10.1523/jneurosci.0698-26.2026",
+      "titulo": "A shared ensemble in the prelimbic cortex links impulsivity and anxiety-like behavior",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1523/jneurosci.0698-26.2026",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7117295139"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.59531/ots.2027.5.1.43-65",
+      "doi": "10.59531/ots.2027.5.1.43-65",
+      "titulo": "Access to religious life and learning religious content: supporting the participation of autistic people and people with ADHD",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.59531/ots.2027.5.1.43-65",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7225434126"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5705/ss.202023.0131",
+      "doi": "10.5705/ss.202023.0131",
+      "titulo": "Adaptive Block Banding Precision Matrix Estimation For Multivariate Longitudinal Data",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.5705/ss.202023.0131",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4411394002"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1097/jac.0000000000000582",
+      "doi": "10.1097/jac.0000000000000582",
+      "titulo": "Addressing Pediatric Behavioral and Mental Health Concerns by Integrating Community Health Workers in a Primary Care Clinic: An Analysis of Goals and Progression toward Completion.",
+      "fecha_publicacion_registro": "2027 Jan-Mar 01",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43074147/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43074147"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53141",
+      "doi": "10.69018/jiaap.2027.53141",
+      "titulo": "ADHD Burnout in the Age of Social Media and Productivity Culture- A Narrative Review",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.69018/jiaap.2027.53141",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251817860"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jaac.2026.12.003",
+      "doi": "10.1016/j.jaac.2026.12.003",
+      "titulo": "Age-Based and Person-Centered Stratification of Risk for Suicide in Child Psychiatric Outpatients.",
+      "fecha_publicacion_registro": "2026 Dec 11",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43172397/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43172397"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.3238/arztebl.m2026.0198",
+      "doi": "10.3238/arztebl.m2026.0198",
+      "titulo": "Aggressive Behavior and Impulse Control Disorder in Childhood and Adolescence: Evaluation, Differentiation, and Treatment Options.",
+      "fecha_publicacion_registro": "2027 Jan 20",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43165454/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43165454"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.pnpbp.2026.112016",
+      "doi": "10.1016/j.pnpbp.2026.112016",
+      "titulo": "Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 20",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43103686/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43103686"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Inmunidad e infecciones infantiles en TDAH persistente",
+      "alcance": "64 adultos con TDAH y 36 controles"
+    },
+    {
+      "id": "doi:10.1016/j.braindev.2026.104629",
+      "doi": "10.1016/j.braindev.2026.104629",
+      "titulo": "Applicability of a brief 10-min actigraph recording for assessing and characterizing hyperactivity in children with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192150/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192150"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Actigrafía breve para evaluar hiperactividad",
+      "alcance": "252 niños de 4 a 15 años en tres grupos: TDAH, TDAH con autismo y desarrollo típico"
+    },
+    {
+      "id": "doi:10.1186/s11689-026-09746-5",
+      "doi": "10.1186/s11689-026-09746-5",
+      "titulo": "Assessing parent-cocreated daily health outcomes associated with sensory reactivity in children with neurodevelopmental disorders undergoing bumetanide treatment: a multiple-baseline single-case experimental design",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1186/s11689-026-09746-5",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7155363856"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117590",
+      "doi": "10.1016/j.psychres.2026.117590",
+      "titulo": "Assessment of glymphatic function in children and adolescents with attention-deficit/hyperactivity disorder and its presentations.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43025277/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43025277"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jpsychires.2026.12.007",
+      "doi": "10.1016/j.jpsychires.2026.12.007",
+      "titulo": "Association between having an older child with a neurodevelopmental disorder and mother-to-infant bonding: the Tohoku Medical Megabank Project Birth and Three-Generation Cohort Study.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148259/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148259"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1136/bmjopen-2026-120979",
+      "doi": "10.1136/bmjopen-2026-120979",
+      "titulo": "Association between new cardiovascular disease diagnosis and attention-deficit/hyperactivity disorder treatment discontinuation in adults: a multinational, population-based cohort study.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43149316/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43149316"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Diagnóstico cardiovascular e interrupción de medicación",
+      "alcance": "179.206 adultos en registros de siete países"
+    },
+    {
+      "id": "doi:10.1007/s00787-026-03272-4",
+      "doi": "10.1007/s00787-026-03272-4",
+      "titulo": "Associations between ADHD symptoms and daily life executive functioning: the mediating role of sleep problems in school-aged children with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147256/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147256"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247585324"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Sueño, inatención y función ejecutiva cotidiana",
+      "alcance": "189 niños de 6 a 12 años con diagnóstico de TDAH"
+    },
+    {
+      "id": "doi:10.4062/biomolther.2026.212",
+      "doi": "10.4062/biomolther.2026.212",
+      "titulo": "Astrocytic Mitochondria in Astrocyte–Neuron Communication: Mechanisms and Therapeutic Opportunities",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.4062/biomolther.2026.212",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247601376"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117675",
+      "doi": "10.1016/j.psychres.2026.117675",
+      "titulo": "Atomoxetine for nonsuicidal self-injury in adolescents with full and subthreshold ADHD: a 12-week naturalistic open-label trial.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144657/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144657"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Atomoxetina y autolesión no suicida",
+      "alcance": "82 adolescentes iniciaron tratamiento; análisis principal de 65 que completaron 12 semanas"
+    },
+    {
+      "id": "doi:10.1016/j.chc.2026.08.001",
+      "doi": "10.1016/j.chc.2026.08.001",
+      "titulo": "Attention Deficit Hyperactivity Disorder and Disruptive Behavior Disorders.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43051728/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43051728"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1001/jama.2026.21381",
+      "doi": "10.1001/jama.2026.21381",
+      "titulo": "Attention-Deficit/Hyperactivity Disorder: A Review.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147548/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147548"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Panorama de diagnóstico y tratamiento del TDAH",
+      "alcance": "Niñez, adolescencia y adultez; atención clínica"
+    },
+    {
+      "id": "doi:10.1002/eat.70287",
+      "doi": "10.1002/eat.70287",
+      "titulo": "Autism Terminology and Deficit-Based Framing in Eating Disorder Research: A Lived Experience Response to Saure et al. (2026).",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43149533/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43149533"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "doi": "10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "titulo": "Avaliação Funcional e Análise Funcional Experimental Para Intervenção do Transtorno do Déficit de Atenção de Hiperatividade",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.18606/2318-1419/amazonia.sci.health.v14n2p16-28",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250345950"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "doi": "10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "titulo": "Avaliação Funcional e Análise Funcional Experimental Para Intervenção do Transtorno do Déficit de Atenção de Hiperatividade",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.18606/2318-1419/amazonia.sci.health.v14n3p2-15",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250355487"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/87565641.2026.2775554",
+      "doi": "10.1080/87565641.2026.2775554",
+      "titulo": "Behavioral Symptoms and Sensory Processing Associated with School Functioning in Children with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 12",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43179156/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43179156"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Procesamiento sensorial y funcionamiento escolar",
+      "alcance": "64 niños con TDAH y 73 pares con desarrollo típico"
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.074",
+      "doi": "10.58346/jowua.2026.i4.074",
+      "titulo": "Beyond Single-Modality ADHD Detection: A Critical Review of EEG, Speech, and Emerging Multimodal Deep Learning Frameworks",
+      "fecha_publicacion_registro": "2026-12-30",
+      "enlace_original": "https://doi.org/10.58346/jowua.2026.i4.074",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248840171"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.bbi.2026.107328",
+      "doi": "10.1016/j.bbi.2026.107328",
+      "titulo": "BL1711, a combination of Bifidobacterium bifidum PB17 and Limosilactobacillus reuteri PL11, attenuates ADHD-related behavioral phenotypes in male spontaneously hypertensive rats in association with the modulation of catecholaminergic and inflammatory markers.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192613/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192613"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Microbiota y fenotipos conductuales relacionados con TDAH",
+      "alcance": "Ratones, ratas macho espontáneamente hipertensas y células; no personas"
+    },
+    {
+      "id": "doi:10.58347/tml.2026.1769b",
+      "doi": "10.58347/tml.2026.1769b",
+      "titulo": "Centanafadine (Simtriyo) for ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43111991/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43111991"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7241976921"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.61440/jghsm.2026.v2.66",
+      "doi": "10.61440/jghsm.2026.v2.66",
+      "titulo": "Cerebral Palsy: Etiology and Recovery",
+      "fecha_publicacion_registro": "2026-12-31",
+      "enlace_original": "https://doi.org/10.61440/jghsm.2026.v2.66",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250384889"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.3390/youth6040173",
+      "doi": "10.3390/youth6040173",
+      "titulo": "Chess-Based Interventions for People with Disabilities and Special Educational Needs: A Systematic Review",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.3390/youth6040173",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7203640714"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Ajedrez como intervención educativa complementaria",
+      "alcance": "Ocho estudios en personas con diversas necesidades y condiciones, entre ellas TDAH"
+    },
+    {
+      "id": "doi:10.1016/j.jaip.2026.11.026",
+      "doi": "10.1016/j.jaip.2026.11.026",
+      "titulo": "Childhood Asthma and ADHD: A Prospective Study of Bidirectional Longitudinal Associations.",
+      "fecha_publicacion_registro": "2026 Dec 5",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143169/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143169"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Asma infantil y síntomas de TDAH",
+      "alcance": "Cohorte de 700 niños seguidos desde el embarazo hasta los diez años"
+    },
+    {
+      "id": "doi:10.1016/j.pnpbp.2026.112027",
+      "doi": "10.1016/j.pnpbp.2026.112027",
+      "titulo": "Circadian phenotypes across mental disorders: molecular mechanisms, biological timing, and opportunities for precision psychiatry.",
+      "fecha_publicacion_registro": "2026 Dec 20",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43110099/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43110099"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1038/s41431-026-02267-8",
+      "doi": "10.1038/s41431-026-02267-8",
+      "titulo": "Clinical and genetic characteristics of KIF1A-related neurological diseases in 37 Chinese patients.",
+      "fecha_publicacion_registro": "2026 Dec 8",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43155179/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43155179"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5409/wjcp.120203",
+      "doi": "10.5409/wjcp.120203",
+      "titulo": "Clinical guidelines for the diagnosis and management of pediatric fecal incontinence: A comprehensive review and treatment algorithm",
+      "fecha_publicacion_registro": "2026-12-09",
+      "enlace_original": "https://doi.org/10.5409/wjcp.120203",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7163172715"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1186/s40479-026-00386-8",
+      "doi": "10.1186/s40479-026-00386-8",
+      "titulo": "Clinical outcomes following the Transitional Age Youth Self-Harm (TaySH) Program: the exploratory associations with childhood trauma",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.1186/s40479-026-00386-8",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7172253522"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.biopsycho.2026.109441",
+      "doi": "10.1016/j.biopsycho.2026.109441",
+      "titulo": "Cognitive Control, Low Beta Power and Habitual Worry in Adult ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 5",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143167/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143167"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Control cognitivo, preocupación y actividad beta",
+      "alcance": "80 adultos seleccionados por síntomas altos o bajos de TDAH"
+    },
+    {
+      "id": "doi:10.1002/jcv2.70191",
+      "doi": "10.1002/jcv2.70191",
+      "titulo": "Cognitive disengagement syndrome: Psychiatric comorbidity in the northern Finland birth cohort 1986.",
+      "fecha_publicacion_registro": "2026 Dec 10",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43169722/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43169722"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Síndrome de desconexión cognitiva y comorbilidad",
+      "alcance": "Cohorte finlandesa seguida de la adolescencia a los 34 años"
+    },
+    {
+      "id": "doi:10.1016/j.jpsychires.2026.12.012",
+      "doi": "10.1016/j.jpsychires.2026.12.012",
+      "titulo": "Cognitive-motivational pathways to obsessive-compulsive symptoms in adults with ADHD: A cross-sectional study.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43142777/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43142777"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Compulsividad e impulsividad en adultos con TDAH",
+      "alcance": "60 adultos con TDAH y 60 controles pareados"
+    },
+    {
+      "id": "doi:10.1080/21622965.2026.2774875",
+      "doi": "10.1080/21622965.2026.2774875",
+      "titulo": "Comparative effects of single-bout exercise type and dose on executive function in ADHD: a systematic review and bayesian dose-response network meta-analysis.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43190409/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43190409"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Ejercicio agudo y función ejecutiva",
+      "alcance": "23 estudios experimentales en personas con TDAH"
+    },
+    {
+      "id": "doi:10.1080/09297049.2026.2771270",
+      "doi": "10.1080/09297049.2026.2771270",
+      "titulo": "Comparative efficacy of methylphenidate versus atomoxetine in the treatment of children and adolescents with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis.",
+      "fecha_publicacion_registro": "2026 Dec 13",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43182093/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43182093"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Metilfenidato frente a atomoxetina",
+      "alcance": "12 ensayos aleatorizados con 1771 niños y adolescentes"
+    },
+    {
+      "id": "doi:10.1176/appi.prcp.3276670",
+      "doi": "10.1176/appi.prcp.3276670",
+      "titulo": "Comparison of Behavioral Health Diagnoses in a Violent Death Reporting System With Medicaid Claims Data Among Youth Suicide Decedents.",
+      "fecha_publicacion_registro": "2026 Dec 10",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43169466/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43169466"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.3390/jintelligence14120341",
+      "doi": "10.3390/jintelligence14120341",
+      "titulo": "Complementary Contributions of Performance-Based and Self-Reported Executive Function to Reading Comprehension in College Students With and Without ADHD",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.3390/jintelligence14120341",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247571249"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Función ejecutiva y comprensión lectora",
+      "alcance": "140 universitarios; 70 con TDAH y 70 sin TDAH"
+    },
+    {
+      "id": "doi:10.24884/2219-8245-2026-18-4-23-37",
+      "doi": "10.24884/2219-8245-2026-18-4-23-37",
+      "titulo": "Comprehensive Assessment of Infants: Psychophysiological Development and Characteristics of Immune Responses",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.24884/2219-8245-2026-18-4-23-37",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248769244"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1152/jn.90032.2026",
+      "doi": "10.1152/jn.90032.2026",
+      "titulo": "Control of MovementBehavioral Relevance Coding in Human Area 46 Precedes Selective Motor Activation to Action Targets",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1152/jn.90032.2026",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7161640895"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1007/s12031-026-02622-w",
+      "doi": "10.1007/s12031-026-02622-w",
+      "titulo": "Correction: Expression Patterns of miRNAs in Egyptian Children with ADHD: Clinical Study with Correlation Analysis.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43145220/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43145220"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247596885"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.biopsych.2026.11.014",
+      "doi": "10.1016/j.biopsych.2026.11.014",
+      "titulo": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148808/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148808"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Patrones corticales compartidos entre diagnósticos",
+      "alcance": "14.704 personas entre pacientes y controles; diez condiciones, incluido TDAH"
+    },
+    {
+      "id": "doi:10.1007/s10578-026-02149-6",
+      "doi": "10.1007/s10578-026-02149-6",
+      "titulo": "Daily Dynamics of Child Emotional Outbursts and Maternal Mood, Self-Efficacy, and Executive Functioning.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43145238/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43145238"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Estallidos emocionales infantiles y bienestar materno",
+      "alcance": "37 madres de niños de 6 a 8 años con TDAH y estallidos emocionales"
+    },
+    {
+      "id": "doi:10.1111/dmcn.70628",
+      "doi": "10.1111/dmcn.70628",
+      "titulo": "Daily life recordings with a multi-sensor wearable in children with attention-deficit/hyperactivity disorder.",
+      "fecha_publicacion_registro": "2026 Dec 9",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43156151/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43156151"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Sensores portátiles y conducta motora cotidiana",
+      "alcance": "50 niños, 20 con TDAH y 30 controles; casa y escuela"
+    },
+    {
+      "id": "doi:10.1177/01461672261508538",
+      "doi": "10.1177/01461672261508538",
+      "titulo": "De-Gendering in Impressions of Autistic Men and Women: Implications for Mechanistic Dehumanization and Infantilization.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43183082/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43183082"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.22034/rj.2027.4237.1",
+      "doi": "10.22034/rj.2027.4237.1",
+      "titulo": "Deciphering Persian Rehabilitation Research Indexed in the ISC Database",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.22034/rj.2027.4237.1",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250202910"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/17483107.2026.2776783",
+      "doi": "10.1080/17483107.2026.2776783",
+      "titulo": "Design of brain-computer interface systems for attention rehabilitation: a systematic review and preliminary model.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186084/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186084"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Interfaces cerebro-computador para rehabilitar atención",
+      "alcance": "26 estudios humanos en distintos diagnósticos y poblaciones"
+    },
+    {
+      "id": "doi:10.1016/j.ridd.2026.105447",
+      "doi": "10.1016/j.ridd.2026.105447",
+      "titulo": "Developmental trajectories of CPT performance in children, adolescents, and young adults with and without a diagnosis ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148500/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148500"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Trayectorias de atención sostenida",
+      "alcance": "702 participantes con TDAH, síntomas subumbrales o controles seguidos hasta 12 años"
+    },
+    {
+      "id": "doi:10.1186/s12888-026-08883-4",
+      "doi": "10.1186/s12888-026-08883-4",
+      "titulo": "Disentangling the relationship between mind wandering and symptom dimensions in a non-clinical sample: the key link with ADHD",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.1186/s12888-026-08883-4",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7139137805"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Divagación mental y dimensiones de síntomas",
+      "alcance": "384 personas de una muestra no clínica"
+    },
+    {
+      "id": "doi:10.1016/j.chc.2026.08.005",
+      "doi": "10.1016/j.chc.2026.08.005",
+      "titulo": "Disruptive Mood Dysregulation Disorder and Atypical Antipsychotics.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43051731/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43051731"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1038/s41598-026-75951-w",
+      "doi": "10.1038/s41598-026-75951-w",
+      "titulo": "Distinct eating disorder symptom profiles among transgender, gender diverse and cisgender people are associated with neurodivergent traits and gender dysphoria",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.1038/s41598-026-75951-w",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7169795402"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1111/bph.70766",
+      "doi": "10.1111/bph.70766",
+      "titulo": "Dizocilpine‐derived K2060 exhibits enhanced blockage at NMDA receptors with impaired Mg 2+ block and provides strong protection against audiogenic seizures",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1111/bph.70766",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7221716729"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.ridd.2026.105466",
+      "doi": "10.1016/j.ridd.2026.105466",
+      "titulo": "Dose-response patterns of exercise for improving executive function in children and adolescents with autism spectrum disorder or attention-deficit/hyperactivity disorder: A systematic review and dose-response meta-analysis.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186471/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186471"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Dosis de ejercicio y función ejecutiva",
+      "alcance": "38 ensayos con 1381 participantes de 5 a 18 años con autismo o TDAH"
+    },
+    {
+      "id": "doi:10.64388/ire1726068",
+      "doi": "10.64388/ire1726068",
+      "titulo": "E- Waste in India: Law, Technology and Sustainability",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.64388/ire1726068",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7242158140"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1007/978-3-032-43784-6_15",
+      "doi": "10.1007/978-3-032-43784-6_15",
+      "titulo": "Early ADHD Prediction Using Support Vector Machines and Neuroimaging Data",
+      "fecha_publicacion_registro": "2027-02-12",
+      "enlace_original": "https://doi.org/10.1007/978-3-032-43784-6_15",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7239430392"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.ecoenv.2026.121154",
+      "doi": "10.1016/j.ecoenv.2026.121154",
+      "titulo": "Early-life ambient air pollution and ADHD and autism: A systematic review of developmental exposure-timing patterns.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192281/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192281"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Contaminación temprana y neurodesarrollo",
+      "alcance": "42 estudios observacionales de menores de 18 años; 28 sobre TDAH"
+    },
+    {
+      "id": "doi:10.35429/ejs.2026.13.23.3.1.10",
+      "doi": "10.35429/ejs.2026.13.23.3.1.10",
+      "titulo": "Education 5.0 and cognitive inclusion: Cyber-Physical Perspectives on Neurodiversity in Higher Education",
+      "fecha_publicacion_registro": "2026-12-30",
+      "enlace_original": "https://doi.org/10.35429/ejs.2026.13.23.3.1.10",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7204705229"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.66224/jsportbiomech.12.4.986",
+      "doi": "10.66224/jsportbiomech.12.4.986",
+      "titulo": "Effects of Neuromuscular Electrical Stimulation Combined with Resistance Training on Muscle Strength and Body Composition in Strength Athletes",
+      "fecha_publicacion_registro": "2027-02-01",
+      "enlace_original": "https://doi.org/10.66224/jsportbiomech.12.4.986",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248864316"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jep.2026.122706",
+      "doi": "10.1016/j.jep.2026.122706",
+      "titulo": "Effects of phytocannabinoid-rich hemp extracts from Turkish industrial cannabis cultivars on scopolamine-induced cognitive impairment in rats.",
+      "fecha_publicacion_registro": "2027 Feb 28",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43110068/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43110068"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.69900/ag.v7i1.776",
+      "doi": "10.69900/ag.v7i1.776",
+      "titulo": "Efforts to Instill the Values of Maqashid Sharia through Islamic Education to Develop Students’ Excellent Character at MTs Nurul Islam, Slatri Village",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.69900/ag.v7i1.776",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7241983998"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.63330/sasciencesv6n3-020",
+      "doi": "10.63330/sasciencesv6n3-020",
+      "titulo": "ENTRE O \"SIM\" FORÇADO E O IMPULSO INCOMPREENDIDO: GÊNERO, CAMUFLAGEM SOCIAL E VULNERABILIDADE RELACIONAL EM ADULTOS COM TEA E TDAH",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.63330/sasciencesv6n3-020",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247587712"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Género, camuflaje social y vínculos en adultos",
+      "alcance": "Literatura 2014–2026 sobre autismo, TDAH y doble condición; artículo en portugués"
+    },
+    {
+      "id": "doi:10.63056/academia.4.4(b).2025.1696",
+      "doi": "10.63056/academia.4.4(b).2025.1696",
+      "titulo": "Evaluate the Quality of Life of Caregivers with Pediatric Neurological Disorder in Karachi (Cross-Sectional Study)",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.63056/academia.4.4%28b%29.2025.1696",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7149573686"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.59519/8201",
+      "doi": "10.59519/8201",
+      "titulo": "Experiences of Growth of Parents of Children with Disabilities: A Qualitative Study",
+      "fecha_publicacion_registro": "2026-12-30",
+      "enlace_original": "https://doi.org/10.59519/8201",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7212057280"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1111/cch.70390",
+      "doi": "10.1111/cch.70390",
+      "titulo": "Experiences, Responses, and Perceived Needs in Siblings of Children With Developmental Disorders.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43113035/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43113035"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1093/ijnp/pyag053",
+      "doi": "10.1093/ijnp/pyag053",
+      "titulo": "Exploratory immunometabolic biotypes in adolescents with ADHD: links to clinical symptoms and impulse control function.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192976/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192976"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Biotipos inmunometabólicos exploratorios",
+      "alcance": "92 adolescentes con TDAH y 87 controles"
+    },
+    {
+      "id": "doi:10.1002/pmh.70119",
+      "doi": "10.1002/pmh.70119",
+      "titulo": "Exploring Clinician Gender Bias in the Diagnosis of Attention-Deficit/Hyperactivity Disorder and Borderline Personality Disorder in Adolescents.",
+      "fecha_publicacion_registro": "2027 Feb",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43114760/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43114760"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1108/mhdt-02-2026-0016",
+      "doi": "10.1108/mhdt-02-2026-0016",
+      "titulo": "Exploring clinician perspectives on virtual reality for body dysmorphic disorder: a qualitative study",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1108/mhdt-02-2026-0016",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7246518648"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/09297049.2026.2775942",
+      "doi": "10.1080/09297049.2026.2775942",
+      "titulo": "Exploring executive function heterogeneity: how comorbid depressive symptoms relate to specific neurocognitive profiles in adolescents with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43188689/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43188689"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Síntomas depresivos y función ejecutiva",
+      "alcance": "109 adolescentes con TDAH; 31 con síntomas depresivos clínicamente significativos"
+    },
+    {
+      "id": "doi:10.1007/s00406-026-02458-w",
+      "doi": "10.1007/s00406-026-02458-w",
+      "titulo": "Factor structure and clinical correlates of ADHD-like symptoms in adults with mood disorders.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43190787/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43190787"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Estructura de síntomas semejantes al TDAH en trastornos del ánimo",
+      "alcance": "820 adultos con depresión mayor o trastorno bipolar en Corea"
+    },
+    {
+      "id": "doi:10.65696/001c.177095",
+      "doi": "10.65696/001c.177095",
+      "titulo": "Flourishing in Mothers Caring for Young Children With ASD (Autism Spectrum Disorder): A Phenomenological Study",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.65696/001c.177095",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248761719"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt01.035",
+      "doi": "10.46943/xii.conedu.2026.gt01.035",
+      "titulo": "FORMAÇÃO CONTINUADA DE PROFESSORES E A PROMOÇÃO DA APRENDIZAGEM DE DISCENTES COM TRANSTORNO DE DÉFICT DE ATENÇÃO E HIPERATIVIDADE",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt01.035",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7239373057"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.neubiorev.2026.107135",
+      "doi": "10.1016/j.neubiorev.2026.107135",
+      "titulo": "From bibliometric growth to translational integration: A systematic-bibliometric review of delay discounting neuroscience across humans and non-human animals.",
+      "fecha_publicacion_registro": "2026 Dec 11",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43172493/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43172493"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.60149/mlow5400",
+      "doi": "10.60149/mlow5400",
+      "titulo": "From Fairy Tales to Algorithms: AI-Enhanced Bibliotherapy for Mental Health",
+      "fecha_publicacion_registro": "2026-12-31",
+      "enlace_original": "https://doi.org/10.60149/mlow5400",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7252247437"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1111/1471-3802.70192",
+      "doi": "10.1111/1471-3802.70192",
+      "titulo": "From the inside out: School stressors identified by autistic and ADHD (AuDHD) students",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1111/1471-3802.70192",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7164030801"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Estresores escolares desde la voz de estudiantes",
+      "alcance": "31 estudiantes con autismo y TDAH simultáneos; edad media 12 años"
+    },
+    {
+      "id": "doi:10.5705/ss.202024.0342",
+      "doi": "10.5705/ss.202024.0342",
+      "titulo": "Functional Tensor Regression",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.5705/ss.202024.0342",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4411571367"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.54337/aau872997246",
+      "doi": "10.54337/aau872997246",
+      "titulo": "Future Mental Healthcare Capacity Demand: Perspectives on ADHD Assessment in Denmark",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.54337/aau872997246",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248762431"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1109/jbhi.2026.3760042",
+      "doi": "10.1109/jbhi.2026.3760042",
+      "titulo": "Generalizability of Self-Supervised Learning Methods for Brain Disorder Classification Using Resting-State fMRI.",
+      "fecha_publicacion_registro": "2026 Dec 3",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43131247/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43131247"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1038/s41588-026-02881-8",
+      "doi": "10.1038/s41588-026-02881-8",
+      "titulo": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea.",
+      "fecha_publicacion_registro": "2026 Dec 10",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43167359/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43167359"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1523/jneurosci.1346-26.2026",
+      "doi": "10.1523/jneurosci.1346-26.2026",
+      "titulo": "Gradients of function between sensory drive and working memory in human frontal cortex",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1523/jneurosci.1346-26.2026",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7204549002"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.66224/jsportbiomech.12.4.710",
+      "doi": "10.66224/jsportbiomech.12.4.710",
+      "titulo": "High-Intensity Interval Training on an Aquatic Treadmill in Professional Futsal Players: Effect on Postural Control and Jump-Landing Biomechanics",
+      "fecha_publicacion_registro": "2027-02-01",
+      "enlace_original": "https://doi.org/10.66224/jsportbiomech.12.4.710",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248776734"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117563",
+      "doi": "10.1016/j.psychres.2026.117563",
+      "titulo": "Higher education adjustment and support needs among Chinese university students with ASD, ADHD, and SpLD: a call for comprehensive reassessment and support.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/42998509/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "42998509"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1192/j.eurpsy.2026.12294",
+      "doi": "10.1192/j.eurpsy.2026.12294",
+      "titulo": "How is chronic loneliness described and measured in research? A systematic review and content analysis of the term (1984–2026)",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.1192/j.eurpsy.2026.12294",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4410985985"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.15277/bjd.2026.517",
+      "doi": "10.15277/bjd.2026.517",
+      "titulo": "Hybrid closed-loop insulin treatment in type 1 diabetes and disordered eating: a case series",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.15277/bjd.2026.517",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248769094"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.25259/jksus_1336_2025",
+      "doi": "10.25259/jksus_1336_2025",
+      "titulo": "Identification and characterization of novel genetic variants in alport syndrome using whole exome sequencing in a Saudi Arabian cohort",
+      "fecha_publicacion_registro": "2026-12-30",
+      "enlace_original": "https://doi.org/10.25259/jksus_1336_2025",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7241625403"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1145/3848126",
+      "doi": "10.1145/3848126",
+      "titulo": "Immersive Technology through the Lens of Neurodivergence: A Qualitative Exploration of How People with ADHD and Autistic People Experience Virtual Reality",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1145/3848126",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7213515194"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Experiencias neurodivergentes con realidad virtual",
+      "alcance": "15 personas con TDAH, autismo o ambos"
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt11.016",
+      "doi": "10.46943/xii.conedu.2026.gt11.016",
+      "titulo": "INCLUSÃO SOCIAL, SENTIDO DE VIDA E DIVERSIDADE: ENCONTROS EM BRINQUEDOTECA UNIVERSITÁRIA",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt11.016",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7240095072"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1007/s10803-026-07637-1",
+      "doi": "10.1007/s10803-026-07637-1",
+      "titulo": "Information Quality of French-Language TikTok Videos on Autism, ADHD, and Dyslexia: an Evaluation by Specialized Clinicians.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43137671/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43137671"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Calidad de información sobre neurodesarrollo en TikTok",
+      "alcance": "109 videos en francés sobre autismo, TDAH o dislexia"
+    },
+    {
+      "id": "doi:10.24135/qjhrxh24",
+      "doi": "10.24135/qjhrxh24",
+      "titulo": "Learning from Creativity: Lessons from Creating a Video Game about Mental Illness among Asian New Zealanders",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.24135/qjhrxh24",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7246297679"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5281/zenodo.24705223",
+      "doi": "10.5281/zenodo.24705223",
+      "titulo": "LectureLens: AI-powered on-demand lecture summarisation for inclusive learning",
+      "fecha_publicacion_registro": "2026-12-17",
+      "enlace_original": "https://doi.org/10.5281/zenodo.24705223",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7241989535"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.3346/jkms.2027.42.e65",
+      "doi": "10.3346/jkms.2027.42.e65",
+      "titulo": "Long-term Safety of Attention-Deficit/Hyperactivity Disorder Medications in Real-World Settings: A Systematic Review of Observational Studies",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.3346/jkms.2027.42.e65",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7225088224"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.brainresbull.2026.112270",
+      "doi": "10.1016/j.brainresbull.2026.112270",
+      "titulo": "Mechanism and Research Status of fNIRS Neurofeedback from the Perspective of Neuroplasticity.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192670/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192670"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Neurofeedback fNIRS y plasticidad",
+      "alcance": "54 entradas de estudio en varias poblaciones, incluido TDAH"
+    },
+    {
+      "id": "doi:10.1055/a-3003-4580",
+      "doi": "10.1055/a-3003-4580",
+      "titulo": "Mental Health and Behavioral Difficulties in Children with Rare Neonatal Gastrointestinal Surgical Conditions: A Systematic Literature Review and Meta-Analysis.",
+      "fecha_publicacion_registro": "2026 Dec 8",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43044678/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43044678"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jpsychires.2026.11.023",
+      "doi": "10.1016/j.jpsychires.2026.11.023",
+      "titulo": "Mental health and biological factors associated with lifetime suicidal behaviour among men in prison: a cross-sectional secondary analysis.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43103176/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43103176"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1007/s40653-026-01000-3",
+      "doi": "10.1007/s40653-026-01000-3",
+      "titulo": "Mental Health Characteristics, Referral Reasons, and Service Engagement Among Court-Referred Youth: A Four-Year Cohort Study.",
+      "fecha_publicacion_registro": "2027 Mar",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43106925/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43106925"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.24875/j.gamo.m26000287",
+      "doi": "10.24875/j.gamo.m26000287",
+      "titulo": "Mexican consensus on breast cancer 2025: multidisciplinary care for breast cancer",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.24875/j.gamo.m26000287",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7128734563"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/19490976.2026.2755648",
+      "doi": "10.1080/19490976.2026.2755648",
+      "titulo": "Modulation of neuroimmunity by early-life microbiota colonization.",
+      "fecha_publicacion_registro": "2026 Dec 31",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43055285/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43055285"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt10.047",
+      "doi": "10.46943/xii.conedu.2026.gt10.047",
+      "titulo": "MONITORIA INCLUSIVA NO CAVN: ESTRATÉGIAS DE PERMANÊNCIA E ÊXITO NA EDUCAÇÃO PROFISSIONAL",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt10.047",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7240218860"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1038/s41380-026-03942-4",
+      "doi": "10.1038/s41380-026-03942-4",
+      "titulo": "Multi-ancestry phenotypic and genetic analyses demonstrate a pervasive role of physical activity in mental health.",
+      "fecha_publicacion_registro": "2026 Dec 8",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43155137/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43155137"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1186/s12940-026-01365-w",
+      "doi": "10.1186/s12940-026-01365-w",
+      "titulo": "Multi-generational exposure to glyphosate and glyphosate-based herbicides induces neurobehavioral alterations in Sprague-Dawley rats",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1186/s12940-026-01365-w",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7168236026"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.52403/gijhsr.20260303",
+      "doi": "10.52403/gijhsr.20260303",
+      "titulo": "Nasal in-situ Transferosomes as a Platform Technology for Nose-to-Brain Drug Delivery",
+      "fecha_publicacion_registro": "2027-07-13",
+      "enlace_original": "https://doi.org/10.52403/gijhsr.20260303",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7196990882"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1186/s12888-026-08952-8",
+      "doi": "10.1186/s12888-026-08952-8",
+      "titulo": "Negative life events, personality traits, and depressive and anxiety symptoms in adolescents and young adults with first-episode depressive disorder: a cross-sectional study",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1186/s12888-026-08952-8",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7162451364"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117570",
+      "doi": "10.1016/j.psychres.2026.117570",
+      "titulo": "Neural processing dynamics and social cognition in children with ADHD: a dimensional EEG/ERP approach.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43019810/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43019810"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5281/zenodo.18397931",
+      "doi": "10.5281/zenodo.18397931",
+      "titulo": "NeuroAI – An AI-Powered Personalized Learning Tutor for Students with Diverse Learning Challenges",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.5281/zenodo.18397931",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7125945949"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "openalex:https://openalex.org/W7222991623",
+      "doi": null,
+      "titulo": "Neurodiversity in Information Systems Research: A Review of the Literature and Research Agenda",
+      "fecha_publicacion_registro": "2026-12-14",
+      "enlace_original": "https://openalex.org/W7222991623",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7222991623"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1017/s1355617726102513",
+      "doi": "10.1017/s1355617726102513",
+      "titulo": "Neuropsychological profiles of intellectually gifted children with ADHD: A systematic review.",
+      "fecha_publicacion_registro": "2026 Dec 11",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43168507/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43168507"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Altas capacidades y perfil neuropsicológico del TDAH",
+      "alcance": "Siete estudios en niños y adolescentes con alta capacidad y TDAH"
+    },
+    {
+      "id": "doi:10.1093/brain/awag358",
+      "doi": "10.1093/brain/awag358",
+      "titulo": "Nicotinamide rescues lipid and glycosylation defects in DHDDS -related myoclonus epilepsy and ataxia",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1093/brain/awag358",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7163661091"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt10.045",
+      "doi": "10.46943/xii.conedu.2026.gt10.045",
+      "titulo": "O PAPEL DO PSICOPEDAGOGO ESCOLAR NA ORIENTAÇÃO DO TRABALHO DOCENTE NA ADAPTAÇÃO DE ATIVIDADES PEDAGÓGICAS PARA ESTUDANTES NEURODIVERGENTES",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt10.045",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7240267240"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1007/s10591-026-09813-y",
+      "doi": "10.1007/s10591-026-09813-y",
+      "titulo": "Parallel Pressures: A Dyadic Examination of Parenting Stress and Relationship Quality in Neurodiverse Family Systems",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.1007/s10591-026-09813-y",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7203831470"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El resumen trata TDAH dentro de un tema conexo; se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "OpenAlex",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Estrés parental y relación de pareja",
+      "alcance": "48 parejas convivientes con un hijo con autismo o TDAH"
+    },
+    {
+      "id": "doi:10.31234/5t28g",
+      "doi": "10.31234/5t28g",
+      "titulo": "Peer Victimisation, Maltreatment and Mental Health in Neurodivergent Adolescents: Findings From a Large Cross-sectional School Survey",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.31234/5t28g",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248773298"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.36721/pjps/2026.40.17027.1",
+      "doi": "10.36721/pjps/2026.40.17027.1",
+      "titulo": "Pharmacological treatment of attention-deficit/hyperactivity disorder in children with autism spectrum disorder and epilepsy: Current evidence and safety considerations.",
+      "fecha_publicacion_registro": "2027 Feb 1",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43095748/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43095748"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/15563650.2026.2762171",
+      "doi": "10.1080/15563650.2026.2762171",
+      "titulo": "Poisoning exposures in primary/elementary aged school children reported to a regional toxicology service.",
+      "fecha_publicacion_registro": "2026 Dec 3",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43130607/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43130607"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.36828/newvistas.453",
+      "doi": "10.36828/newvistas.453",
+      "titulo": "Poster: Evaluating and Creating an Online Learning Platform for Students With ADHD and ASD",
+      "fecha_publicacion_registro": "2026-12-18",
+      "enlace_original": "https://doi.org/10.36828/newvistas.453",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7250234192"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1186/s13584-026-00793-w",
+      "doi": "10.1186/s13584-026-00793-w",
+      "titulo": "Pre-recruitment ADHD and service-related PTSD: evidence from a cohort study of IDF military conscripts to inform military health policy.",
+      "fecha_publicacion_registro": "2026 Dec 3",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43127655/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43127655"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "TDAH previo al reclutamiento y TEPT",
+      "alcance": "Cohorte retrospectiva de 1.430.118 conscriptos en Israel"
+    },
+    {
+      "id": "doi:10.5409/wjcp.120921",
+      "doi": "10.5409/wjcp.120921",
+      "titulo": "Prefrontal cortex immaturity and reward circuit hijacking: Why anti-obesity policies fail to protect children from ultra-processed food overconsumption",
+      "fecha_publicacion_registro": "2026-12-09",
+      "enlace_original": "https://doi.org/10.5409/wjcp.120921",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7165032424"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.neuro.2026.103618",
+      "doi": "10.1016/j.neuro.2026.103618",
+      "titulo": "Prenatal Exposure to Diet-Related Endocrine-Disrupting Chemicals and Childhood Neurodevelopmental Outcomes (ADHD and Autism Spectrum Disorder): A Systematic Review and Multilevel Meta-analysis of Prospective Cohorts.",
+      "fecha_publicacion_registro": "2026 Dec 6",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144731/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144731"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Disruptores endocrinos prenatales y TDAH",
+      "alcance": "17 cohortes prospectivas de nacimiento; ocho en metaanálisis"
+    },
+    {
+      "id": "doi:10.1016/j.euroneuro.2026.113887",
+      "doi": "10.1016/j.euroneuro.2026.113887",
+      "titulo": "Prevalence and outcomes of co-occurring mental/physical comorbidities and substance use disorders: An atlas umbrella review including 156 systematic reviews with meta-analysis.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43008424/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43008424"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1111/apa.70826",
+      "doi": "10.1111/apa.70826",
+      "titulo": "Problematic Smartphone and Social Media Use Associated Mental Health Outcomes in Children and Young People With ADHD or ASD: A Systematic Review, Meta-Analysis and GRADE.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147842/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147842"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7225603556"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Uso problemático de móvil y salud mental",
+      "alcance": "24 estudios en población de 6 a 24 años con TDAH, autismo o síntomas"
+    },
+    {
+      "id": "doi:10.51582/interconf.2026.321",
+      "doi": "10.51582/interconf.2026.321",
+      "titulo": "Proceedings of the 8th International Scientific and Practical Conference «Science and Education in Progress»: December 16-18, 2026; Dublin, Ireland",
+      "fecha_publicacion_registro": "2026-12-16",
+      "enlace_original": "https://doi.org/10.51582/interconf.2026.321",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251041762"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.7189/jogh.16.04385",
+      "doi": "10.7189/jogh.16.04385",
+      "titulo": "Public acceptance and determinants of digital health in healthcare in China: a national cross-sectional survey.",
+      "fecha_publicacion_registro": "2026 Dec 11",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43170731/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43170731"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5281/zenodo.24957617",
+      "doi": "10.5281/zenodo.24957617",
+      "titulo": "Py Pocket Ry: ADHD focus coach desktop buddy",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.5281/zenodo.24957617",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247695161"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1177/00048674261502249",
+      "doi": "10.1177/00048674261502249",
+      "titulo": "Recognising the Attention Economy as a Commercial Determinant of Health.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43184177/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43184177"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117569",
+      "doi": "10.1016/j.psychres.2026.117569",
+      "titulo": "Reduction in concomitant psychiatric medications in adults with attention deficit hyperactivity disorder (ADHD) receiving viloxazine ER.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43044379/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43044379"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.sjpmh.2026.10.005",
+      "doi": "10.1016/j.sjpmh.2026.10.005",
+      "titulo": "Regional variation in ADHD-related adolescent psychiatric hospitalisations in Spain: Evidence from a nationwide time-trend analysis (1997-2024).",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43139135/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43139135"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5498/wjp.125686",
+      "doi": "10.5498/wjp.125686",
+      "titulo": "Research trends in the field of artificial intelligence and attention-deficit/hyperactivity disorder: A bibliometric analysis",
+      "fecha_publicacion_registro": "2026-12-19",
+      "enlace_original": "https://doi.org/10.5498/wjp.125686",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7220918939"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jadohealth.2026.10.025",
+      "doi": "10.1016/j.jadohealth.2026.10.025",
+      "titulo": "Restless Minds Behind the Wheel: Motor Activity and Risky Simulated Driving in Teenagers With and Without ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43152837/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43152837"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Movimiento de piernas y conducción simulada",
+      "alcance": "78 adolescentes de 15 a 18 años sin experiencia de conducción; 38 con TDAH"
+    },
+    {
+      "id": "doi:10.1007/s10802-026-01521-3",
+      "doi": "10.1007/s10802-026-01521-3",
+      "titulo": "Screen Use and Academic Problems in Early Adolescence: Moderating Roles of ADHD and Sex.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43133056/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43133056"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Pantallas y dificultades académicas",
+      "alcance": "256 adolescentes de 10 a 12 años; comparación por TDAH y sexo"
+    },
+    {
+      "id": "doi:10.1038/s41443-026-01397-3",
+      "doi": "10.1038/s41443-026-01397-3",
+      "titulo": "Sexual function and sexual behaviour during therapeutic ADHD pharmacotherapy.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43193600/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43193600"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5409/wjcp.123652",
+      "doi": "10.5409/wjcp.123652",
+      "titulo": "Shortened eutectic mixture of lidocaine and prilocaine plus skin cooling for pediatric vaccination pain: A randomized non-inferiority trial",
+      "fecha_publicacion_registro": "2026-12-09",
+      "enlace_original": "https://doi.org/10.5409/wjcp.123652",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7171566875"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.ridd.2026.105454",
+      "doi": "10.1016/j.ridd.2026.105454",
+      "titulo": "Sleep onset delay moderates the association between Tic severity and cognitive control in youth with Tic disorders: Effects beyond ADHD symptoms.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186470/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186470"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Sueño y control cognitivo en trastornos de tics",
+      "alcance": "101 niños y adolescentes con tics; síntomas de TDAH controlados estadísticamente"
+    },
+    {
+      "id": "doi:10.1038/s44271-026-00566-w",
+      "doi": "10.1038/s44271-026-00566-w",
+      "titulo": "Somatosensory rhythms and cerebellar-basal ganglia beta-band dynamics in Parkinson’s disease",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.1038/s44271-026-00566-w",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4410404438"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.amjmed.2026.11.048",
+      "doi": "10.1016/j.amjmed.2026.11.048",
+      "titulo": "Stimulant Therapy is Associated with Improved Diabetic Outcomes in Adults with ADHD: A Retrospective Cohort Study.",
+      "fecha_publicacion_registro": "2026 Dec 5",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43143294/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43143294"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Tratamiento estimulante y diabetes tipo 1",
+      "alcance": "Adultos con TDAH y diabetes tipo 1 en una red de historias clínicas"
+    },
+    {
+      "id": "doi:10.5705/ss.202024.0211",
+      "doi": "10.5705/ss.202024.0211",
+      "titulo": "Sufficient Dimension Reduction for the Conditional Quantiles of Functional Data",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.5705/ss.202024.0211",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4410132823"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53108",
+      "doi": "10.69018/jiaap.2027.53108",
+      "titulo": "Suicidality, Depression and Functional Impairment in Children with ADHD: Mediating Role of Peer Victimization",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.69018/jiaap.2027.53108",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7252040802"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5281/zenodo.24939184",
+      "doi": "10.5281/zenodo.24939184",
+      "titulo": "Supplementary materials for \"Changes in Teachers' ADHD Knowledge, Attitudes, and Classroom Management Competencies Following a Teacher-Centric Training Program: A Quasi-Experimental Study\"",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.5281/zenodo.24939184",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247574576"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.neuroimage.2026.122402",
+      "doi": "10.1016/j.neuroimage.2026.122402",
+      "titulo": "Task-modulated connectivity of inhibitory-control circuits in children with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 15",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43192619/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43192619"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Conectividad durante control inhibitorio",
+      "alcance": "91 niños: TDAH inatento, TDAH combinado y controles"
+    },
+    {
+      "id": "doi:10.1016/j.mayocpiqo.2026.100787",
+      "doi": "10.1016/j.mayocpiqo.2026.100787",
+      "titulo": "The Burden of Mental Disorders in Kenya: A 33-Year Longitudinal Analysis of the Global Burden of Disease Study (1990-2023).",
+      "fecha_publicacion_registro": "2027 Feb",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43141307/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43141307"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.61440/jicem.2026.v2.23",
+      "doi": "10.61440/jicem.2026.v2.23",
+      "titulo": "The Common Neurodegenerative Diseases Prevention, Diagnosis and Treatment",
+      "fecha_publicacion_registro": "2026-12-31",
+      "enlace_original": "https://doi.org/10.61440/jicem.2026.v2.23",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248787006"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.jaac.2026.12.008",
+      "doi": "10.1016/j.jaac.2026.12.008",
+      "titulo": "The Cumulative Cost of Institutional Care: Implications for Psychopathology and Global Child Protection Policy.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186917/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186917"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.22034/ijhep.15.1.2",
+      "doi": "10.22034/ijhep.15.1.2",
+      "titulo": "The Effectiveness of Play Therapy with a Philiatherapy Approach on Grief Symptoms and Feelings of Loneliness in 7-11 Year Old Children with Grief Experience in Isfahan City",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.22034/ijhep.15.1.2",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249854761"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.12784/nzcomjnl.266202",
+      "doi": "10.12784/nzcomjnl.266202",
+      "titulo": "The experiences of neurodivergent midwives in Aotearoa New Zealand: An appreciative inquiry",
+      "fecha_publicacion_registro": "2026-12-31",
+      "enlace_original": "https://doi.org/10.12784/nzcomjnl.266202",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7222140103"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/15402002.2026.2774110",
+      "doi": "10.1080/15402002.2026.2774110",
+      "titulo": "The Impact of Caring for a Child With Confirmed or Suspected Attention- Deficit/Hyperactivity Disorder (ADHD) and Chronic Insomnia Symptoms.",
+      "fecha_publicacion_registro": "2026 Dec 13",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43181056/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43181056"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Insomnio infantil y carga de cuidado",
+      "alcance": "18 progenitores de niños de 6 a 12 años con TDAH confirmado o sospechado"
+    },
+    {
+      "id": "doi:10.1044/2026_ajslp-26-00201",
+      "doi": "10.1044/2026_ajslp-26-00201",
+      "titulo": "The Impact of Developmental Language Disorder (DLD) on the Progression of Children's Symptoms of Attention-Deficit/Hyperactivity Disorder (ADHD) and the Emergence of ADHD + DLD Comorbidity.",
+      "fecha_publicacion_registro": "2026 Dec 14",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43186686/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43186686"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Trastorno del lenguaje y trayectoria de síntomas",
+      "alcance": "90 niños seguidos aproximadamente de los 6 a los 10 años"
+    },
+    {
+      "id": "doi:10.1016/j.neubiorev.2026.107139",
+      "doi": "10.1016/j.neubiorev.2026.107139",
+      "titulo": "The Maternal Gut Microbiota-Fetal Brain Axis: Mechanisms Linking Prenatal Microbial Signals to Neurodevelopment.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148702/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148702"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1111/sjop.70167",
+      "doi": "10.1111/sjop.70167",
+      "titulo": "The SKILLS Psychoeducational Programme for Children and Adolescents With ADHD and Their Social Network: Development, Implementation, and Feasibility Findings From Pre-Diagnostic and Digital Versions.",
+      "fecha_publicacion_registro": "2026 Dec 6",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43144931/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43144931"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Factibilidad de un programa psicoeducativo",
+      "alcance": "Niños y adolescentes con TDAH y sus familias en Suecia"
+    },
+    {
+      "id": "doi:10.1016/j.neuroimage.2026.122385",
+      "doi": "10.1016/j.neuroimage.2026.122385",
+      "titulo": "The suppression effect of prefrontal activation on objective attention in ADHD children with varying intelligence levels: An fNIRS study.",
+      "fecha_publicacion_registro": "2026 Dec 4",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43139213/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43139213"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Inteligencia, atención y activación prefrontal",
+      "alcance": "65 niños con TDAH sin medicación, divididos por nivel de cociente intelectual"
+    },
+    {
+      "id": "doi:10.1016/j.sleep.2026.109374",
+      "doi": "10.1016/j.sleep.2026.109374",
+      "titulo": "Through tired eyes: Self-reported sleepiness and sleep patterns of children with and without ADHD.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43056907/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43056907"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.26815/acn.2026.01739",
+      "doi": "10.26815/acn.2026.01739",
+      "titulo": "Tourette Syndrome and Gluten-Related Disorders in Children",
+      "fecha_publicacion_registro": "2026-12-07",
+      "enlace_original": "https://doi.org/10.26815/acn.2026.01739",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7246070972"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.2196/93677",
+      "doi": "10.2196/93677",
+      "titulo": "Toward an Integrated Digital Platform for Attention-Deficit/Hyperactivity Disorder Care: Strategic Priorities for a Multistakeholder Ecosystem.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43148041/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43148041"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7239280280"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.22201/fm.31224903e.2027.1.61",
+      "doi": "10.22201/fm.31224903e.2027.1.61",
+      "titulo": "Transcranial Direct Current Stimulation and Cognitive Dysfunction in Major Depression: Mechanisms and Evidence",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.22201/fm.31224903e.2027.1.61",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7247788624"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.233",
+      "doi": "10.58346/jowua.2026.i4.233",
+      "titulo": "Transfer Learning Aided LeNet With CEEMDAN Decomposed EEG Signal for Reliable ADHD Classification",
+      "fecha_publicacion_registro": "2026-12-30",
+      "enlace_original": "https://doi.org/10.58346/jowua.2026.i4.233",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249482657"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1080/14737175.2026.2754306",
+      "doi": "10.1080/14737175.2026.2754306",
+      "titulo": "Treatment for pediatric attention deficit hyperactivity disorder: focus on prolonged-release oral methylphenidate formulations.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43146942/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43146942"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Formulaciones de metilfenidato de liberación prolongada",
+      "alcance": "Población pediátrica; orientación para práctica europea"
+    },
+    {
+      "id": "doi:10.1080/13811118.2026.2768271",
+      "doi": "10.1080/13811118.2026.2768271",
+      "titulo": "Treatment Status Shapes the Psychological Profile of Non-Suicidal Self-Injury in Adolescents with ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 8",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43153385/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43153385"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "OpenAlex no identifica una copia de acceso abierto",
+      "enfoque": "Autolesión, flexibilidad y autocompasión",
+      "alcance": "Adolescentes con TDAH tratados, no tratados y controles"
+    },
+    {
+      "id": "doi:10.61440/joor.2026.v2.21",
+      "doi": "10.61440/joor.2026.v2.21",
+      "titulo": "Trichiasis: An Alternative Recovery Path",
+      "fecha_publicacion_registro": "2026-12-31",
+      "enlace_original": "https://doi.org/10.61440/joor.2026.v2.21",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7225106896"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.abrep.2026.100767",
+      "doi": "10.1016/j.abrep.2026.100767",
+      "titulo": "Uncovering the dark side of the moon: a scoping review on ADHD and behavioral addictive disorders in women.",
+      "fecha_publicacion_registro": "2027 Jun",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43150981/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43150981"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.69018/jiaap.2027.53129",
+      "doi": "10.69018/jiaap.2027.53129",
+      "titulo": "Understanding Maternal Adjustment in Raising Neurodivergent Children",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.69018/jiaap.2027.53129",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7251973497"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.5409/wjcp.120091",
+      "doi": "10.5409/wjcp.120091",
+      "titulo": "Unleashing children’s potential: An evidence-based narrative review of strategies to enhance cognitive function and intelligence in school-age children",
+      "fecha_publicacion_registro": "2026-12-09",
+      "enlace_original": "https://doi.org/10.5409/wjcp.120091",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7163123524"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.socscimed.2026.120033",
+      "doi": "10.1016/j.socscimed.2026.120033",
+      "titulo": "Variation in educational outcomes following ADHD: A population register-study on individual, family, school and area level modifiers.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43044333/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43044333"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.ridd.2026.105453",
+      "doi": "10.1016/j.ridd.2026.105453",
+      "titulo": "Verbal reasoning advantage in developmental dysgraphia: Evidence from a large clinical neurodevelopmental cohort.",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43153964/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43153964"
+        },
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4412903793"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1016/j.psychres.2026.117601",
+      "doi": "10.1016/j.psychres.2026.117601",
+      "titulo": "Wearable-derived cardiovascular and autonomic changes associated with ADHD stimulant medication: A remote monitoring study of adults with ADHD.",
+      "fecha_publicacion_registro": "2027 Jan",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43072172/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43072172"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.31234/44h5m_v1",
+      "doi": "10.31234/44h5m_v1",
+      "titulo": "What have we done? A systematic review of latent variable modeling approaches to study externalizing behaviors.",
+      "fecha_publicacion_registro": "2026-12-08",
+      "enlace_original": "https://doi.org/10.31234/44h5m_v1",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7248767848"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1001/jama.2026.24165",
+      "doi": "10.1001/jama.2026.24165",
+      "titulo": "What Is Attention-Deficit/Hyperactivity Disorder?",
+      "fecha_publicacion_registro": "2026 Dec 7",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43147571/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43147571"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-09",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0362772",
+      "doi": "10.1371/journal.pone.0362772",
+      "titulo": "What makes change stick? Determinants of behavior change maintenance in adults with ADHD and ADHD-like symptoms: A qualitative study.",
+      "fecha_publicacion_registro": "2026",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43171381/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43171381"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Mantenimiento de cambios de conducta",
+      "alcance": "32 adultos con TDAH diagnosticado o síntomas semejantes"
+    },
+    {
+      "id": "doi:10.1002/jcv2.70193",
+      "doi": "10.1002/jcv2.70193",
+      "titulo": "When performance becomes vulnerable: Momentary preparatory instability is associated with same-trial failure in children with and without ADHD.",
+      "fecha_publicacion_registro": "2026 Dec 10",
+      "enlace_original": "https://pubmed.ncbi.nlm.nih.gov/43177910/",
+      "fuentes_registro": [
+        {
+          "source": "PubMed",
+          "source_id": "43177910"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "ficha_de_resumen",
+      "motivo_estado": "El título menciona TDAH; se consultó un resumen sustantivo y se elaboró la ficha.",
+      "nivel_lectura": "Resumen bibliográfico; texto completo aún no analizado",
+      "fuente_resumen": "Europe PMC",
+      "acceso": "Acceso abierto indicado por OpenAlex; enlace sin comprobación manual",
+      "enfoque": "Variabilidad preparatoria y errores en tareas",
+      "alcance": "188 niños de 6 a 13 años; 96 con TDAH y 92 comparadores"
+    },
+    {
+      "id": "doi:10.3389/fpsyt.2026.2013159",
+      "doi": "10.3389/fpsyt.2026.2013159",
+      "titulo": "Women’s experiences of accessing care for early phase psychosis: a qualitative analysis",
+      "fecha_publicacion_registro": "2026-12-15",
+      "enlace_original": "https://doi.org/10.3389/fpsyt.2026.2013159",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W4416129988"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.21608/rsch.2027.496489",
+      "doi": "10.21608/rsch.2027.496489",
+      "titulo": "الخصائص السيكومتريه لمقياس اضطراب الإنتباه المصحوب بالنشاط الزائد لدى الأطفال ذوي الإعاقة العقلية البسيطه Psychometric Properties of the Attention Deficit improve attention-Hyperactivity disorder in Children with mild mental disability",
+      "fecha_publicacion_registro": "2027-06-01",
+      "enlace_original": "https://doi.org/10.21608/rsch.2027.496489",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7151002986"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.22051/jwfs.2026.52561.3285",
+      "doi": "10.22051/jwfs.2026.52561.3285",
+      "titulo": "نقش میانی سرگردانی ذهنی در رابطه بین حمایت اتماعی و تاب‌آوری با افکار خودکشی در زنان قربانی سوءرفتار همسر",
+      "fecha_publicacion_registro": "2027-02-01",
+      "enlace_original": "https://doi.org/10.22051/jwfs.2026.52561.3285",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7249529324"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-16",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    },
+    {
+      "id": "doi:10.46943/xii.conedu.2026.gt10.049",
+      "doi": "10.46943/xii.conedu.2026.gt10.049",
+      "titulo": "“CIÊNCIAS PARA TODOS”: UMA EXPERIÊNCIA INCLUSIVA SOBRE HÁBITOS DE HIGIENE EM TURMA DE 6º ANO DA EMEF FLAVIANO RIBEIRO COUTINHO – GURINHÉM/PB",
+      "fecha_publicacion_registro": "2027-01-01",
+      "enlace_original": "https://doi.org/10.46943/xii.conedu.2026.gt10.049",
+      "fuentes_registro": [
+        {
+          "source": "OpenAlex",
+          "source_id": "https://openalex.org/W7240248167"
+        }
+      ],
+      "primera_deteccion_utc": "2026-12-09",
+      "ultima_deteccion_utc": "2026-12-16",
+      "etapa": "pendiente_de_cribado",
+      "motivo_estado": "Pendiente de cribado individual en esta edición; no es una exclusión.",
+      "nivel_lectura": "Solo metadatos del registro; resumen y texto completo no evaluados",
+      "fuente_resumen": null,
+      "acceso": "No evaluado para este registro",
+      "enfoque": null,
+      "alcance": null
+    }
+  ]
+}

@@ -3,123 +3,81 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Observatorio abierto de evidencia sobre neurodesarrollo y aprendizaje.">
-  <title>NeuroLearningLab | Observatorio de evidencia</title>
-  <style>
-    :root { --ink:#17283b; --muted:#526476; --blue:#175a9e; --pale:#edf5fc; --line:#d9e5ee; }
-    * { box-sizing:border-box; }
-    body { margin:0; color:var(--ink); background:#f8fbfd; font:16px/1.65 system-ui,sans-serif; }
-    a { color:var(--blue); } a:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
-    header { padding:1rem max(1.5rem,calc((100% - 1050px)/2)); background:white; border-bottom:1px solid var(--line); }
-    .brand { color:var(--blue); font-weight:800; text-decoration:none; }
-    main { max-width:1050px; margin:auto; padding:2rem 1.5rem 5rem; }
-    .hero { padding:clamp(2rem,6vw,5rem); border-radius:20px; color:white; background:linear-gradient(135deg,#103452,#176c91); }
-    .hero p { max-width:700px; } .hero a { color:white; }
-    h1 { font-size:clamp(2rem,5vw,3.5rem); line-height:1.15; } h2 { margin-top:0; }
-    .tag { font-size:.85rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-top:1.5rem; }
-    .card { padding:1.5rem; background:white; border:1px solid var(--line); border-radius:14px; }
-    section { margin-top:3rem; } .muted { color:var(--muted); }
-    .notice { padding:1.2rem 1.5rem; border-left:4px solid var(--blue); background:var(--pale); }
-    .record { border-bottom:1px solid var(--line); padding:.8rem 0; }
-    .record:last-child { border-bottom:0; }
-    .record small { display:block; color:var(--muted); }
-    footer { border-top:1px solid var(--line); padding-top:1.5rem; color:var(--muted); }
-  </style>
+  <meta name="description" content="NeuroLearningLab: de los registros encontrados a fichas trazables y preguntas de investigación sobre TDAH.">
+  <title>NeuroLearningLab | Del registro a la evidencia</title>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
 <body>
-  <header><a class="brand" href="./">NeuroLearningLab</a></header>
-  <main>
+  <header class="site-header"><div class="shell">
+    <a class="brand" href="./">NeuroLearningLab</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="./" aria-current="page">Inicio</a><a href="./estudios.html">Registros</a>
+      <a href="./matriz.html">Fichas y matriz</a><a href="#metodo">Método</a>
+    </nav>
+  </div></header>
+  <main class="shell">
     <div class="hero">
-      <div class="tag">Observatorio abierto · En construcción</div>
-      <h1>Evidencia para comprender y apoyar el neurodesarrollo y el aprendizaje</h1>
-      <p>Un proyecto para reunir, comparar y explicar investigaciones de distintas disciplinas, con fuentes verificables y un registro público de lo que sabemos, lo que discutimos y lo que aún no sabemos.</p>
-      <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">Leer el protocolo inicial</a></p>
+      <span class="eyebrow">Observatorio abierto · Módulo piloto TDAH</span>
+      <h1>De los estudios encontrados a preguntas que podamos comprobar</h1>
+      <p class="lede">Reunimos registros, documentamos cómo se seleccionan y leemos sus fuentes antes de comparar resultados. Cada paso muestra lo que sabemos y lo que aún falta verificar.</p>
+      <div class="actions"><a class="action-link secondary" href="./estudios.html">Explorar todos los registros</a><a class="action-link secondary" href="./matriz.html">Abrir fichas de lectura</a></div>
     </div>
 
-    <section aria-labelledby="proposito">
-      <h2 id="proposito">Nuestro propósito</h2>
-      <p>Conectar evidencia clínica, psicológica, educativa, tecnológica y experiencias de las personas para formular mejores preguntas y evaluar apoyos e intervenciones. Cada conclusión deberá indicar sus fuentes, alcance, fecha y nivel de verificación.</p>
-      <div class="grid">
-        <div class="card"><h3>Encontrar</h3><p>Registrar publicaciones y datos con búsquedas documentadas.</p></div>
-        <div class="card"><h3>Comparar</h3><p>Distinguir poblaciones, métodos, resultados, desacuerdos y límites de cada estudio.</p></div>
-        <div class="card"><h3>Compartir</h3><p>Publicar síntesis comprensibles que puedan revisarse y corregirse.</p></div>
+    <section aria-labelledby="proceso">
+      <h2 id="proceso">Un proceso, cuatro pasos</h2>
+      <p>La búsqueda automática alimenta un catálogo común. Desde allí puedes seguir cada registro hasta su ficha, cuando existe. Ningún registro pendiente aparece como excluido.</p>
+      <ol class="step-grid">
+        <li class="card"><span class="eyebrow">01 · Buscar</span><h3><span data-stat="total">—</span> registros detectados</h3><p>PubMed y OpenAlex; conservamos las consultas, fechas y límites.</p><a href="./estudios.html">Ver el catálogo completo</a></li>
+        <li class="card"><span class="eyebrow">02 · Cribar</span><h3><span data-stat="pending">—</span> pendientes</h3><p>Los registros sin ficha esperan evaluación individual. No se les asigna una razón de exclusión imaginaria.</p><a href="./estudios.html?estado=pendiente">Ver pendientes</a></li>
+        <li class="card"><span class="eyebrow">03 · Leer</span><h3><span data-stat="fichas">—</span> fichas de resumen</h3><p>Sus textos en español proceden de resúmenes bibliográficos. Aún no equivalen a lectura del artículo completo.</p><a href="./matriz.html">Revisar las fichas</a></li>
+        <li class="card"><span class="eyebrow">04 · Contrastar</span><h3>Conocimiento por construir</h3><p>Verificar textos completos accesibles, calidad y desacuerdos antes de formular nuevas síntesis e instrumentos.</p><a href="#metodo">Ver límites y próximos pasos</a></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="modulo">
+      <h2 id="modulo">Primer módulo: TDAH a lo largo de la vida</h2>
+      <div class="metrics" aria-label="Estado del corpus">
+        <div class="metric"><strong data-stat="total">—</strong><span>registros acumulados</span></div>
+        <div class="metric"><strong data-stat="fichas">—</strong><span>fichas basadas en resúmenes</span></div>
+        <div class="metric"><strong data-stat="pending">—</strong><span>registros por cribar</span></div>
+        <div class="metric"><strong>0</strong><span>exclusiones documentadas</span></div>
       </div>
+      <p id="estado-datos" role="status">Cargando el estado del corpus…</p>
+      <div class="notice"><strong>Qué significa “ficha”:</strong> una paráfrasis de un resumen bibliográfico con sus métodos, resultados y límites. No afirmamos haber leído los textos completos, evaluado el riesgo de sesgo ni demostrado la eficacia de intervenciones.</div>
+      <div class="actions"><a class="action-link" href="./estudios.html">Seguir los registros y sus estados</a><a class="action-link secondary" href="./matriz.html">Comparar las fichas</a></div>
     </section>
 
-    <section aria-labelledby="modulos">
-      <h2 id="modulos">Módulos de evidencia</h2>
-      <div class="card">
-        <h3>Primer módulo propuesto: TDAH a lo largo de la vida</h3>
-        <p>El protocolo abordará definición y evaluación clínica, condiciones concurrentes, intervenciones médicas, psicológicas, educativas y tecnológicas, sus combinaciones y resultados.</p>
-        <p class="muted"><strong>Estado:</strong> diseño del protocolo. Todavía no se ha ejecutado una revisión sistemática ni se publican conclusiones sobre eficacia.</p>
-        <p><a href="./matriz.html"><strong>Explorar la matriz inicial de 50 publicaciones</strong></a></p>
-        <p class="muted">Cada ficha distingue métodos, resultados, conclusiones y acceso al texto. Las síntesis se basan en resúmenes bibliográficos; la lectura de textos completos y la evaluación de calidad son pasos posteriores.</p>
-      </div>
+    <section id="metodo" aria-labelledby="metodo-titulo">
+      <h2 id="metodo-titulo">Por qué están estos registros</h2>
+      <p>El catálogo conserva los hallazgos de un <strong>piloto limitado y acumulativo</strong>. En cada ejecución se descargan hasta 50 resultados recientes por fuente; cuando la fuente informa más coincidencias, la búsqueda queda truncada. La cifra del catálogo reúne detecciones de distintas ejecuciones y no representa toda la literatura.</p>
+      <div id="consultas" class="query-grid" aria-label="Consultas de la última ejecución"></div>
+      <p>La primera selección de fichas priorizó resúmenes sustantivos sobre TDAH o temas conexos. <strong>Los demás registros no se cribaron individualmente.</strong> El <a href="./estudios.html">catálogo</a> muestra el estado y el motivo en cada registro; la <a href="./matriz.html">matriz</a> permite leer las fichas y sus fuentes. El orden de ambas vistas está declarado en cada página.</p>
+      <div class="notice warning"><strong>Límite de investigación:</strong> esta muestra no es representativa ni una revisión sistemática. El indicador de acceso abierto proviene de metadatos y aún requiere comprobar el enlace y la licencia. Las referencias citadas dentro de cada artículo tampoco se han revisado.</div>
+      <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/criterio-matriz-v1.md">Criterios y estado de selección</a> · <a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">Protocolo inicial</a> · <a href="https://github.com/NeuroLearningLab/observatorio">Repositorio y datos</a></p>
     </section>
-
-    <section aria-labelledby="referencias">
-      <h2 id="referencias">Referencias encontradas automáticamente</h2>
-      <div class="notice">
-        <strong>Lectura necesaria:</strong> estos son registros bibliográficos preliminares. Su aparición aquí no confirma que el estudio sea pertinente, correcto ni favorable a una intervención. Esta búsqueda piloto está limitada a registros recientes; no cubre toda la literatura mundial.
-      </div>
-      <p id="estado-datos" role="status">Cargando referencias…</p>
-      <div id="consultas" class="grid"></div>
-      <div id="lista" class="card" hidden></div>
-      <p><a href="./data/candidates.json">Ver los datos, consultas y límites de la última ejecución</a></p>
-    </section>
-
-    <section aria-labelledby="control">
-      <h2 id="control">Cómo controlaremos el contenido</h2>
-      <p>Cada registro pasará por estados visibles: <strong>encontrado → extraído → verificado → sintetizado</strong>. La IA podrá apoyar la búsqueda y extracción; las afirmaciones publicadas como conclusiones requerirán comprobación frente a sus fuentes y revisión editorial. Documentaremos correcciones y cambios de versión.</p>
-      <div class="notice"><strong>Alcance:</strong> este sitio divulga y organiza investigación. No ofrece diagnósticos ni recomendaciones individuales de tratamiento.</div>
-    </section>
-
-    <section aria-labelledby="transparencia">
-      <h2 id="transparencia">Transparencia</h2>
-      <p>El desarrollo y las futuras actualizaciones se pueden consultar en el <a href="https://github.com/NeuroLearningLab/observatorio">repositorio público del proyecto</a>. Los protocolos, fuentes y resultados se incorporarán conforme sean elaborados y verificados.</p>
-      <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/protocolo-v0.md">Leer el protocolo inicial del observatorio</a></p>
-    </section>
-    <footer><p>NeuroLearningLab · Proyecto en desarrollo · Fundado por Fabio A. González</p></footer>
+    <footer class="footnote">NeuroLearningLab · Proyecto en desarrollo · Fundado por Fabio A. González. El sitio organiza investigación; no ofrece diagnósticos ni recomendaciones individuales de tratamiento.</footer>
   </main>
-
   <script>
     (async () => {
       const status = document.getElementById('estado-datos');
       try {
-        const response = await fetch('./data/candidates.json', { cache: 'no-store' });
-        if (!response.ok) throw new Error('Aún no se ha ejecutado el recolector.');
+        const response = await fetch('./data/selection_ledger.json', {cache:'no-store'});
+        if (!response.ok) throw new Error('No se pudo abrir el registro de selección');
         const data = await response.json();
-        status.textContent = `${data.record_count} referencias encontradas (sin revisión). Última actualización: ${data.generated_at_utc} UTC. Se muestran hasta 30.`;
+        const counts = {total:data.total_registros, fichas:data.con_ficha_de_resumen, pending:data.pendientes_de_cribado};
+        for (const element of document.querySelectorAll('[data-stat]')) element.textContent = counts[element.dataset.stat];
+        status.textContent = `Corpus actualizado: ${data.corpus_actualizado_utc}. Fichas actualizadas: ${data.matriz_actualizada_utc}.`;
         const queries = document.getElementById('consultas');
-        for (const query of data.queries) {
-          const card = document.createElement('div');
-          card.className = 'card';
-          const heading = document.createElement('h3');
-          heading.textContent = query.source;
-          const detail = document.createElement('p');
-          detail.textContent = `${query.retrieved} registros descargados de ${query.reported_matches} coincidencias reportadas. Límite por ejecución: ${query.limit}. ${query.date_rule}. ${query.truncated ? 'Resultados truncados: sí.' : 'Resultados truncados: no.'}`;
-          card.append(heading, detail);
-          queries.append(card);
+        for (const query of data.consultas_ultima_ejecucion) {
+          const card = document.createElement('div'); card.className = 'card';
+          const heading = document.createElement('h3'); heading.textContent = query.source;
+          const paragraph = document.createElement('p');
+          paragraph.textContent = `Última consulta: ${query.retrieved} registros descargados de ${query.reported_matches} coincidencias informadas. Límite: ${query.limit}. ${query.truncated ? 'Resultados truncados.' : 'Sin truncamiento informado.'}`;
+          const small = document.createElement('p'); small.className = 'metadata'; small.textContent = `Regla de fecha: ${query.date_rule}. Consulta: ${query.query}`;
+          card.append(heading, paragraph, small); queries.append(card);
         }
-        const list = document.getElementById('lista');
-        for (const record of data.records.slice(0, 30)) {
-          const row = document.createElement('div');
-          row.className = 'record';
-          const link = document.createElement('a');
-          link.href = record.url;
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
-          link.textContent = record.title || record.id;
-          const detail = document.createElement('small');
-          detail.textContent = `${record.publication_date || 'Fecha desconocida'} · ${record.sources.map(x => x.source).join(', ')} · Estado: ${record.status}`;
-          row.append(link, detail);
-          list.append(row);
-        }
-        list.hidden = data.records.length === 0;
       } catch (error) {
-        status.textContent = 'Todavía no hay datos de la búsqueda piloto. El protocolo ya está disponible.';
-        document.getElementById('lista').hidden = true;
+        status.textContent = 'No se pudo cargar el estado actualizado. Puedes abrir el catálogo y la matriz desde los enlaces anteriores.';
       }
     })();
   </script>

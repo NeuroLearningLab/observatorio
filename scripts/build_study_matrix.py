@@ -11,6 +11,7 @@ import argparse
 import csv
 import json
 import os
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,6 +27,7 @@ DEST = ROOT / "data/study_matrix.json"
 CSV_DEST = ROOT / "data/study_matrix.csv"
 FIELDS = ("doi", "enfoque", "alcance", "pregunta", "objetivos", "metodologia", "resultados", "conclusiones")
 USER_AGENT = "NeuroLearningLab-matrix/0.1 (https://github.com/NeuroLearningLab/observatorio)"
+DIRECT_TOPIC = re.compile(r"\b(?:ADHD|TDAH|attention[- ]deficit)\b", re.IGNORECASE)
 
 
 def fetch_json(url: str, *, openalex: bool = False) -> dict:
@@ -87,8 +89,8 @@ def read_notes() -> list[dict[str, str]]:
         if len(cells) != len(FIELDS) or any(not cell.strip() for cell in cells):
             raise ValueError(f"Incomplete matrix row at line {line_no}")
         notes.append(dict(zip(FIELDS, cells)))
-    if len(notes) != 50 or len({row["doi"] for row in notes}) != 50:
-        raise ValueError("The first matrix must have exactly 50 unique studies")
+    if not notes or len({row["doi"] for row in notes}) != len(notes):
+        raise ValueError("Matrix notes must contain unique studies")
     return notes
 
 
@@ -182,13 +184,21 @@ def main() -> None:
             "fuentes_registro": candidate["sources"],
         })
 
+    direct = sum(bool(DIRECT_TOPIC.search(row["titulo"])) for row in rows)
+    pending = len(candidates["records"]) - len(rows)
     result = {
-        "titulo": "Matriz inicial de 50 publicaciones relacionadas con TDAH",
+        "titulo": "Matriz de publicaciones relacionadas con TDAH",
         "generado_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "corpus_origen_utc": candidates["generated_at_utc"],
         "total": len(rows),
         "nota": "Síntesis descriptivas elaboradas a partir de resúmenes bibliográficos. No son evaluaciones de calidad ni una revisión sistemática. Las preguntas orientadoras se formularon a partir de los objetivos publicados; no son citas textuales de los artículos. La bibliografía registra el artículo analizado, no su lista interna de referencias.",
-        "criterio": "Primera muestra editorial de 50 de 173 registros: 43 títulos mencionan TDAH y siete trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas de publicación futuras. No se cribaron formalmente los otros 123 registros; esta muestra no es representativa. El acceso abierto no determinó la selección.",
+        "criterio": (
+            f"Muestra editorial de {len(rows)} de {len(candidates['records'])} registros acumulados: "
+            f"{direct} títulos mencionan TDAH y {len(rows)-direct} trabajos conexos lo tratan en su resumen. "
+            "Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas futuras. "
+            f"Los otros {pending} registros siguen pendientes de cribado individual: no se han excluido formalmente. "
+            "La muestra no es representativa y el acceso abierto no determinó la selección."
+        ),
         "registros": rows,
     }
     DEST.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

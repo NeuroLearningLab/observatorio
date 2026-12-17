@@ -1,10 +1,10 @@
 {
-  "titulo": "Matriz inicial de 50 publicaciones relacionadas con TDAH",
+  "titulo": "Matriz de publicaciones relacionadas con TDAH",
   "generado_utc": "2026-12-17T21:26:37+00:00",
   "corpus_origen_utc": "2026-12-16T13:17:16+00:00",
   "total": 50,
   "nota": "Síntesis descriptivas elaboradas a partir de resúmenes bibliográficos. No son evaluaciones de calidad ni una revisión sistemática. Las preguntas orientadoras se formularon a partir de los objetivos publicados; no son citas textuales de los artículos. La bibliografía registra el artículo analizado, no su lista interna de referencias.",
-  "criterio": "Primera muestra editorial de 50 de 173 registros: 43 títulos mencionan TDAH y siete trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas de publicación futuras. No se cribaron formalmente los otros 123 registros; esta muestra no es representativa. El acceso abierto no determinó la selección.",
+  "criterio": "Muestra editorial de 50 de 173 registros acumulados: 43 títulos mencionan TDAH y 7 trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas futuras. Los otros 123 registros siguen pendientes de cribado individual: no se han excluido formalmente. La muestra no es representativa y el acceso abierto no determinó la selección.",
   "registros": [
     {
       "doi": "10.1001/jama.2026.21381",

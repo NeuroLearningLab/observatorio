@@ -3,133 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Matriz trazable de 50 publicaciones relacionadas con TDAH, con métodos, resultados, conclusiones y estado de acceso.">
-  <title>Matriz de estudios | NeuroLearningLab</title>
-  <style>
-    :root { --ink:#17283b; --muted:#526476; --blue:#175a9e; --pale:#edf5fc; --line:#d9e5ee; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:#f8fbfd; color:var(--ink); font:16px/1.55 system-ui,sans-serif; }
-    a { color:var(--blue); } a:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid #f59e0b; outline-offset:2px; }
-    header { padding:1rem max(1.5rem,calc((100% - 1200px)/2)); background:white; border-bottom:1px solid var(--line); }
-    .brand { font-weight:800; text-decoration:none; }
-    nav { display:inline; margin-left:1.4rem; }
-    main { max-width:1200px; margin:auto; padding:2rem 1.5rem 5rem; }
-    h1 { line-height:1.2; margin-bottom:.4rem; }
-    .notice { background:var(--pale); border-left:4px solid var(--blue); padding:1rem 1.25rem; margin:1.5rem 0; }
-    .muted, small { color:var(--muted); }
-    .controls { display:flex; flex-wrap:wrap; align-items:end; gap:1rem; margin:1.5rem 0; }
-    .controls label { display:grid; gap:.3rem; font-weight:600; }
-    input, select { padding:.6rem; min-height:2.7rem; border:1px solid #9db2c4; border-radius:8px; background:white; font:inherit; }
-    input { width:min(100%,28rem); }
-    .table-wrap { overflow:auto; background:white; border:1px solid var(--line); border-radius:12px; }
-    table { border-collapse:collapse; width:100%; min-width:2250px; font-size:.9rem; }
-    caption { text-align:left; padding:1rem; font-weight:700; }
-    th, td { padding:.8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; min-width:200px; max-width:300px; }
-    th { background:#e8f2f9; position:sticky; top:0; z-index:1; }
-    th:first-child, td:first-child { position:sticky; left:0; min-width:270px; max-width:270px; background:white; z-index:1; box-shadow:1px 0 var(--line); }
-    th:first-child { background:#e8f2f9; z-index:2; }
-    tr:nth-child(even) td { background:#f7fafc; }
-    tr:nth-child(even) td:first-child { background:#f7fafc; }
-    td small { display:block; margin-top:.5rem; }
-    .badge { display:inline-block; padding:.15rem .5rem; border-radius:1rem; background:#dff4e6; color:#164b2a; font-size:.8rem; }
-    .badge.unknown { background:#f1e9d5; color:#584517; }
-    footer { border-top:1px solid var(--line); margin-top:2.5rem; padding-top:1rem; }
-  </style>
+  <meta name="description" content="Fichas de lectura sobre TDAH con preguntas, objetivos, métodos, resultados, conclusiones y bibliografía, vinculadas al catálogo de registros.">
+  <title>Fichas y matriz | NeuroLearningLab</title>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
 <body>
-  <header><a class="brand" href="./">NeuroLearningLab</a><nav aria-label="Navegación"><a href="./">Inicio</a></nav></header>
-  <main>
-    <h1>Matriz inicial de 50 publicaciones sobre TDAH</h1>
-    <p>Una ficha breve por publicación para comparar preguntas, métodos, resultados y conclusiones. Las síntesis están redactadas en español; conserva el título y el enlace al original.</p>
-    <div class="notice">
-      <strong>Cómo leer esta matriz:</strong> las fichas se elaboraron a partir del <em>resumen bibliográfico</em>, no de una lectura integral de cada artículo. La pregunta orientadora se infiere del objetivo descrito por los autores. «Acceso abierto» reproduce un indicador de OpenAlex; el enlace y la licencia deben comprobarse antes de descargar, reutilizar o analizar el texto. Si no se identifica acceso abierto, el estudio no se descarta ni se atribuyen datos del texto completo.
+  <header class="site-header"><div class="shell">
+    <a class="brand" href="./">NeuroLearningLab</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="./">Inicio</a><a href="./estudios.html">Registros</a>
+      <a href="./matriz.html" aria-current="page">Fichas y matriz</a><a href="./#metodo">Método</a>
+    </nav>
+  </div></header>
+  <main class="shell">
+    <span class="eyebrow">Paso 3 · Lectura de resúmenes</span>
+    <h1>Fichas de los estudios</h1>
+    <p class="lede">Cada ficha reúne los mismos campos para que puedas comparar título, enfoque, alcance, pregunta de investigación, objetivos, metodología, resultados, conclusiones y bibliografía. Abre una ficha para leerla sin desplazarte por una tabla horizontal.</p>
+    <div class="actions"><a class="action-link secondary" href="./estudios.html">Volver a todos los registros</a><a class="action-link secondary" href="./#proceso">Ver el proceso</a></div>
+    <div class="notice"><strong>Qué se leyó:</strong> un resumen bibliográfico de cada publicación, no el texto completo. La pregunta de investigación es una reformulación orientadora, no una cita textual de los autores. La bibliografía de la ficha cita el artículo analizado; sus referencias internas siguen pendientes.</div>
+    <p id="metodo" class="metadata">Cargando criterios de la edición…</p>
+    <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/criterio-matriz-v1.md">Consultar los criterios y límites de selección</a>. Los registros sin ficha siguen en el <a href="./estudios.html?estado=pendiente">catálogo de pendientes</a>; no están excluidos formalmente.</p>
+    <div class="toolbar">
+      <label>Buscar en todas las fichas<input id="busqueda" type="search" placeholder="Tema, método, población o DOI…" autocomplete="off"></label>
+      <label>Acceso indicado<select id="acceso"><option value="todos">Todos</option><option value="abierto">Abierto según OpenAlex</option><option value="no-identificado">Sin copia abierta identificada</option></select></label>
+      <label>Orden<select id="orden"><option value="fecha">Fecha de publicación: reciente primero</option><option value="titulo">Título: A a Z</option></select></label>
     </div>
-    <p id="metodo" class="muted"></p>
-    <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/criterio-matriz-v1.md">Leer los criterios y límites de esta edición</a>. La columna de bibliografía cita cada publicación analizada; sus referencias internas aún no se han examinado.</p>
-    <div class="controls">
-      <label>Buscar en la matriz<input id="busqueda" type="search" placeholder="Tema, población, método, DOI…" autocomplete="off"></label>
-      <label>Acceso al texto completo<select id="acceso"><option value="todos">Todos</option><option value="abierto">Indicado como abierto</option><option value="no-identificado">Sin copia abierta identificada</option></select></label>
-    </div>
-    <p id="estado" role="status">Cargando matriz…</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Matriz desplazable de estudios">
-      <table>
-        <caption>Desplaza la tabla horizontalmente para leer todas las columnas</caption>
-        <thead><tr>
-          <th scope="col">Título y acceso</th><th scope="col">Enfoque</th><th scope="col">Alcance</th>
-          <th scope="col">Pregunta orientadora</th><th scope="col">Objetivos</th><th scope="col">Metodología</th>
-          <th scope="col">Resultados</th><th scope="col">Principales conclusiones y límites</th><th scope="col">Bibliografía del estudio</th>
-        </tr></thead>
-        <tbody id="filas"></tbody>
-      </table>
-    </div>
-    <p><a href="./data/study_matrix.csv" download>Descargar matriz para hoja de cálculo (CSV)</a> · <a href="./data/study_matrix.json">Ver datos y fuentes (JSON)</a></p>
-    <footer><p>NeuroLearningLab · La matriz es una lectura descriptiva inicial, no una revisión sistemática ni una recomendación clínica.</p></footer>
+    <p class="metadata">El orden inicial usa la fecha de publicación indicada en los metadatos y desempata por título. No es una clasificación de importancia o calidad.</p>
+    <p id="estado" role="status">Cargando fichas…</p>
+    <div id="fichas" class="item-list" aria-label="Fichas de lectura"></div>
+    <p><a href="./data/study_matrix.csv" download>Descargar matriz completa (CSV)</a> · <a href="./data/study_matrix.json">Consultar datos de las fichas (JSON)</a></p>
+    <footer class="footnote">NeuroLearningLab · Lectura descriptiva de resúmenes; aún no es una revisión sistemática ni una recomendación clínica.</footer>
   </main>
   <script>
-    const status = document.getElementById('estado');
-    const body = document.getElementById('filas');
     const search = document.getElementById('busqueda');
     const accessFilter = document.getElementById('acceso');
-    const columns = ['enfoque','alcance','pregunta_orientadora','objetivos','metodologia','resultados','conclusiones','bibliografia_relevante'];
+    const order = document.getElementById('orden');
+    const list = document.getElementById('fichas');
+    const status = document.getElementById('estado');
+    const selectedDoi = new URLSearchParams(location.search).get('doi');
+    const fields = [
+      ['Título del estudio','titulo'],['Enfoque','enfoque'],['Alcance','alcance'],
+      ['Pregunta de investigación (orientadora)','pregunta_orientadora'],['Objetivos','objetivos'],
+      ['Metodología','metodologia'],['Resultados','resultados'],
+      ['Principales conclusiones y límites','conclusiones'],['Bibliografía relevante: artículo analizado','bibliografia_relevante']
+    ];
     let rows = [];
+    const normalized = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
+    function el(tag, text, className) {
+      const element = document.createElement(tag); element.textContent = text;
+      if (className) element.className = className;
+      return element;
+    }
     function render() {
-      const term = search.value.toLocaleLowerCase('es').trim();
-      const access = accessFilter.value;
+      const term = normalized(search.value.trim());
       const visible = rows.filter(row => {
         const open = row.acceso.startsWith('Acceso abierto');
-        if (access === 'abierto' && !open) return false;
-        if (access === 'no-identificado' && open) return false;
-        return !term || [row.titulo, row.doi, ...columns.map(key => row[key])].join(' ').toLocaleLowerCase('es').includes(term);
-      });
-      body.replaceChildren();
+        if (accessFilter.value === 'abierto' && !open) return false;
+        if (accessFilter.value === 'no-identificado' && open) return false;
+        return !term || normalized([row.titulo,row.doi,row.enfoque,row.alcance,row.pregunta_orientadora,row.objetivos,row.metodologia,row.resultados,row.conclusiones,row.bibliografia_relevante].join(' ')).includes(term);
+      }).sort((a,b) => order.value === 'titulo'
+        ? a.titulo.localeCompare(b.titulo,'es')
+        : (b.fecha_publicacion || '').localeCompare(a.fecha_publicacion || '') || a.titulo.localeCompare(b.titulo,'es'));
+      list.replaceChildren();
+      let first = true;
       for (const row of visible) {
-        const tr = document.createElement('tr');
-        const title = document.createElement('td');
-        const link = document.createElement('a');
-        link.href = row.enlace_original;
-        link.textContent = row.titulo;
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        title.append(link);
-        const details = document.createElement('small');
-        details.textContent = `${row.fecha_publicacion} · ${row.idioma} · ${row.fuente_resumen} · DOI: ${row.doi}`;
-        title.append(details);
-        const badge = document.createElement('span');
-        badge.className = row.enlace_texto_abierto ? 'badge' : 'badge unknown';
-        badge.textContent = row.enlace_texto_abierto ? 'Abierto según OpenAlex' : 'Sin copia abierta identificada';
-        title.append(badge);
+        const details = document.createElement('details'); details.className = 'study';
+        const summary = document.createElement('summary');
+        const top = el('span','', 'study-topline');
+        top.append(el('span','Ficha de resumen','badge neutral'),el('span',`${row.fecha_publicacion} · ${row.idioma}`,'metadata'));
+        summary.append(top,el('span',row.titulo,'study-title'));
+        summary.append(el('span',`Enfoque: ${row.enfoque}. Alcance: ${row.alcance}.`));
+        summary.append(el('span','Abrir ficha completa ↓','open-hint'));
+        details.append(summary);
+
+        const grid = document.createElement('dl'); grid.className = 'detail-grid';
+        for (const [label,key] of fields) {
+          const field = document.createElement('div'); field.className = key === 'titulo' || key === 'bibliografia_relevante' ? 'field wide' : 'field';
+          field.append(el('dt',label),el('dd',row[key])); grid.append(field);
+        }
+        const references = document.createElement('div'); references.className = 'field wide';
+        references.append(el('dt','Referencias citadas dentro del estudio'),el('dd',row.bibliografia_citada_por_el_estudio)); grid.append(references);
+        details.append(grid);
+        details.append(el('p',`Lectura: ${row.nivel_lectura}. Resumen consultado en: ${row.fuente_resumen}. DOI: ${row.doi}.`,'metadata'));
+        details.append(el('p',`Acceso: ${row.acceso}. ${row.licencia_reportada ? `Licencia reportada: ${row.licencia_reportada}.` : 'Licencia no comprobada.'}`,'metadata'));
+        const links = document.createElement('p'); links.className = 'source-links';
+        const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = 'Abrir registro original'; links.append(original);
         if (row.enlace_texto_abierto) {
-          const full = document.createElement('small');
-          const fullLink = document.createElement('a');
-          fullLink.href = row.enlace_texto_abierto;
-          fullLink.target = '_blank';
-          fullLink.rel = 'noopener noreferrer';
-          fullLink.textContent = 'Consultar copia indicada';
-          full.append(fullLink);
-          title.append(full);
+          const full = document.createElement('a'); full.href = row.enlace_texto_abierto; full.target = '_blank'; full.rel = 'noopener noreferrer'; full.textContent = 'Comprobar copia indicada por OpenAlex'; links.append(full);
         }
-        tr.append(title);
-        for (const key of columns) {
-          const cell = document.createElement('td');
-          cell.textContent = row[key];
-          tr.append(cell);
-        }
-        body.append(tr);
+        const selection = document.createElement('a'); selection.href = `./estudios.html?doi=${encodeURIComponent(row.doi)}`; selection.textContent = 'Ver motivo de entrada y procedencia'; links.append(selection);
+        details.append(links);
+        if (selectedDoi ? row.doi.toLowerCase() === selectedDoi.toLowerCase() : first) details.open = true;
+        list.append(details);
+        first = false;
       }
-      status.textContent = `${visible.length} de ${rows.length} publicaciones visibles.`;
+      status.textContent = `${visible.length} de ${rows.length} fichas visibles.`;
+      if (selectedDoi && visible.length === 0) status.textContent += ' No se encontró una ficha con ese DOI.';
     }
     (async () => {
       try {
         const response = await fetch('./data/study_matrix.json', {cache:'no-store'});
         if (!response.ok) throw new Error('Archivo no disponible');
-        const data = await response.json();
-        rows = data.registros;
-        document.getElementById('metodo').textContent = `${data.criterio} Corpus: ${data.corpus_origen_utc}. Matriz: ${data.generado_utc}.`;
-        search.addEventListener('input', render);
-        accessFilter.addEventListener('change', render);
+        const data = await response.json(); rows = data.registros;
+        document.getElementById('metodo').textContent = data.criterio;
+        if (selectedDoi) search.value = selectedDoi;
+        search.addEventListener('input',render); accessFilter.addEventListener('change',render); order.addEventListener('change',render);
         render();
       } catch (error) {
-        status.textContent = 'No se pudo cargar la matriz. Puedes consultar el archivo JSON enlazado abajo.';
+        status.textContent = 'No se pudieron cargar las fichas. Puedes consultar el archivo JSON enlazado abajo.';
       }
     })();
   </script>
