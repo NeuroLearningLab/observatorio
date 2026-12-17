@@ -62,6 +62,24 @@ section{margin-top:2.75rem}
 .field dd{margin:0;overflow-wrap:anywhere}
 .field.wide{grid-column:1/-1}
 .source-links{display:flex;gap:.6rem 1.3rem;flex-wrap:wrap}
+.book-feature{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;gap:1.5rem}
+.book-feature img{display:block;width:100%;height:auto;box-shadow:0 8px 20px #123a5c2b}
+.book-feature p{max-width:70ch}
+.book-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,290px);gap:clamp(1.5rem,4vw,3rem);align-items:center;background:linear-gradient(125deg,#102c3b,#175a75);color:#fff;border-radius:20px;padding:clamp(1.5rem,5vw,4rem)}
+.book-hero .eyebrow{color:#ffd29d}
+.book-hero .lede{max-width:60ch}
+.book-hero .action-link{background:#fff;color:#103452}
+.book-hero .action-link.secondary{background:transparent;color:#fff;border:1px solid #d1e7f3}
+.book-cover{width:100%;height:auto;display:block;box-shadow:0 18px 35px #071a29a8}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;margin:1.3rem 0}
+.book-grid .card p{margin-bottom:0}
+.book-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem;padding-left:1.5rem}
+.book-steps li{padding:.4rem .7rem .4rem .2rem}
+.book-steps strong{display:block}
+.book-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem;margin-top:1.3rem}
+.book-toc ol{padding-left:1.2rem;margin:.6rem 0 0}
+.book-toc li{margin:.35rem 0}
 .footnote{border-top:1px solid var(--line);padding-top:1.5rem;margin-top:3rem;color:var(--muted);font-size:.9rem}
-@media(max-width:720px){.toolbar{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.shell{width:min(100% - 1.25rem,1080px)}.study{padding:1rem}.site-nav{font-size:.94rem}main{padding-top:1.2rem}}
+@media(max-width:720px){.toolbar{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.shell{width:min(100% - 1.25rem,1080px)}.study{padding:1rem}.site-nav{font-size:.94rem}main{padding-top:1.2rem}.book-hero{grid-template-columns:1fr}.book-cover{max-width:180px}}
+@media(max-width:500px){.book-feature{grid-template-columns:1fr}.book-feature img{max-width:130px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
