@@ -100,8 +100,11 @@
         const references = document.createElement('div'); references.className = 'field wide';
         references.append(el('dt','Referencias citadas dentro del estudio'),el('dd',row.bibliografia_citada_por_el_estudio)); grid.append(references);
         details.append(grid);
-        details.append(el('p',`Lectura: ${row.nivel_lectura}. Resumen consultado en: ${row.fuente_resumen}. DOI: ${row.doi}.`,'metadata'));
+        details.append(el('p',`Lectura de esta ficha: ${row.nivel_lectura}. Resumen consultado en: ${row.fuente_resumen}. DOI: ${row.doi}.`,'metadata'));
         details.append(el('p',`Acceso: ${row.acceso}. ${row.licencia_reportada ? `Licencia reportada: ${row.licencia_reportada}.` : 'Licencia no comprobada.'}`,'metadata'));
+        if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {
+          details.append(el('p','Actualización del 19 de diciembre de 2026: el texto completo se consultó por separado para el cuaderno 01. Los campos de esta ficha siguen reflejando el resumen; el cuaderno distingue resultados publicados de nuestra inferencia.','notice'));
+        }
         const links = document.createElement('p'); links.className = 'source-links';
         const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = 'Abrir registro original'; links.append(original);
         if (row.enlace_texto_abierto) {

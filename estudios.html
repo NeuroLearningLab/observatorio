@@ -90,6 +90,7 @@
         if (row.etapa === 'ficha_de_resumen') {
           const link = document.createElement('a'); link.href = `./matriz.html?doi=${encodeURIComponent(row.doi)}`; link.textContent = 'Abrir ficha y comprobar la fuente'; article.append(link);
           if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {
+            addText(article,'p','Texto completo consultado por separado para el cuaderno 01 (19 de diciembre de 2026); la ficha de este registro continúa basada en el resumen.','metadata');
             const research = document.createElement('a'); research.href = './investigacion.html'; research.textContent = 'Ver cómo aporta al cuaderno 01'; research.className = 'research-backlink'; article.append(research);
           }
         }
