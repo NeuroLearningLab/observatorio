@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img" aria-labelledby="t d">
+<title id="t">NeuroLearningLab</title><desc id="d">Libro abierto y tres nodos conectados: lectura, evidencia y conocimiento.</desc>
+  <rect x="0" y="0" width="400" height="400" rx="76" fill="#103452"/>
+  <path d="M96 112 L200 80 L304 112" fill="none" stroke="#65d4d0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="112" r="15" fill="#65d4d0"/>
+  <circle cx="200" cy="80" r="15" fill="#65d4d0"/>
+  <circle cx="304" cy="112" r="15" fill="#65d4d0"/>
+  <path d="M70 160 C112 147 157 154 190 178 L190 287 C151 263 111 258 70 269 Z" fill="#ffffff"/>
+  <path d="M330 160 C288 147 243 154 210 178 L210 287 C249 263 289 258 330 269 Z" fill="#ffffff"/>
+  <path d="M68 285 C125 267 167 281 200 301 C233 281 275 267 332 285" fill="none" stroke="#65d4d0" stroke-width="11" stroke-linecap="round"/>
+</svg>

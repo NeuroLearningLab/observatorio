@@ -9,7 +9,8 @@ img{max-width:100%;height:auto}
 .shell{width:min(100% - 2rem,1080px);margin-inline:auto}
 .site-header{background:var(--white);border-bottom:1px solid var(--line)}
 .site-header .shell{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.9rem;flex-wrap:wrap}
-.brand{font-weight:800;text-decoration:none;color:#104e89;font-size:1.05rem}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-weight:800;text-decoration:none;color:#104e89;font-size:1.05rem;white-space:nowrap}
+.brand img{display:block;width:40px;height:40px;flex:none}
 .site-nav{display:flex;gap:.3rem 1.2rem;flex-wrap:wrap}
 .site-nav a{font-weight:600;text-decoration:none}
 .site-nav a[aria-current=page]{border-bottom:3px solid var(--blue)}
