@@ -1,21 +1,13 @@
 # observatorio
-Observatorio abierto de evidencia sobre neurodesarrollo, aprendizaje e intervenciones clínicas, educativas y tecnológicas.
 
-Sitio público: https://neurolearninglab.online/
+NeuroLearningLab conecta investigación abierta sobre neurodesarrollo y aprendizaje con preguntas que puedan contrastarse. Sitio público: https://neurolearninglab.online/
 
-Publicación de NeuroLearningLab: [Lidera el cambio educativo con IA](https://neurolearninglab.online/libro.html), una guía visual de Fabio Antonio González Mendieta para diseñar proyectos educativos medibles.
+## Del registro a una pregunta comprobable
 
-## Del registro a la ficha
+`estudios.html` muestra el catálogo acumulado y el estado de **cada** registro; `matriz.html` muestra fichas legibles en móvil y enlaza de vuelta al catálogo. `investigacion.html` es el primer cuaderno: conecta dos textos completos accesibles con una inferencia propia, una hipótesis falsable y los pasos necesarios para probarla. El [protocolo de producción de conocimiento](docs/produccion-conocimiento-v1.md) separa resultados de los artículos, inferencias del proyecto y futuros datos propios.
 
-`index.html` explica el proceso. `estudios.html` muestra el catálogo acumulado y
-el estado de **cada** registro; `matriz.html` muestra las fichas en campos legibles
-en móvil y enlaza de vuelta al catálogo. La primera edición tiene 50 fichas
-basadas en resúmenes y 123 registros pendientes de cribado, no excluidos.
-Consulta `docs/criterio-matriz-v1.md` para conocer la selección, el orden y sus límites.
+La edición inicial del catálogo tiene 50 fichas basadas en resúmenes y 123 registros pendientes de cribado, no excluidos. Ninguna de esas fichas equivale a verificación del texto completo. Consulta `docs/criterio-matriz-v1.md` para la selección, el orden y sus límites. Los dos textos completos enlazados en el primer cuaderno se consultaron por separado; no convierten al corpus en una revisión sistemática ni validan una hipótesis.
 
-`python scripts/build_study_matrix.py` actualiza metadatos y el indicador de acceso
-desde Europe PMC y OpenAlex. Las paráfrasis editoriales se mantienen en
-`data/matrix_summaries.psv`. Después, `python scripts/build_selection_ledger.py`
-genera el vínculo entre todo el corpus y las fichas. El flujo semanal actualiza
-metadatos y el catálogo; todavía no genera automáticamente nuevas fichas ni
-analiza los textos completos.
+`python scripts/build_study_matrix.py` actualiza metadatos y el indicador de acceso desde Europe PMC y OpenAlex. Las paráfrasis editoriales están en `data/matrix_summaries.psv`. Después, `python scripts/build_selection_ledger.py` genera el vínculo entre corpus y fichas. El flujo semanal actualiza metadatos y catálogo; todavía no genera automáticamente nuevas fichas, evalúa calidad ni analiza textos completos. El cuaderno exige comprobaciones editoriales y una prueba independiente antes de declarar un nuevo hallazgo.
+
+Publicación de NeuroLearningLab: [Lidera el cambio educativo con IA](https://neurolearninglab.online/libro.html), guía visual de Fabio Antonio González Mendieta para diseñar proyectos educativos medibles.

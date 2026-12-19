@@ -64,6 +64,20 @@ section{margin-top:2.75rem}
 .field dd{margin:0;overflow-wrap:anywhere}
 .field.wide{grid-column:1/-1}
 .source-links{display:flex;gap:.6rem 1.3rem;flex-wrap:wrap}
+.research-feature{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem}
+.research-feature p{max-width:75ch}
+.research-feature .action-link{flex:none;text-align:center}
+.research-page h1{max-width:22ch}
+.research-page .lede{max-width:76ch}
+.research-status{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.evidence-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.evidence-grid .card{min-width:0}
+.evidence-grid .source-links{margin-bottom:0}
+.research-claim{border-left:4px solid var(--blue);background:#edf5fc}
+.research-claim p:first-of-type{font-size:1.15rem}
+.research-steps{display:grid;gap:.8rem;padding-left:1.35rem;max-width:84ch}
+.research-backlink{display:block;margin-top:.5rem}
 .book-feature{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:1.5rem}
 .book-feature img{display:block;width:132px;max-width:100%;box-shadow:0 8px 20px #123a5c2b}
 .book-feature p{max-width:70ch}
@@ -91,6 +105,7 @@ section{margin-top:2.75rem}
 .book-example p{max-width:74ch}
 .book-author p{max-width:74ch}
 .footnote{border-top:1px solid var(--line);padding-top:1.5rem;margin-top:3rem;color:var(--muted);font-size:.9rem}
-@media(max-width:720px){.toolbar{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr}.shell{width:min(100% - 1.25rem,1080px)}.study{padding:1rem}.site-nav{font-size:.94rem}main{padding-top:1.2rem}.book-hero{grid-template-columns:1fr}.book-cover{width:140px}.book-cta{display:block}.book-cta .action-link{display:block;margin-top:1rem}}
+@media(max-width:720px){.toolbar{grid-template-columns:1fr}.detail-grid,.evidence-grid,.evidence-grid.three{grid-template-columns:1fr}.research-feature{display:block}.research-feature .action-link{display:block;margin-top:1rem}.shell{width:min(100% - 1.25rem,1080px)}.study{padding:1rem}.site-nav{font-size:.94rem}main{padding-top:1.2rem}.book-hero{grid-template-columns:1fr}.book-cover{width:140px}.book-cta{display:block}.book-cta .action-link{display:block;margin-top:1rem}}
 @media(max-width:500px){.book-feature{grid-template-columns:1fr}.book-hero{padding:1.35rem}.book-cover{width:120px}.book-page h1{font-size:1.9rem}.book-example{padding:1rem}.book-cta{padding:1.2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
