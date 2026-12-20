@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="NeuroLearningLab: evidencia para hacer mejores preguntas">
   <meta name="twitter:card" content="summary_large_image">
   <title>Fichas y matriz | NeuroLearningLab</title>
-  <link rel="stylesheet" href="./assets/site.css?v=20261219-2">
+  <link rel="stylesheet" href="./assets/site.css?v=20261220-1">
 </head>
 <body>
   <header class="site-header"><div class="shell">
@@ -35,7 +35,7 @@
     <span class="eyebrow">Paso 3 · Lectura de resúmenes</span>
     <h1>Fichas de los estudios</h1>
     <p class="lede">Cada ficha reúne los mismos campos para que puedas comparar título, enfoque, alcance, pregunta de investigación, objetivos, metodología, resultados, conclusiones y bibliografía. Abre una ficha para leerla sin desplazarte por una tabla horizontal.</p>
-    <div class="actions"><a class="action-link secondary" href="./estudios.html">Volver a todos los registros</a><a class="action-link secondary" href="./investigacion.html">Ver la primera hipótesis</a><a class="action-link secondary" href="./#proceso">Ver el proceso</a></div>
+    <div class="actions"><a class="action-link secondary" href="./estudios.html">Volver a todos los registros</a><a class="action-link secondary" href="./investigacion.html">Leer el estado de investigación</a><a class="action-link secondary" href="./#proceso">Ver las etapas pendientes</a></div>
     <div class="notice"><strong>Qué se leyó:</strong> un resumen bibliográfico de cada publicación, no el texto completo. La pregunta de investigación es una reformulación orientadora, no una cita textual de los autores. La bibliografía de la ficha cita el artículo analizado; sus referencias internas siguen pendientes.</div>
     <p id="metodo" class="metadata">Cargando criterios de la edición…</p>
     <p><a href="https://github.com/NeuroLearningLab/observatorio/blob/main/docs/criterio-matriz-v1.md">Consultar los criterios y límites de selección</a>. Los registros sin ficha siguen en el <a href="./estudios.html?estado=pendiente">catálogo de pendientes</a>; no están excluidos formalmente.</p>
@@ -103,7 +103,7 @@
         details.append(el('p',`Lectura de esta ficha: ${row.nivel_lectura}. Resumen consultado en: ${row.fuente_resumen}. DOI: ${row.doi}.`,'metadata'));
         details.append(el('p',`Acceso: ${row.acceso}. ${row.licencia_reportada ? `Licencia reportada: ${row.licencia_reportada}.` : 'Licencia no comprobada.'}`,'metadata'));
         if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {
-          details.append(el('p','Actualización del 19 de diciembre de 2026: el texto completo se consultó por separado para el cuaderno 01. Los campos de esta ficha siguen reflejando el resumen; el cuaderno distingue resultados publicados de nuestra inferencia.','notice'));
+          details.append(el('p','Actualización: el texto completo de este artículo se consultó por separado, pero los campos de esta ficha siguen reflejando el resumen. La hipótesis planteada después con dos artículos se retiró por falta de una pregunta y una selección fundamentadas.','notice'));
         }
         const links = document.createElement('p'); links.className = 'source-links';
         const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = 'Abrir registro original'; links.append(original);
@@ -112,7 +112,7 @@
         }
         const selection = document.createElement('a'); selection.href = `./estudios.html?doi=${encodeURIComponent(row.doi)}`; selection.textContent = 'Ver motivo de entrada y procedencia'; links.append(selection);
         if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {
-          const research = document.createElement('a'); research.href = './investigacion.html'; research.textContent = 'Ver su papel en el cuaderno 01'; links.append(research);
+          const research = document.createElement('a'); research.href = './investigacion.html'; research.textContent = 'Leer la corrección metodológica'; links.append(research);
         }
         details.append(links);
         if (selectedDoi ? row.doi.toLowerCase() === selectedDoi.toLowerCase() : first) details.open = true;

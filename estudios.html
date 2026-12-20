@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="NeuroLearningLab: evidencia para hacer mejores preguntas">
   <meta name="twitter:card" content="summary_large_image">
   <title>Registros y selección | NeuroLearningLab</title>
-  <link rel="stylesheet" href="./assets/site.css?v=20261219-2">
+  <link rel="stylesheet" href="./assets/site.css?v=20261220-1">
 </head>
 <body>
   <header class="site-header"><div class="shell">
@@ -35,7 +35,7 @@
     <span class="eyebrow">Paso 1 y 2 · Búsqueda y selección</span>
     <h1>Todos los registros encontrados</h1>
     <p class="lede">Este catálogo conecta la búsqueda automática con las fichas. Cada registro indica si tiene una lectura del resumen o si continúa pendiente de cribado. Abre la ficha para ver su metodología, resultados y conclusiones.</p>
-    <div class="actions"><a class="action-link secondary" href="./">Ver el proceso completo</a><a class="action-link" href="./matriz.html">Ir a las fichas</a><a class="action-link secondary" href="./investigacion.html">Seguir una pregunta de investigación</a></div>
+    <div class="actions"><a class="action-link secondary" href="./">Ver el estado del proyecto</a><a class="action-link" href="./matriz.html">Ir a las fichas</a><a class="action-link secondary" href="./investigacion.html">Leer la corrección metodológica</a></div>
     <div class="metrics" aria-label="Estado de selección">
       <div class="metric"><strong id="total">—</strong><span>registros acumulados</span></div>
       <div class="metric"><strong id="fichas">—</strong><span>fichas tras leer resumen</span></div>
@@ -90,8 +90,8 @@
         if (row.etapa === 'ficha_de_resumen') {
           const link = document.createElement('a'); link.href = `./matriz.html?doi=${encodeURIComponent(row.doi)}`; link.textContent = 'Abrir ficha y comprobar la fuente'; article.append(link);
           if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {
-            addText(article,'p','Texto completo consultado por separado para el cuaderno 01 (19 de diciembre de 2026); la ficha de este registro continúa basada en el resumen.','metadata');
-            const research = document.createElement('a'); research.href = './investigacion.html'; research.textContent = 'Ver cómo aporta al cuaderno 01'; research.className = 'research-backlink'; article.append(research);
+            addText(article,'p','Texto completo consultado por separado el 19 de diciembre de 2026; la ficha sigue basada en el resumen. Se retiró la hipótesis que vinculaba este artículo con otro sin una selección fundamentada.','metadata');
+            const research = document.createElement('a'); research.href = './investigacion.html'; research.textContent = 'Leer por qué se retiró la hipótesis'; research.className = 'research-backlink'; article.append(research);
           }
         }
         list.append(article);

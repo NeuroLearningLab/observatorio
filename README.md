@@ -1,13 +1,15 @@
 # observatorio
 
-NeuroLearningLab conecta investigación abierta sobre neurodesarrollo y aprendizaje con preguntas que puedan contrastarse. Sitio público: https://neurolearninglab.online/
+NeuroLearningLab mantiene un inventario abierto sobre neurodesarrollo y aprendizaje: https://neurolearninglab.online/
 
-## Del registro a una pregunta comprobable
+## Estado de investigación
 
-`estudios.html` muestra el catálogo acumulado y el estado de **cada** registro; `matriz.html` muestra fichas legibles en móvil y enlaza de vuelta al catálogo. `investigacion.html` es el primer cuaderno: conecta dos textos completos accesibles con una inferencia propia, una hipótesis falsable y los pasos necesarios para probarla. El [protocolo de producción de conocimiento](docs/produccion-conocimiento-v1.md) separa resultados de los artículos, inferencias del proyecto y futuros datos propios.
+**A 20 de diciembre de 2026 no hay una pregunta de investigación fundamentada ni un resultado original validado.** La hipótesis y el modelo conceptual publicados el 19 de diciembre a partir de dos artículos se retiraron. Consulta la [corrección pública](https://neurolearninglab.online/investigacion.html) y el [registro metodológico](docs/produccion-conocimiento-v1.md). El historial de Git conserva la versión corregida para que el cambio sea trazable.
 
-La edición inicial del catálogo tiene 50 fichas basadas en resúmenes y 123 registros pendientes de cribado, no excluidos. Ninguna de esas fichas equivale a verificación del texto completo. Consulta `docs/criterio-matriz-v1.md` para la selección, el orden y sus límites. Los dos textos completos enlazados en el primer cuaderno se consultaron por separado; no convierten al corpus en una revisión sistemática ni validan una hipótesis.
+El catálogo `estudios.html` muestra los registros acumulados y el estado de cada uno. `matriz.html` contiene fichas basadas en resúmenes, legibles en móvil y enlazadas al catálogo. La selección inicial de 50 fichas priorizó disponibilidad de resúmenes sobre TDAH o temas conexos; 123 registros siguen pendientes de cribado individual. Las búsquedas recientes estaban truncadas. La [descripción de la muestra](docs/criterio-matriz-v1.md) documenta sus límites. Haber consultado aparte los textos completos de dos artículos no convierte esa muestra en una síntesis de la frontera del campo.
 
-`python scripts/build_study_matrix.py` actualiza metadatos y el indicador de acceso desde Europe PMC y OpenAlex. Las paráfrasis editoriales están en `data/matrix_summaries.psv`. Después, `python scripts/build_selection_ledger.py` genera el vínculo entre corpus y fichas. El flujo semanal actualiza metadatos y catálogo; todavía no genera automáticamente nuevas fichas, evalúa calidad ni analiza textos completos. El cuaderno exige comprobaciones editoriales y una prueba independiente antes de declarar un nuevo hallazgo.
+`python scripts/build_study_matrix.py` actualiza metadatos e indicadores de acceso desde Europe PMC y OpenAlex. Las paráfrasis editoriales permanecen en `data/matrix_summaries.psv`. `python scripts/build_selection_ledger.py` vincula fichas y catálogo. El flujo semanal recupera referencias y refresca datos; no decide cuál es un problema relevante, no establece originalidad, no evalúa sesgo ni produce hallazgos.
+
+Una nueva investigación debe partir de un problema delimitado y de la comprobación de lo que ya se sabe, con criterios de selección fijados antes de interpretar resultados. Solo entonces corresponde formular una pregunta y elegir el método para responderla.
 
 Publicación de NeuroLearningLab: [Lidera el cambio educativo con IA](https://neurolearninglab.online/libro.html), guía visual de Fabio Antonio González Mendieta para diseñar proyectos educativos medibles.

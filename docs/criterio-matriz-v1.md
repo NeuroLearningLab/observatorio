@@ -2,6 +2,8 @@
 
 **Edición inicial:** 17 de diciembre de 2026. **Estado:** lectura descriptiva de resúmenes, no revisión sistemática.
 
+**Corrección del 20 de diciembre de 2026:** la muestra se preparó sin una pregunta de investigación definida y no puede justificar por sí sola un vacío científico. La hipótesis presentada el 19 de diciembre a partir de dos artículos se retiró; consulta el [estado de investigación](https://neurolearninglab.online/investigacion.html) y el [registro de la corrección](produccion-conocimiento-v1.md). Las 50 fichas mantienen su función descriptiva.
+
 ## Recorrido entre páginas y datos
 
 1. La búsqueda automática agrega registros a `data/candidates.json`. La página de inicio explica el flujo y sus límites.
@@ -11,7 +13,7 @@
 
 ## Corpus y selección
 
-La fuente es `data/candidates.json`, generado por las búsquedas piloto de PubMed y OpenAlex. Contenía 173 registros **acumulados a través de ejecuciones** cuando se preparó esta edición. Cada consulta reciente trae como máximo 50 resultados por fuente y se declara cuando el total informado por la fuente supera ese límite; por ello pueden faltar trabajos pertinentes. Los registros se fusionan por DOI o identificador de fuente.
+La fuente es `data/candidates.json`, generado por las búsquedas piloto de PubMed y OpenAlex. Contenía 173 registros **acumulados a través de ejecuciones** cuando se preparó esta edición. Cada consulta reciente trae como máximo 50 resultados por fuente y se declara cuando el total informado por la fuente supera ese límite; por ello pueden faltar trabajos pertinentes. Al corte del 20 de diciembre, la última ejecución informó 380 coincidencias en PubMed y 2727 en OpenAlex, de las que se descargaron hasta 50 por fuente. Los registros se fusionan por DOI o identificador de fuente.
 
 La selección editorial inicial contiene 50 publicaciones: 43 mencionan TDAH en el título y siete tratan el tema dentro de su resumen en un contexto relacionado. Se priorizó que hubiera un resumen sustantivo disponible para completar las columnas; se evitaron correcciones, fichas breves y fechas de publicación posteriores a la edición. El acceso abierto **no** fue requisito. El registro de selección marca en cada una de las 50 fichas si el título explicita TDAH o si el resumen trata el tema dentro de un contexto conexo. Esto describe el proceso de esta primera muestra; no constituye una estrategia de inclusión exhaustiva ni un juicio de calidad.
 
@@ -25,7 +27,7 @@ El catálogo `estudios.html` se ordena alfabéticamente por título, con el iden
 
 ## Lectura y trazabilidad
 
-Las fichas en español son paráfrasis de resúmenes recuperados mediante Europe PMC o el índice de resúmenes de OpenAlex. No se ha analizado el texto completo de los 50 trabajos. Las preguntas orientadoras son reformulaciones para comparar artículos; no se presentan como preguntas textuales de sus autores. Las cifras y límites incluidos proceden de los resúmenes de los artículos enlazados.
+Las fichas en español son paráfrasis de resúmenes recuperados mediante Europe PMC o el índice de resúmenes de OpenAlex. No se ha analizado el texto completo del conjunto de los 50 trabajos. Dos textos se consultaron por separado el 19 de diciembre, pero sus fichas siguen basadas en resúmenes y la hipótesis que se intentó derivar de ellos fue retirada. Las preguntas orientadoras son reformulaciones para comparar artículos; no se presentan como preguntas textuales de sus autores. Las cifras y límites incluidos proceden de los resúmenes de los artículos enlazados.
 
 La columna «Bibliografía del estudio» cita la **publicación analizada** con DOI. No pretende reconstruir las referencias que cita cada artículo: eso requiere consultar su texto completo. Las conclusiones sintetizan lo que informa el resumen y, cuando procede, aclaran qué inferencia no permite el diseño.
 
