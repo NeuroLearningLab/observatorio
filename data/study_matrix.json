@@ -1,10 +1,10 @@
 {
   "titulo": "Matriz de publicaciones relacionadas con TDAH",
-  "generado_utc": "2026-12-17T21:26:37+00:00",
-  "corpus_origen_utc": "2026-12-16T13:17:16+00:00",
+  "generado_utc": "2026-12-23T13:20:11+00:00",
+  "corpus_origen_utc": "2026-12-23T13:20:03+00:00",
   "total": 50,
   "nota": "Síntesis descriptivas elaboradas a partir de resúmenes bibliográficos. No son evaluaciones de calidad ni una revisión sistemática. Las preguntas orientadoras se formularon a partir de los objetivos publicados; no son citas textuales de los artículos. La bibliografía registra el artículo analizado, no su lista interna de referencias.",
-  "criterio": "Muestra editorial de 50 de 173 registros acumulados: 43 títulos mencionan TDAH y 7 trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas futuras. Los otros 123 registros siguen pendientes de cribado individual: no se han excluido formalmente. La muestra no es representativa y el acceso abierto no determinó la selección.",
+  "criterio": "Muestra editorial de 50 de 222 registros acumulados: 43 títulos mencionan TDAH y 7 trabajos conexos lo tratan en su resumen. Se priorizaron resúmenes sustantivos y se evitaron correcciones, fichas breves y fechas futuras. Los otros 172 registros siguen pendientes de cribado individual: no se han excluido formalmente. La muestra no es representativa y el acceso abierto no determinó la selección.",
   "registros": [
     {
       "doi": "10.1001/jama.2026.21381",
@@ -312,7 +312,7 @@
     {
       "doi": "10.1016/j.bbi.2026.107328",
       "titulo": "BL1711, a combination of Bifidobacterium bifidum PB17 and Limosilactobacillus reuteri PL11, attenuates ADHD-related behavioral phenotypes in male spontaneously hypertensive rats in association with the modulation of catecholaminergic and inflammatory markers.",
-      "fecha_publicacion": "2026-12-01",
+      "fecha_publicacion": "2026-12-15",
       "idioma": "en",
       "tipo_publicacion": [
         "Journal Article"
@@ -1425,7 +1425,7 @@
     {
       "doi": "10.1016/j.brainresbull.2026.112270",
       "titulo": "Mechanism and Research Status of fNIRS Neurofeedback from the Perspective of Neuroplasticity.",
-      "fecha_publicacion": "2026-12-01",
+      "fecha_publicacion": "2026-12-16",
       "idioma": "en",
       "tipo_publicacion": [
         "Review",
