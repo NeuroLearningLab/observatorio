@@ -13,3 +13,7 @@ El catálogo `estudios.html` muestra los registros acumulados y el estado de cad
 Una nueva investigación debe partir de un problema delimitado y de la comprobación de lo que ya se sabe, con criterios de selección fijados antes de interpretar resultados. Solo entonces corresponde formular una pregunta y elegir el método para responderla.
 
 Publicación de NeuroLearningLab: [Lidera el cambio educativo con IA](https://neurolearninglab.online/libro.html), guía visual de Fabio Antonio González Mendieta para diseñar proyectos educativos medibles.
+
+## Artículos
+
+[¿Aporta beneficio la educación adaptada después de la abstinencia de alcohol?](https://neurolearninglab.online/educacion-adaptada-abstinencia-alcohol.html) (Fabio Antonio González Mendieta, 23 de diciembre de 2026) es una síntesis narrativa exploratoria de la continuidad del cuidado y el contexto social en estudios 2024–2026. El [texto y sus referencias](docs/articulo-educacion-adaptada-abstinencia-alcohol-2026.md) se conservan en el repositorio. La búsqueda de Europe PMC recuperó 655 registros brutos, no 655 estudios incluidos. Esta línea no se suma al inventario piloto de TDAH y no constituye un metaanálisis ni una revisión sistemática.
