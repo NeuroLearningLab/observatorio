@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
   <link rel="apple-touch-icon" href="./assets/logo.png">
@@ -70,6 +71,12 @@
       if (className) element.className = className;
       return element;
     }
+    function safeExternalUrl(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === 'https:' ? url.href : null;
+      } catch { return null; }
+    }
     function render() {
       const term = normalized(search.value.trim());
       const visible = rows.filter(row => {
@@ -106,9 +113,13 @@
           details.append(el('p','Actualización: el texto completo de este artículo se consultó por separado, pero los campos de esta ficha siguen reflejando el resumen. La hipótesis planteada después con dos artículos se retiró por falta de una pregunta y una selección fundamentadas.','notice'));
         }
         const links = document.createElement('p'); links.className = 'source-links';
-        const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = 'Abrir registro original'; links.append(original);
-        if (row.enlace_texto_abierto) {
-          const full = document.createElement('a'); full.href = row.enlace_texto_abierto; full.target = '_blank'; full.rel = 'noopener noreferrer'; full.textContent = 'Comprobar copia indicada por OpenAlex'; links.append(full);
+        const sourceUrl = safeExternalUrl(row.enlace_original);
+        if (sourceUrl) {
+          const original = document.createElement('a'); original.href = sourceUrl; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = 'Abrir registro original'; links.append(original);
+        }
+        const fullTextUrl = safeExternalUrl(row.enlace_texto_abierto);
+        if (fullTextUrl) {
+          const full = document.createElement('a'); full.href = fullTextUrl; full.target = '_blank'; full.rel = 'noopener noreferrer'; full.textContent = 'Comprobar copia indicada por OpenAlex'; links.append(full);
         }
         const selection = document.createElement('a'); selection.href = `./estudios.html?doi=${encodeURIComponent(row.doi)}`; selection.textContent = 'Ver motivo de entrada y procedencia'; links.append(selection);
         if (['10.1111/1471-3802.70192','10.1111/dmcn.70628'].includes(row.doi.toLowerCase())) {

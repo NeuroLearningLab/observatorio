@@ -94,6 +94,13 @@ def read_notes() -> list[dict[str, str]]:
     return notes
 
 
+def csv_safe(value):
+    """Prevent spreadsheet formulas in the CSV export; leave JSON unchanged."""
+    if isinstance(value, str) and (value.lstrip().startswith(("=", "+", "-", "@")) or value.startswith(("\t", "\r", "\n"))):
+        return "'" + value
+    return value
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--europepmc-cache", type=Path, help="Saved API response list for offline review")
@@ -211,7 +218,7 @@ def main() -> None:
     with CSV_DEST.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=csv_fields, delimiter=";", extrasaction="ignore")
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows({key: csv_safe(value) for key, value in row.items()} for row in rows)
     print(f"Wrote {len(rows)} abstract-level summaries to {DEST} and {CSV_DEST}")
 
 
