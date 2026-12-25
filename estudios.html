@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
   <link rel="apple-touch-icon" href="./assets/logo.png">
@@ -68,6 +69,12 @@
       parent.append(element);
       return element;
     }
+    function safeExternalUrl(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === 'https:' ? url.href : null;
+      } catch { return null; }
+    }
     function render() {
       const term = normalized(search.value.trim());
       const visible = records.filter(row => {
@@ -82,8 +89,14 @@
         addText(top,'span',row.etapa === 'ficha_de_resumen' ? 'Ficha de resumen' : 'Pendiente de cribado',`badge ${row.etapa === 'ficha_de_resumen' ? '' : 'pending'}`);
         addText(top,'span',row.fecha_publicacion_registro,'metadata'); article.append(top);
         const title = document.createElement('h3'); title.dir = 'auto';
-        const original = document.createElement('a'); original.href = row.enlace_original; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = row.titulo;
-        title.append(original); article.append(title);
+        const sourceUrl = safeExternalUrl(row.enlace_original);
+        if (sourceUrl) {
+          const original = document.createElement('a'); original.href = sourceUrl; original.target = '_blank'; original.rel = 'noopener noreferrer'; original.textContent = row.titulo;
+          title.append(original);
+        } else {
+          title.textContent = row.titulo;
+        }
+        article.append(title);
         addText(article,'p',`DOI: ${row.doi || 'no registrado'} · Fuente: ${row.fuentes_registro.map(x => x.source).join(', ') || 'no informada'}`,'metadata');
         addText(article,'p',row.motivo_estado);
         addText(article,'p',`Lectura: ${row.nivel_lectura}.`,'metadata');
